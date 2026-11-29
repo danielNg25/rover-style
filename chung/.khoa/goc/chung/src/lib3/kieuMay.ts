@@ -32,7 +32,8 @@
 import {duongMay} from './duongMay';
 
 export type KieuMay = 'truot-trai' | 'truot-phai' | 'day' | 'keo' | 'luon-trai' | 'luon-phai' | 'theo-trai' | 'theo-phai' | 'nang' | 'ha' | 'day-lia-trai' | 'day-lia-phai' | 'vong-trai' | 'vong-phai';
-export type MucMay = 'nhe' | 'vua' | 'manh';
+/** 'manh-lac' = 'manh' kèm lắc tay. KHÔNG mặc định: chỉ khai ở đoạn cảm xúc (Daniel 29/11/2026: dùng nhiều thì chóng mặt). */
+export type MucMay = 'nhe' | 'vua' | 'manh' | 'manh-lac';
 /** cung: chỉ cho kiểu vong, TRẦN RIÊNG của cảnh (độ, tổng cả cảnh), ví dụ phòng hở mặt trước: cung thật = min(tốc độ × thời lượng, cung, 20°) */
 export type May = {kieu: KieuMay; D: number; muc?: MucMay; cung?: number};
 export const KIEU_MAY: KieuMay[] = ['truot-trai', 'truot-phai', 'day', 'keo', 'luon-trai', 'luon-phai', 'theo-trai', 'theo-phai', 'nang', 'ha', 'day-lia-trai', 'day-lia-phai', 'vong-trai', 'vong-phai'];
@@ -50,15 +51,16 @@ export const TROI_MAY = {nhe: {nen: 3.5, nguoi: 1.5}, vua: {nen: 4, nguoi: 2.5},
 const THEO = 0.7, NANG = 0.8;
 const kep = (v: number, m: number) => Math.max(-m, Math.min(m, v));
 
-/** LẮC TAY, chỉ cho mức manh (Daniel 29/11/2026, phiếu P1129-05, -07): máy lắc qua lại mượt quanh đường đi, cỡ ±0,2-0,3 % khung,
- *  nhịp chính 1,2-1,6 giây kèm nhịp nhỏ 0,55-0,65 giây. Bản đầu (chu kỳ 2-3 giây) đo sai từ video mẫu: video Doom của kênh mẫu
- *  có nhịp lắc 0,6-1,4 giây. Bằng 0 ở khung giữa cảnh (vẫn là khung chuẩn). */
+/** LẮC TAY, CHỈ khi cảnh khai muc 'manh-lac' (Daniel 29/11/2026, phiếu P1129-09; video Doom của kênh mẫu): máy lắc qua lại mượt
+ *  quanh đường đi, rất nhỏ (0,3 lần cỡ thử đầu, khoảng ±0,1 % khung), nhịp chính 1,2-1,6 giây kèm nhịp nhỏ 0,55-0,65 giây.
+ *  Bằng 0 ở khung giữa cảnh (vẫn là khung chuẩn). Mức 'manh' thường KHÔNG lắc. */
 const lac = (f: number, dur: number, D: number, fps: number) => {
-  const w = (2 * Math.PI * (f - (dur - 1) / 2)) / fps, ngang = 0.0025 * NGANG * D, doc = 0.0035 * CAO * D;
+  const w = (2 * Math.PI * (f - (dur - 1) / 2)) / fps, ngang = 0.3 * 0.0025 * NGANG * D, doc = 0.3 * 0.0035 * CAO * D;
   return {dx: ngang * (Math.sin(w / 1.55) + 0.3 * Math.sin(w / 0.65)), dy: doc * (Math.sin(w / 1.15) + 0.3 * Math.sin(w / 0.55))};
 };
 
-export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: MucMay = 'nhe', cung?: number, fps = 24) => {
+export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, mucKhai: MucMay = 'nhe', cung?: number, fps = 24) => {
+  const lacTay = mucKhai === 'manh-lac', muc = mucKhai === 'manh-lac' ? 'manh' : mucKhai;
   const t = dur > 1 ? Math.min(1, Math.max(0, f / (dur - 1))) : 0.5, u = t - 0.5, d = Math.max(0.1, D);
   const m = MUC_MAY[muc] ?? MUC_MAY.nhe, q = kep(m.quang, muc === 'manh' ? 8 : TRAN_MAY.quang) / 100;
   // tổng góc tối đa (radian) cả cảnh; u chạy -0,5..0,5 nên giá trị tức thời ≤ nửa trần mỗi bên
@@ -81,6 +83,6 @@ export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: M
       o.dx = r.dx; o.dz = r.dz; o.yaw = r.yaw; o.nen = r.yaw * (1 - thay); break;   // với các tấm Plate máy chỉ vòng r.yaw * thay
     }
   }
-  if (muc === 'manh') { const l = lac(f, dur, d, fps); o.dx += l.dx; o.dy += l.dy; }
+  if (lacTay) { const l = lac(f, dur, d, fps); o.dx += l.dx; o.dy += l.dy; }
   return o;
 };

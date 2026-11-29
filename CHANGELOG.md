@@ -14,6 +14,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 - **Máy mức `manh` lắc tay nhẹ (phiếu P1129-05).** Trôi qua lại chậm, ±0,2–0,3 % khung, chu kỳ 2–3 giây, bằng 0 ở khung giữa. `chung/src/lib3/kieuMay.ts`. Chỉ cảnh khai `manh` đổi.
 - **Bụi sáng quanh đèn, vệt nắng (phiếu P1129-06).** Cờ `sang` của `BuiNguonCtx`: đèn tới 34 hạt (cũ 12), to và sáng hơn. `chung/src/lib3/buiNguon.tsx`. Không khai cờ thì hình không đổi.
 - **Lắc tay nhanh gấp đôi (phiếu P1129-07).** Chu kỳ còn một nửa, biên độ giữ nguyên. `chung/src/lib3/kieuMay.ts`. Chỉ cảnh khai `manh` đổi.
+- **Lắc tay KHÔNG còn đi kèm mức `manh` (phiếu P1129-09).** Chỉ cảnh khai `muc: 'manh-lac'` mới lắc, biên độ 0,3 cỡ thử đầu. `chung/src/lib3/kieuMay.ts`. Cảnh đang khai `manh` (cap-1; lich-su E1c6, E1c7) hết lắc khi dựng lại: video `manh` dựng từ 19:50 tới 22:00 ngày 29/11 cần dựng lại.
 
 ## 2026-11-27
 
