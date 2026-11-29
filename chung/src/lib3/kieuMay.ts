@@ -50,6 +50,13 @@ export const TROI_MAY = {nhe: {nen: 3.5, nguoi: 1.5}, vua: {nen: 4, nguoi: 2.5},
 const THEO = 0.7, NANG = 0.8;
 const kep = (v: number, m: number) => Math.max(-m, Math.min(m, v));
 
+/** LẮC TAY, chỉ cho mức manh (Daniel 29/11/2026, phiếu P1129-05; đo ở video Doom của kênh mẫu, giây 35 và vài cảnh khác): máy trôi
+ *  qua lại rất chậm và mượt quanh đường đi, cỡ ±0,2-0,3 % khung, chu kỳ 2-3 giây. Bằng 0 ở khung giữa cảnh (vẫn là khung chuẩn). */
+const lac = (f: number, dur: number, D: number, fps: number) => {
+  const w = (2 * Math.PI * (f - (dur - 1) / 2)) / fps, ngang = 0.0025 * NGANG * D, doc = 0.0035 * CAO * D;
+  return {dx: ngang * (Math.sin(w / 3.1) + 0.3 * Math.sin(w / 1.3)), dy: doc * (Math.sin(w / 2.3) + 0.3 * Math.sin(w / 1.1))};
+};
+
 export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: MucMay = 'nhe', cung?: number, fps = 24) => {
   const t = dur > 1 ? Math.min(1, Math.max(0, f / (dur - 1))) : 0.5, u = t - 0.5, d = Math.max(0.1, D);
   const m = MUC_MAY[muc] ?? MUC_MAY.nhe, q = kep(m.quang, muc === 'manh' ? 8 : TRAN_MAY.quang) / 100;
@@ -73,5 +80,6 @@ export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: M
       o.dx = r.dx; o.dz = r.dz; o.yaw = r.yaw; o.nen = r.yaw * (1 - thay); break;   // với các tấm Plate máy chỉ vòng r.yaw * thay
     }
   }
+  if (muc === 'manh') { const l = lac(f, dur, d, fps); o.dx += l.dx; o.dy += l.dy; }
   return o;
 };

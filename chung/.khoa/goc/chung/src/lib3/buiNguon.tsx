@@ -51,8 +51,10 @@ export type KieuCay = 'la' | 'phan-hoa' | 'hat-co';
 export type NguonBuiProps = {kieu: KieuNguon; pos?: V3; mau?: string; r?: number; w?: number; tu?: V3; toi?: V3; k?: number; uuTien?: number; h?: number; bang?: string[]};
 type Nguon = {kieu: KieuNguon; p: THREE.Vector3; mau: THREE.Color; r: number; w: number; k: number; uu: number; tu?: THREE.Vector3; toi?: THREE.Vector3; h: number; bang: THREE.Color[]};
 
-/** Bật / tắt cả lớp cho một canvas (cảnh thử TRƯỚC/SAU); k nhân độ dày mọi nguồn. */
-export const BuiNguonCtx = createContext<{bat: boolean; k?: number}>({bat: true});
+/** Bật / tắt cả lớp cho một canvas (cảnh thử TRƯỚC/SAU); k nhân độ dày mọi nguồn.
+ *  sang (Daniel 29/11/2026, phiếu P1129-06: "nguồn sáng đang ít bụi sáng quá"): hạt quanh đèn tối đa 34 thay vì 12, to và sáng hơn;
+ *  vệt nắng cửa sổ nhiều hạt hơn. Không khai thì giữ nguyên như cũ. */
+export const BuiNguonCtx = createContext<{bat: boolean; k?: number; sang?: boolean}>({bat: true});
 
 /** Nguồn bụi đăng ký tay (hoặc do các món có sẵn tự đặt). Không vẽ gì: chỉ là dấu cho BuiNguon. */
 export const NguonBui: React.FC<NguonBuiProps> = ({pos, ...o}) => {
@@ -176,6 +178,7 @@ export const BuiNguon: React.FC = () => {
   const tat = khoa || !ctx.bat;
   useLayoutEffect(() => {
     if (tat) return;
+    SANG = !!ctx.sang;
     tinhHat(lop, f, scene, camera as THREE.PerspectiveCamera, gl, gradeCtx, ctx.k ?? 1);
   });
   useLayoutEffect(() => () => { lop.g.dispose(); (lop.loi.material as THREE.Material).dispose(); (lop.quang.material as THREE.Material).dispose(); }, [lop]);
@@ -183,6 +186,8 @@ export const BuiNguon: React.FC = () => {
   return <><primitive object={lop.loi} /><primitive object={lop.quang} /></>;
 };
 
+/** canh khai sang: true (BuiNguonCtx): hat quanh den va vet nang cua so nhieu hon, to hon, sang hon */
+let SANG = false;
 const V = () => new THREE.Vector3();
 const tmp = {a: V(), b: V(), c: V(), s: V(), q: new THREE.Quaternion(), ray: new THREE.Raycaster(), buf: new THREE.Vector2(), col: new THREE.Color()};
 const C = (h: string) => new THREE.Color(h);
@@ -256,7 +261,7 @@ function tinhHat(lop: ReturnType<typeof taoLop>, f: number, scene: THREE.Scene, 
     // ánh trăng (màu lạnh): ít hạt và nhạt hơn nhiều, không thì chấm trắng rải khắp đọc thành tuyết (Daniel: "bụi trắng là tuyết")
     const lanh = s.mau.b > s.mau.r, huong = s.tu!.clone().sub(s.toi!).normalize(), mau = AM_NANG.clone().lerp(s.mau, lanh ? 0.6 : 0.35);
     if (lanh && !ngoai) return;   // trăng trong nhà: không bụi (Daniel 25/11)
-    const N = Math.round(110 * s.k * (ngoai ? 0.3 : 1) * (coKhi ? 0.5 : 1) * (lanh ? 0.35 : 1));
+    const N = Math.round(110 * s.k * (ngoai ? 0.3 : 1) * (coKhi ? 0.5 : 1) * (lanh ? 0.35 : 1) * (SANG ? 2.2 : 1));
     for (let i = 0; i < N; i++) {
       const {u, n: dn, a} = doi(f, i, 101 + si * 7, 260), sd = dn * 13 + i;
       // chỗ sinh: thử sáu chỗ trong khung (độ sâu 2-10 m, quanh chỗ nắng rơi), lấy chỗ đầu tiên có nắng
@@ -271,7 +276,7 @@ function tinhHat(lop: ReturnType<typeof taoLop>, f: number, scene: THREE.Scene, 
       if (!coNang(p, huong)) continue;   // trôi ra khỏi vệt nắng thì tắt (không có ánh thì không thấy bụi)
       const lap = 0.7 + 0.3 * Math.pow(Math.max(0, Math.sin(sec * (1.2 + hs(sd, 10)) + ph)), 6) * 2;   // lấp lánh: thỉnh thoảng loé
       const thoi = hs(sd, 11) < 0.3;
-      day(p, mau, (0.008 + 0.01 * hs(sd, 12)) * (thoi ? 1.5 : 1), (lanh ? 0.55 : 0.85) * moVaoRa(u, 0.12, 0.2) * lap, thoi ? 1 : 0, ph + sec * 0.8, lanh ? 0.9 : 1.12);
+      day(p, mau, (0.008 + 0.01 * hs(sd, 12)) * (thoi ? 1.5 : 1) * (SANG ? 1.3 : 1), (lanh ? 0.55 : 0.85) * moVaoRa(u, 0.12, 0.2) * lap, thoi ? 1 : 0, ph + sec * 0.8, lanh ? 0.9 : 1.12);
     }
   });
 
@@ -300,13 +305,13 @@ function tinhHat(lop: ReturnType<typeof taoLop>, f: number, scene: THREE.Scene, 
 
   // ---- 'den': bụi mịn trong quầng đèn, sáng hơn khi gần bóng đèn
   ds.filter((d) => d.kieu === 'den').forEach((s, si) => {
-    const R = Math.min(2.2, Math.max(0.45, s.r * 1.1)), N = Math.min(12, Math.round((4 + 3 * R) * s.k)), mau = s.mau.clone().lerp(C('#ffffff'), 0.45);
+    const R = Math.min(2.2, Math.max(0.45, s.r * 1.1)), N = SANG ? Math.min(34, Math.round((18 + 10 * R) * s.k)) : Math.min(12, Math.round((4 + 3 * R) * s.k)), mau = s.mau.clone().lerp(C('#ffffff'), 0.45);
     for (let i = 0; i < N; i++) {
       const {u, n: dn, a} = doi(f, i, 401 + si * 11, 200), sd = dn * 23 + i, t = a / 24;
       const th = hs(sd, 1) * 6.28, ph = Math.acos(2 * hs(sd, 2) - 1), rr = R * Math.cbrt(hs(sd, 3));
       const p = V().set(s.p.x + rr * Math.sin(ph) * Math.cos(th) + Math.sin(t * 0.4 + th) * 0.05, s.p.y + rr * Math.cos(ph) + t * 0.01 + Math.sin(t * 0.3 + th) * 0.04, s.p.z + rr * Math.sin(ph) * Math.sin(th) * 0.6);
       const gan = 1 - Math.min(1, p.distanceTo(s.p) / R);
-      day(p, mau, 0.005 + 0.005 * hs(sd, 4), 0.9 * moVaoRa(u) * (0.25 + 0.75 * gan * gan), 0, 0, 1.1);
+      day(p, mau, (0.005 + 0.005 * hs(sd, 4)) * (SANG ? 1.5 : 1), (SANG ? 1 : 0.9) * moVaoRa(u) * (SANG ? 0.6 + 0.4 * gan * gan : 0.25 + 0.75 * gan * gan), 0, 0, SANG ? 1.25 : 1.1);
     }
   });
 

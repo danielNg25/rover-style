@@ -11,6 +11,8 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 - **Tay không còn bị đồ trên ngực vẽ đè (phiếu P1129-01).** Người áo vest đứng: sau dây đeo, cà vạt, váy, sao ngực thì vẽ lại cẳng tay và bàn tay. `chung/src/mould/draw.ts`. Dựng lại thì chỗ tay chạm các đồ đó đổi (tay nằm trên).
 - **Hết nhấp nháy ở mặt bàn `SideTable` và máng phấn dưới bảng giảng đường (phiếu P1129-02).** Dời 1–4 mm hai mặt trùng độ sâu. `chung/src/lib3/kitHomeCorner.tsx`, `kitGiangDuong.tsx`. Hình nhìn như cũ.
 - **Mức máy quay `manh` (phiếu P1129-04).** Quãng 8 %; `luon` cung 6° kèm đi ngang 4 %; `vong` 3°/giây. `chung/src/lib3/kieuMay.ts`. `nhe`, `vua` giữ nguyên: video cũ không đổi.
+- **Máy mức `manh` lắc tay nhẹ (phiếu P1129-05).** Trôi qua lại chậm, ±0,2–0,3 % khung, chu kỳ 2–3 giây, bằng 0 ở khung giữa. `chung/src/lib3/kieuMay.ts`. Chỉ cảnh khai `manh` đổi.
+- **Bụi sáng quanh đèn, vệt nắng (phiếu P1129-06).** Cờ `sang` của `BuiNguonCtx`: đèn tới 34 hạt (cũ 12), to và sáng hơn. `chung/src/lib3/buiNguon.tsx`. Không khai cờ thì hình không đổi.
 
 ## 2026-11-27
 
