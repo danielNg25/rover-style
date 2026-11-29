@@ -3,6 +3,8 @@
 //   D   = khoảng cách từ máy tới chủ thể (mét); chủ thể coi như đứng THẲNG trước máy ở khung chuẩn.
 //   muc = 'nhe' (quãng ≈ 2,5 % khung) hoặc 'vua' (≈ 4 % khung). "Khung" = bề ngang khung hình tại khoảng cách D (0,887·D);
 //         với nâng/hạ là bề cao (0,4986·D); với đẩy/kéo là 2,5 / 4 % khoảng cách D (cỡ chủ thể đổi chừng ấy).
+//   muc = 'manh' (Daniel 29/11/2026, phiếu P1129-04; cảnh nào khai mới dùng): quãng 8 %; luon = cung 6° kèm đi ngang 4 %;
+//         vong 3°/giây. Bản thử xoay 9° / 5°/giây bị chê "xoay hơi nhiều, vừa di chuyển vừa xoay nhẹ hơn".
 // Luật giữ nguyên: máy đi ĐỀU TỐC từ khung đầu tới khung cuối (mọi giá trị là bậc nhất theo thời gian, trừ kiểu lượn / vòng đi
 // cung tròn qua duongMay); khung GIỮA cảnh là khung chuẩn (độ lệch bằng 0, đường đối xứng); không làm độ cong bằng tiến lùi.
 // Giới hạn kẹp trong code: quãng ≤ 4 % (theo, nâng/hạ: độ trôi nhìn thấy, xem dưới), |yaw| tổng ≤ 5° (trừ kiểu vong), |pitch| tổng ≤ 2,5°.
@@ -30,7 +32,7 @@
 import {duongMay} from './duongMay';
 
 export type KieuMay = 'truot-trai' | 'truot-phai' | 'day' | 'keo' | 'luon-trai' | 'luon-phai' | 'theo-trai' | 'theo-phai' | 'nang' | 'ha' | 'day-lia-trai' | 'day-lia-phai' | 'vong-trai' | 'vong-phai';
-export type MucMay = 'nhe' | 'vua';
+export type MucMay = 'nhe' | 'vua' | 'manh';
 /** cung: chỉ cho kiểu vong, TRẦN RIÊNG của cảnh (độ, tổng cả cảnh), ví dụ phòng hở mặt trước: cung thật = min(tốc độ × thời lượng, cung, 20°) */
 export type May = {kieu: KieuMay; D: number; muc?: MucMay; cung?: number};
 export const KIEU_MAY: KieuMay[] = ['truot-trai', 'truot-phai', 'day', 'keo', 'luon-trai', 'luon-phai', 'theo-trai', 'theo-phai', 'nang', 'ha', 'day-lia-trai', 'day-lia-phai', 'vong-trai', 'vong-phai'];
@@ -40,28 +42,29 @@ const DEG = Math.PI / 180;
 const NGANG = 0.887, CAO = 0.4986, HFOV = 47.8;
 /** quãng (%), cung lượn và cung vòng (độ) theo mức; và trần cứng không cho vượt */
 /** vong = tốc độ góc của kiểu vòng (độ / giây) */
-export const MUC_MAY = {nhe: {quang: 2.5, cung: 3, vong: 1.5}, vua: {quang: 4, cung: 4.5, vong: 2.5}} as const;
+export const MUC_MAY = {nhe: {quang: 2.5, cung: 3, vong: 1.5}, vua: {quang: 4, cung: 4.5, vong: 2.5}, manh: {quang: 8, cung: 6, vong: 3}} as const;
 /** nenNua = nửa góc vòng lớn nhất mà các tấm Plate được thấy (chúng chỉ vẽ dư ~6° mỗi bên) */
 export const TRAN_MAY = {quang: 4, cung: 5, yaw: 5, pitch: 2.5, vong: 20, nenNua: 4.5, nenTroi: 4, nguoiTroi: 2.5} as const;
 /** độ trôi nhìn thấy (% khung) mà theo và nâng/hạ nhắm tới */
-export const TROI_MAY = {nhe: {nen: 3.5, nguoi: 1.5}, vua: {nen: 4, nguoi: 2.5}} as const;
+export const TROI_MAY = {nhe: {nen: 3.5, nguoi: 1.5}, vua: {nen: 4, nguoi: 2.5}, manh: {nen: 8, nguoi: 4}} as const;
 const THEO = 0.7, NANG = 0.8;
 const kep = (v: number, m: number) => Math.max(-m, Math.min(m, v));
 
 export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: MucMay = 'nhe', cung?: number, fps = 24) => {
   const t = dur > 1 ? Math.min(1, Math.max(0, f / (dur - 1))) : 0.5, u = t - 0.5, d = Math.max(0.1, D);
-  const m = MUC_MAY[muc] ?? MUC_MAY.nhe, q = kep(m.quang, TRAN_MAY.quang) / 100;
+  const m = MUC_MAY[muc] ?? MUC_MAY.nhe, q = kep(m.quang, muc === 'manh' ? 8 : TRAN_MAY.quang) / 100;
   // tổng góc tối đa (radian) cả cảnh; u chạy -0,5..0,5 nên giá trị tức thời ≤ nửa trần mỗi bên
-  const kYaw = (a: number) => kep(a, TRAN_MAY.yaw * DEG), kPitch = (a: number) => kep(a, TRAN_MAY.pitch * DEG);
+  const T_ = muc === 'manh' ? {...TRAN_MAY, quang: 8, cung: 9, yaw: 9, pitch: 4, nenTroi: 8, nguoiTroi: 4} : TRAN_MAY;
+  const kYaw = (a: number) => kep(a, T_.yaw * DEG), kPitch = (a: number) => kep(a, T_.pitch * DEG);
   const o = {dx: 0, dy: 0, dz: 0, yaw: 0, pitch: 0, nen: 0};   // nen = góc các tấm Plate quay theo máy quanh chủ thể (chỉ kiểu vong)
   const s = kieu.endsWith('phai') ? 1 : -1, tr = TROI_MAY[muc] ?? TROI_MAY.nhe;
   /** quãng dời máy (phần của khung) để nền xa trôi ≤ tr.nen và chủ thể trôi ≤ tr.nguoi, với phần bù b */
-  const dong = (b: number) => Math.min(Math.min(tr.nen, TRAN_MAY.nenTroi) / b, Math.min(tr.nguoi, TRAN_MAY.nguoiTroi) / (1 - b)) / 100;
+  const dong = (b: number) => Math.min(Math.min(tr.nen, T_.nenTroi) / b, Math.min(tr.nguoi, T_.nguoiTroi) / (1 - b)) / 100;
   switch (kieu) {
     case 'truot-trai': case 'truot-phai': o.dx = s * u * q * NGANG * d; break;
     case 'day': o.dz = -u * q * d; break;
     case 'keo': o.dz = u * q * d; break;
-    case 'luon-trai': case 'luon-phai': { const r = duongMay(f, dur, d, {cung: s * kep(m.cung, TRAN_MAY.cung)}); o.dx = r.dx; o.dz = r.dz; o.yaw = r.yaw; break; }
+    case 'luon-trai': case 'luon-phai': { const r = duongMay(f, dur, d, {cung: s * kep(m.cung, T_.cung), ngang: muc === 'manh' ? s * 4 : 0}); o.dx = r.dx; o.dz = r.dz; o.yaw = r.yaw; break; }
     case 'theo-trai': case 'theo-phai': { const T = dong(THEO) * NGANG * d; o.dx = s * u * T; o.yaw = u * s * kYaw((THEO * T) / d); break; }   // yaw > 0 = nhìn sang trái: máy sang phải thì quay trái về chủ thể
     case 'nang': case 'ha': { const k = kieu === 'nang' ? 1 : -1, H = dong(NANG) * CAO * d; o.dy = k * u * H; o.pitch = -k * u * kPitch((NANG * H) / d); break; }   // pitch > 0 = ngước
     case 'day-lia-trai': case 'day-lia-phai': o.dz = -u * q * d; o.yaw = -s * u * kYaw(q * HFOV * DEG); break;   // lia trái = yaw tăng dương

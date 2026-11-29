@@ -79,7 +79,7 @@ export const BOARD_Z = 0.078;
 export const Blackboard: React.FC<{x: number; y0: number; w: number; h: number; sach?: boolean}> = ({x, y0, w, h, sach}) => <group>
   <B p={[x, y0 + h / 2, 0.035]} s={[w + 0.16, h + 0.16, 0.07]} c={OAK_DARK} />
   <mesh position={[x, y0 + h / 2, BOARD_Z]} receiveShadow><planeGeometry args={[w, h]} /><meshLambertMaterial map={slateTex(w, h, sach)} /></mesh>
-  <B p={[x, y0 - 0.07, 0.1]} s={[w + 0.1, 0.04, 0.14]} c={OAK} /><B p={[x, y0 - 0.045, 0.165]} s={[w + 0.1, 0.03, 0.01]} c={OAK_DARK} cast={false} />
+  <B p={[x, y0 - 0.07, 0.1]} s={[w + 0.1, 0.04, 0.14]} c={OAK} /><B p={[x, y0 - 0.045, 0.169]} s={[w + 0.1, 0.03, 0.01]} c={OAK_DARK} cast={false} />
   {[[-0.9, '#f4f2ea'], [-0.75, '#f4f2ea'], [0.6, '#f2e6a0'], [1.2, '#f4f2ea']].map(([dx, col]) => <B key={dx as number} p={[x + (dx as number), y0 - 0.04, 0.1]} s={[0.08, 0.02, 0.02]} c={col as string} cast={false} />)}
   <B p={[x + 0.9, y0 - 0.025, 0.1]} s={[0.2, 0.05, 0.07]} c="#4a3a2e" /><B p={[x + 0.9, y0 - 0.045, 0.1]} s={[0.21, 0.02, 0.08]} c="#c9c0ae" cast={false} />
 </group>;

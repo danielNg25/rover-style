@@ -630,8 +630,8 @@
    "co": 24603
   },
   "chung/src/lib3/kieuMay.ts": {
-   "bam": "42ea2ff9c6e5aafb1c95ed5d06131c28ba7805b738f239e3515cd594df39e644",
-   "co": 8519
+   "bam": "7d97036465d9a03c3a6f0768d6d5d9ccc2903b955eb81e9c8465729cf35910a5",
+   "co": 9002
   },
   "chung/src/lib3/kit.tsx": {
    "bam": "73354427b2b5941eb4285c93fb48c94f142066d0a3e765fa5636b84a6a8e1554",
@@ -686,7 +686,7 @@
    "co": 54824
   },
   "chung/src/lib3/kitGiangDuong.tsx": {
-   "bam": "48a0d4d811dd9c43f4b954f97c820ee3fa02fe81d90f3a5876115c43c45f9fcd",
+   "bam": "9c305123c824eda43d7f8df71931486af85ae7996b25c271af699d86d7f40a67",
    "co": 21834
   },
   "chung/src/lib3/kitGiayTo.tsx": {
@@ -702,8 +702,8 @@
    "co": 28538
   },
   "chung/src/lib3/kitHomeCorner.tsx": {
-   "bam": "c962c738449aa22fc8ffc947ea5a5bbb610371a8725e0d750bf9e2239b82c2d8",
-   "co": 11608
+   "bam": "d031578c24b3e4a2ceff7b393278df2d00c651108a2294aa6480537b748f9dd2",
+   "co": 11610
   },
   "chung/src/lib3/kitLab.tsx": {
    "bam": "8f30349014c5ccfbf9bc9c55588e0a3b90480ac76dc01926e6a14736bb00ab71",
@@ -830,8 +830,8 @@
    "co": 10350
   },
   "chung/src/mould/draw.ts": {
-   "bam": "7a69e44c3342361e482c41c6dfaa7c1d10bcc3ee0150991c2b42727e8851cd2d",
-   "co": 160172
+   "bam": "3eaa6dc0f9ca46458841b47dd6b1ffa37e9cd26c013408d7d128c23a79320484",
+   "co": 160343
   },
   "chung/src/mould/expr.ts": {
    "bam": "88c9ad44f8eccf678c20264b4227bd5383171fe439f72b7259752907a9a5cf96",

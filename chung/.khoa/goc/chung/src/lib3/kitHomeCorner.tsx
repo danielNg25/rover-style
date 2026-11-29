@@ -93,9 +93,9 @@ export const SideTable: React.FC<{pos: V3; w?: number; d?: number; h?: number; w
   return (
     <group position={pos}>
       <B p={[0, h - 0.016, d / 2]} s={[w, 0.032, d]} c={wood} />
-      <B p={[0, h - 0.001, d / 2]} s={[w - 0.01, 0.002, d - 0.01]} c={light} cast={false} />
+      <B p={[0, h + 0.0001, d / 2]} s={[w - 0.01, 0.002, d - 0.01]} c={light} cast={false} />
       {[-0.4, -0.31, -0.17, -0.02, 0.09, 0.24, 0.37].map((x, i) => <B key={i} p={[x * w, h + 0.0015, d / 2 + (i % 2 ? 0.03 : -0.02)]} s={[w * 0.012, 0.001, d * (0.6 + (i % 3) * 0.12)]} c={col(wood, dark, 0.5)} cast={false} />)}
-      <mesh position={[w * 0.3, h + 0.002, d * 0.68]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.028, 0.034, 24]} /><meshBasicMaterial color={light} transparent opacity={0.5} /></mesh>
+      <mesh position={[w * 0.3, h + 0.0026, d * 0.68]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.028, 0.034, 24]} /><meshBasicMaterial color={light} transparent opacity={0.5} /></mesh>
       <B p={[0, h - 0.07, d / 2]} s={[w - 0.08, 0.08, d - 0.08]} c={dark} />
       {[[-1, 0], [1, 0], [-1, 1], [1, 1]].map(([sx, sz], i) => <B key={i} p={[sx * (w / 2 - 0.035), (h - 0.03) / 2, sz ? d - 0.035 : 0.035]} s={[0.04, h - 0.03, 0.04]} c={wood} />)}
     </group>

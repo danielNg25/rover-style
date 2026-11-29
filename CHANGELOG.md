@@ -4,6 +4,14 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-11-29
+
+### Engine (Daniel duyệt 29/11)
+
+- **Tay không còn bị đồ trên ngực vẽ đè (phiếu P1129-01).** Người áo vest đứng: sau dây đeo, cà vạt, váy, sao ngực thì vẽ lại cẳng tay và bàn tay. `chung/src/mould/draw.ts`. Dựng lại thì chỗ tay chạm các đồ đó đổi (tay nằm trên).
+- **Hết nhấp nháy ở mặt bàn `SideTable` và máng phấn dưới bảng giảng đường (phiếu P1129-02).** Dời 1–4 mm hai mặt trùng độ sâu. `chung/src/lib3/kitHomeCorner.tsx`, `kitGiangDuong.tsx`. Hình nhìn như cũ.
+- **Mức máy quay `manh` (phiếu P1129-04).** Quãng 8 %; `luon` cung 6° kèm đi ngang 4 %; `vong` 3°/giây. `chung/src/lib3/kieuMay.ts`. `nhe`, `vua` giữ nguyên: video cũ không đổi.
+
 ## 2026-11-27
 
 ### Công cụ

@@ -1286,7 +1286,7 @@ const drawFigureBase = (c: C, s: Spec) => {
     if (slim !== 1) { c.save(); c.translate(272, 0); c.scale(slim, 1); c.translate(-272, 0); }
     if (s.cape && !back) capeBehind(c, s, u);
     vestLegs(c, s, u);
-    up(c, u, () => { vestUpper(c, s, back); if (!back) chestExtras(c, s); else runAddOns(c, s, 'rearBody'); if (s.cape && back) capeBehind(c, s, {...u, a: 0, dx: 0, dy: 0}); vestRest(); });
+    up(c, u, () => { vestUpper(c, s, back); if (!back) { chestExtras(c, s); (['L', 'R'] as const).forEach((sd) => { const p = (sd === 'L' ? s.armL : s.armR) ?? {sh: 5}; if (!p.front) arm(c, sd, p, K.shirt, K.shirtEdge, K.shirtRim, false); }); } else runAddOns(c, s, 'rearBody'); if (s.cape && back) capeBehind(c, s, {...u, a: 0, dx: 0, dy: 0}); vestRest(); });
     if (slim !== 1) c.restore();
     return;
   }
