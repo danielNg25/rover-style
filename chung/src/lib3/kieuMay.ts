@@ -50,11 +50,12 @@ export const TROI_MAY = {nhe: {nen: 3.5, nguoi: 1.5}, vua: {nen: 4, nguoi: 2.5},
 const THEO = 0.7, NANG = 0.8;
 const kep = (v: number, m: number) => Math.max(-m, Math.min(m, v));
 
-/** LẮC TAY, chỉ cho mức manh (Daniel 29/11/2026, phiếu P1129-05; đo ở video Doom của kênh mẫu, giây 35 và vài cảnh khác): máy trôi
- *  qua lại rất chậm và mượt quanh đường đi, cỡ ±0,2-0,3 % khung, chu kỳ 2-3 giây. Bằng 0 ở khung giữa cảnh (vẫn là khung chuẩn). */
+/** LẮC TAY, chỉ cho mức manh (Daniel 29/11/2026, phiếu P1129-05, -07): máy lắc qua lại mượt quanh đường đi, cỡ ±0,2-0,3 % khung,
+ *  nhịp chính 1,2-1,6 giây kèm nhịp nhỏ 0,55-0,65 giây. Bản đầu (chu kỳ 2-3 giây) đo sai từ video mẫu: video Doom của kênh mẫu
+ *  có nhịp lắc 0,6-1,4 giây. Bằng 0 ở khung giữa cảnh (vẫn là khung chuẩn). */
 const lac = (f: number, dur: number, D: number, fps: number) => {
   const w = (2 * Math.PI * (f - (dur - 1) / 2)) / fps, ngang = 0.0025 * NGANG * D, doc = 0.0035 * CAO * D;
-  return {dx: ngang * (Math.sin(w / 3.1) + 0.3 * Math.sin(w / 1.3)), dy: doc * (Math.sin(w / 2.3) + 0.3 * Math.sin(w / 1.1))};
+  return {dx: ngang * (Math.sin(w / 1.55) + 0.3 * Math.sin(w / 0.65)), dy: doc * (Math.sin(w / 1.15) + 0.3 * Math.sin(w / 0.55))};
 };
 
 export const mayQuay = (kieu: KieuMay, f: number, dur: number, D: number, muc: MucMay = 'nhe', cung?: number, fps = 24) => {

@@ -13,6 +13,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 - **Mức máy quay `manh` (phiếu P1129-04).** Quãng 8 %; `luon` cung 6° kèm đi ngang 4 %; `vong` 3°/giây. `chung/src/lib3/kieuMay.ts`. `nhe`, `vua` giữ nguyên: video cũ không đổi.
 - **Máy mức `manh` lắc tay nhẹ (phiếu P1129-05).** Trôi qua lại chậm, ±0,2–0,3 % khung, chu kỳ 2–3 giây, bằng 0 ở khung giữa. `chung/src/lib3/kieuMay.ts`. Chỉ cảnh khai `manh` đổi.
 - **Bụi sáng quanh đèn, vệt nắng (phiếu P1129-06).** Cờ `sang` của `BuiNguonCtx`: đèn tới 34 hạt (cũ 12), to và sáng hơn. `chung/src/lib3/buiNguon.tsx`. Không khai cờ thì hình không đổi.
+- **Lắc tay nhanh gấp đôi (phiếu P1129-07).** Chu kỳ còn một nửa, biên độ giữ nguyên. `chung/src/lib3/kieuMay.ts`. Chỉ cảnh khai `manh` đổi.
 
 ## 2026-11-27
 
