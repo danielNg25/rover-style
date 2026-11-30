@@ -13,7 +13,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ### Dọn tranh gen (Daniel 30/11: "ừ xoá đi")
 
-- **Bỏ tranh gen và lời tả của tập Einstein khỏi `gen/`.** 8 tấm `gen/e1-*.png` và 10 lời tả `gen/prompts/e1-*.txt` đã vào git (cùng các file chưa vào git của tập) chuyển vào Thùng rác của máy. Các món đã cắt vẫn ở `public/einstein-do/`; kho chung và code không nạp file nào trong `gen/`, dựng lại thì hình không đổi.
+- **Bỏ tranh gen và lời tả của tập Einstein khỏi `gen/`.** 8 tấm `gen/e1-*.png` và 10 lời tả `gen/prompts/e1-*.txt` đã vào git (cùng các file chưa vào git của tập) chuyển vào Thùng rác của máy. Các món đã cắt vẫn ở `public/einstein-do/`; kho chung và code không nạp file nào trong `gen/`, dựng lại thì hình không đổi. (`khoa_chung.py luu` chỉ thêm file còn tồn tại, nên việc xoá được đưa vào hàng chờ bằng `git rm --cached` rồi mới `luu`.)
 
 ## 2026-11-29
 
