@@ -11,7 +11,8 @@ import {B, Road, Fence, Cottage, ThatchHouse, Gate, BambooFence, Tent, Wagon, La
 import {WindowWall, Cabinet, TeacherDesk, Desk, CeilingFan} from '../lib3/room';
 import {LectureHall, Dormitory, CampusLamp, StoneBench, FounderStatue, BikeRack, IronGate, PavedPath, FallenLeaves, paintMaple, paintIvy} from '../lib3/kitCampus';
 import {DriftSpecks, paintBurnt, HangingSheet, BurntSheet, BrokenArchWindow, FloorDecal, scorchTex, EmberBed, WreckedMachine, DeskOverturned, FallenLamp, SpiltPapers, BookPile, BOOKPILE, PhotoCracked, SheetMarks, SoftShadow, CALC_LINES, Machine, LabDesk, Stool, IronBed, PendulumClock, CrookedShelf, GlassShelf, LabDoor, Rug, Cable, Sheet, tex, paintPlan, calcSheetTex, boardTex, portraitTex, deskPlanTex} from '../lib3/kitLab';
-import {MonHang} from '../lib3/khoiTuAnh';
+import {MonHang, KhoiDun} from '../lib3/khoiTuAnh';
+import {Pic2D} from '../lib3/flat';
 import {GRADES, GradeCtx, Grade, Halo} from '../lib3/look';
 import {Portal, Arc, FlyingPapers, Explosion, SmokeDrift, Embers, RingLightning, BulbHalo, beyondTex, Steam, SparkBurst, HotSpecks, RimSparks} from '../lib3/fx';
 import {Puppet3} from '../mould/Puppet3';
@@ -76,6 +77,31 @@ const line = new THREE.LineCurve3(new THREE.Vector3(-7, 0, 0), new THREE.Vector3
 const flatTex = (map: THREE.Texture, w: number, h: number) => <mesh position={[0, h / 2 + 0.2, 0]}><planeGeometry args={[w, h]} /><meshBasicMaterial map={map} transparent /></mesh>;
 export const fig = (spec: Spec, h: number) => <Puppet3 height={h} pos={[0, 0, 0]} res={3} spec={spec} />;
 const STUDENTS: [string, string, 'sweep' | 'level'][] = [['#7a2f2f', '#3a2a1e', 'sweep'], ['#2f4c75', '#6b4a2a', 'level'], ['#5a4a7a', '#1f1c22', 'level'], ['#8a6a2a', '#4a3020', 'sweep'], ['#3f5a44', '#2a2420', 'level']];
+
+// Đồ Codex tập Einstein (kênh lich-su) vào kho chung theo phiếu P1130-02 (Daniel duyệt 30/11/2026). Ảnh ở public/einstein-do/.
+// Khung máy của ảnh xem trước canh TRƯỚC khi ảnh tải xong, nên mỗi tấm Pic2D có một khung ẩn đúng cỡ (tỉ lệ cao/rộng của ảnh).
+const E1_P = 'einstein-do/';
+const E1_AR: Record<string, number> = {
+  'e1-lo2-cay-thu-1.png': 648 / 475, 'e1-lo2-cay-thu-2.png': 643 / 459, 'e1-lo2-cay-thu-3.png': 518 / 399, 'e1-lo2-cay-thu-4.png': 388 / 322,
+  'e1-lo2-cay-thu-5.png': 174 / 322, 'e1-lo2-cay-thu-6.png': 174 / 322, 'e1-lo2-cay-thu-7.png': 174 / 321, 'e1-lo2-cay-thu-8.png': 171 / 332,
+  'e1-lo2-chang1-nn-xa-1.png': 136 / 1497, 'e1-lo2-chang1-nn-xa-2.png': 138 / 1492, 'e1-lo2-chang1-nn-xa-5.png': 198 / 191,
+  'e1-lo2-chang1-nn-xa-6.png': 457 / 513, 'e1-lo2-chang1-nn-xa-7.png': 365 / 369, 'e1-lo2-chang1-nn-xa-8.png': 293 / 290,
+  'e1-lo2-chang1-l4-pk-do-1.png': 424 / 568, 'e1-lo2-chang1-l4-pk-do-2.png': 396 / 227, 'e1-lo2-chang1-l4-pk-do-3.png': 298 / 416,
+  'e1-lo2-chang0-pb-xa-1.png': 391 / 1502, 'e1-lo2-chang0-pb-xa-2.png': 256 / 1380, 'e1-lo2-chang0-pb-xa-3.png': 150 / 1506, 'e1-lo2-chang0-pb-xa-4.png': 188 / 801,
+  'e1-lo2-chang1-pt-xa-1.png': 274 / 1746, 'e1-lo2-chang1-pt-xa-2.png': 243 / 1746, 'e1-lo2-chang1-pt-xa-3.png': 217 / 1740,
+  'e1-lo2-chang1-pp-xa-a-1.png': 247 / 1485, 'e1-lo2-chang1-pp-xa-a-2.png': 250 / 1491, 'e1-lo2-chang1-pp-xa-a-3.png': 175 / 1486, 'e1-lo2-chang1-pp-xa-a-4.png': 175 / 1486,
+  'bnt-nuixa-1.png': 242 / 1766, 'bnt-nuixa-2.png': 242 / 1768,
+  'e1-lo2-ptt-xa-v2-1.png': 149 / 1602, 'e1-lo2-ptt-xa-v2-2.png': 152 / 1602, 'e1-lo2-ptt-xa-v2-3.png': 230 / 1602, 'e1-lo2-ptt-xa-v2-4.png': 120 / 1602,
+};
+const AnhE1: React.FC<{s: string; w: number; pos: V3; nen?: boolean}> = ({s, w, pos, nen}) => { const h = w * E1_AR[s]; return <>
+  <mesh position={[pos[0], pos[1] + h / 2, pos[2]]}><planeGeometry args={[w, h]} /><meshBasicMaterial transparent opacity={0} depthWrite={false} /></mesh>
+  <Pic2D src={E1_P + s} w={w} pos={pos} cast={!nen} contact={!nen} />
+</>; };
+const e1Hang = (ds: [string, number][], gap = 0.4): Prev => d3(() => {
+  const tong = ds.reduce((s, [, w]) => s + w, 0) + gap * (ds.length - 1); let x = -tong / 2;
+  return <>{ds.map(([s, w], i) => { const cx = x + w / 2; x += w + gap; return <AnhE1 key={i} s={s} w={w} pos={[cx, 0, 0]} />; })}</>;
+});
+const e1Dai = (ds: string[], w = 7, buoc = 1.1): Prev => d3(() => <>{ds.map((s, i) => <AnhE1 key={i} s={s} w={w} pos={[0, (ds.length - 1 - i) * buoc, -i * 0.05]} nen />)}</>, {elev: 0.05});
 
 export const PREVIEWS: Record<string, Prev> = {
   // khối 3D từ ảnh Codex, hang Kabuto (src/lib3/khoiTuAnh.tsx)
@@ -433,6 +459,33 @@ export const PREVIEWS: Record<string, Prev> = {
   'gia-nen-sat-ba-chan-cuon-ba-ngon-nen': d3(() => <IronCandleStand pos={[0, 0, 0]} f={F} />, {dark: true, grade: 'darkInterior', elev: 0.15}),
   'ruong-go-cham-o-vom-dem-do-tua-vang': d3(() => <><CarvedChest pos={[0, 0, 0]} /><CarvedChest pos={[1.6, 0, 0]} w={1.1} h={0.8} cushion={false} /></>, {turn: 0.35, elev: 0.2}),
   'guom-deo-hong-chuoi-vang-bao-da-do': d3(() => <HipSword pos={[0, 0.95, 0]} tilt={0} />, {elev: 0.05}),
+  // đồ Codex tập Einstein, phiếu P1130-02
+  'cay-thu-la-giay-cam-do-bon-co': e1Hang([['e1-lo2-cay-thu-1.png', 3.3], ['e1-lo2-cay-thu-2.png', 3.2], ['e1-lo2-cay-thu-3.png', 2.6], ['e1-lo2-cay-thu-4.png', 2.0]]),
+  'la-thu-roi-bon-mau': e1Hang([['e1-lo2-cay-thu-5.png', 0.3], ['e1-lo2-cay-thu-6.png', 0.3], ['e1-lo2-cay-thu-7.png', 0.3], ['e1-lo2-cay-thu-8.png', 0.3]], 0.08),
+  'cay-thong-giay-ba-tang-ba-co': e1Hang([['e1-lo2-chang1-nn-xa-6.png', 4.5], ['e1-lo2-chang1-nn-xa-7.png', 3.3], ['e1-lo2-chang1-nn-xa-8.png', 2.5]]),
+  'cay-trui-la-mua-dong-ba-co': e1Hang([['e1-lo2-chang1-l4-pk-do-1.png', 5.4], ['e1-lo2-chang1-l4-pk-do-2.png', 2.3], ['e1-lo2-chang1-l4-pk-do-3.png', 4.2]]),
+  'thuyen-buom-trang-nho-o-xa': e1Hang([['e1-lo2-chang1-nn-xa-5.png', 1.2]]),
+  'dai-radio-go-co-mat-kim-tat-va-sang': d3(() => <>
+    <KhoiDun src={E1_P + 'e1-lo2-cabin-do-1.png'} w={0.6} depth={0.2} ar={757 / 985} pos={[-0.38, 0, 0]} rotY={0.35} />
+    <KhoiDun src={E1_P + 'e1-lo2-cabin-do-2.png'} w={0.6} depth={0.2} ar={751 / 973} pos={[0.38, 0, 0]} rotY={0.35} />
+  </>),
+  'ghe-bap-benh-go-nau-sam': d3(() => <KhoiDun src={E1_P + 'e1-lo2-cabin-do-3.png'} w={0.8} depth={0.5} ar={829 / 579} rotY={0.4} />),
+  'thuyen-go-cheo-mui-nhon': d3(() => <KhoiDun src={E1_P + 'e1-lo2-cabin-do-4.png'} w={3} depth={0.8} ar={270 / 1838} rotY={0.3} />, {elev: 0.25}),
+  'day-nha-pho-chau-au-nam-tang-mai-xam': e1Dai(['e1-lo2-chang0-pb-xa-1.png']),
+  'day-nha-pho-vang-bon-tang': e1Dai(['e1-lo2-chang0-pb-xa-2.png']),
+  'bong-mai-pho-xa-xam-xanh': e1Dai(['e1-lo2-chang0-pb-xa-3.png']),
+  'tau-dien-vang-hai-toa': e1Dai(['e1-lo2-chang0-pb-xa-4.png'], 5),
+  'thanh-pho-xa-thap-nha-tho-doi-xanh': e1Dai(['e1-lo2-chang1-pt-xa-1.png']),
+  'day-nha-mai-do-dau-hoi-bac': e1Dai(['e1-lo2-chang1-pt-xa-2.png']),
+  'mai-ngoi-do-ong-khoi-cua-mai': e1Dai(['e1-lo2-chang1-pt-xa-3.png']),
+  'doi-xanh-hai-sac-ven-ho': e1Dai(['e1-lo2-chang1-nn-xa-1.png']),
+  'mat-ho-xanh-gon-sang': e1Dai(['e1-lo2-chang1-nn-xa-2.png']),
+  'rang-cay-thu-cam-vang': e1Dai(['e1-lo2-chang1-pp-xa-a-1.png']),
+  'rang-cay-xuan-xanh-hoa-hong': e1Dai(['e1-lo2-chang1-pp-xa-a-2.png']),
+  'bai-co-thu-loi-di-cong': e1Dai(['e1-lo2-chang1-pp-xa-a-3.png']),
+  'bai-co-xanh-loi-di-hoa-trang': e1Dai(['e1-lo2-chang1-pp-xa-a-4.png']),
+  'nui-xa-xanh-xam-hai-dai': e1Dai(['bnt-nuixa-1.png', 'bnt-nuixa-2.png']),
+  'bo-bon-dai-que-xanh-xam': e1Dai(['e1-lo2-ptt-xa-v2-1.png', 'e1-lo2-ptt-xa-v2-2.png', 'e1-lo2-ptt-xa-v2-3.png', 'e1-lo2-ptt-xa-v2-4.png'], 7, 1.0),
 };
 
 // ---------------------------------------------------------------- the three kinds of preview

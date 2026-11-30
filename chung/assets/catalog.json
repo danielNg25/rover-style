@@ -4040,5 +4040,235 @@
   "hop_voi": "hang đá, nhà kho, phòng thí nghiệm cổ, phòng thuốc, hầm bí mật",
   "goi": "<MonHang mon=\"ke-go-thap-ba-lo-dat-nau-do-xam\" pos={[x, 0, z]} rotY={0} scale={1} />  (bảng thông số MON_HANG trong cùng file)",
   "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cay-thu-la-giay-cam-do-bon-co",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thu lá giấy cam đỏ, bốn cỡ",
+  "mo_ta": "Bốn cây lá thu cắt giấy, thân nâu, tán lá cam, đỏ, vàng, xanh rêu rời từng lá; cỡ 1 lớn tán rộng, 2 thân cong, 3 vừa, 4 nhỏ. Cao thật 3–5,5 m. tấm phẳng giấy cắt (Pic2D), đứng thẳng trên đất, đổ bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "sân trường, công viên, phố mùa thu, ngoài cửa sổ",
+  "goi": "<Pic2D src=\"einstein-do/e1-lo2-cay-thu-1.png\" w={3.3} pos={[x, 0, z]} />  (số 1–4; w = cao × rộng/cao của ảnh: 1 0,73, 2 0,71, 3 0,77, 4 0,83)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "la-thu-roi-bon-mau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Lá thu rời, bốn màu",
+  "mo_ta": "Bốn chiếc lá rời: vàng nghệ, đỏ hồng, xanh rêu, cam có nếp gập; dài khoảng 0,12 m. Rải trên đất hoặc bay. tấm phẳng giấy cắt (Pic2D), đứng thẳng trên đất, đổ bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "đất sân, vỉa hè, bậu cửa mùa thu",
+  "goi": "<Pic2D src=\"einstein-do/e1-lo2-cay-thu-5.png\" w={0.12} pos={[x, 0, z]} cast={false} contact={false} />  (số 5–8)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-giay-ba-tang-ba-co",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông giấy nhiều tầng, ba cỡ",
+  "mo_ta": "Ba cây thông tán nhiều tầng răng cưa, hai sắc xanh (tầng trong sẫm), thân nâu ngắn. Cao thật 2,5–5 m. tấm phẳng giấy cắt (Pic2D), đứng thẳng trên đất, đổ bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "ven hồ, núi, rừng ôn đới, cảnh tuyết",
+  "goi": "<Pic2D src=\"einstein-do/e1-lo2-chang1-nn-xa-6.png\" w={4.5} pos={[x, 0, z]} />  (số 6 lớn, 7 vừa, 8 nhỏ; rộng ≈ cao)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-trui-la-mua-dong-ba-co",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây trụi lá mùa đông, ba cỡ",
+  "mo_ta": "Ba cây trụi lá nâu xám, cành mảnh xoè: 1 tán rộng gốc to, 2 cao gầy, 3 thấp xoè. Cao thật 3–5 m. tấm phẳng giấy cắt (Pic2D), đứng thẳng trên đất, đổ bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "cảnh đông, sân nhà, phố cũ, nghĩa trang",
+  "goi": "<Pic2D src=\"einstein-do/e1-lo2-chang1-l4-pk-do-1.png\" w={5.4} pos={[x, 0, z]} />  (số 1–3; rộng/cao: 1 1,34, 2 0,57, 3 1,40)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thuyen-buom-trang-nho-o-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Thuyền buồm trắng nhỏ ở xa",
+  "mo_ta": "Thuyền buồm hai cánh buồm trắng ngà, thân gỗ nâu; đặt trên mặt hồ ở lớp xa. tấm phẳng giấy cắt (Pic2D), đứng thẳng trên đất, đổ bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "hồ, vịnh, bờ biển ở lớp xa",
+  "goi": "<Pic2D src=\"einstein-do/e1-lo2-chang1-nn-xa-5.png\" w={1.2} pos={[x, 0, z]} cast={false} contact={false} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dai-radio-go-co-mat-kim-tat-va-sang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đài radio gỗ cổ, mặt kim tắt và sáng",
+  "mo_ta": "Đài radio để bàn thập niên 1930–40: hộp gỗ nâu bo tròn, khe loa bên trái, mặt kim tròn và hai núm. Hai bản: 1 tắt (mặt kim trắng), 2 đang mở (mặt kim vàng sáng, đèn nhỏ). Rộng 0,6 m. khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "phòng khách, cabin, văn phòng thời chiến, quán",
+  "goi": "<KhoiDun src=\"einstein-do/e1-lo2-cabin-do-1.png\" w={0.6} depth={0.2} ar={757 / 985} pos={[x, y, z]} />  (bản mở: cabin-do-2)",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ghe-bap-benh-go-nau-sam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế bập bênh gỗ nâu sẫm",
+  "mo_ta": "Ghế bập bênh nan lưng cao, chân cong, gỗ nâu đỏ sẫm, nhìn nghiêng. Rộng 0,8 m. khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "hiên nhà, cabin, phòng khách cũ",
+  "goi": "<KhoiDun src=\"einstein-do/e1-lo2-cabin-do-3.png\" w={0.8} depth={0.5} ar={829 / 579} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "thuyen-go-cheo-mui-nhon",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Thuyền gỗ chèo mũi nhọn",
+  "mo_ta": "Thuyền gỗ nhỏ dài, hai đầu nhọn, mạn nâu, lòng sẫm có băng ngồi; nhìn ngang. Dài khoảng 3 m. khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "bờ hồ, bến sông, cầu tàu gỗ",
+  "goi": "<KhoiDun src=\"einstein-do/e1-lo2-cabin-do-4.png\" w={3} depth={0.8} ar={270 / 1838} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "day-nha-pho-chau-au-nam-tang-mai-xam",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy nhà phố châu Âu năm tầng, mái xám",
+  "mo_ta": "Dãy năm khối nhà phố cổ điển kiểu Berlin, tường kem và xám xen nhau, nhiều hàng cửa sổ, mái xám có cửa sổ mái. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "phố Berlin, Paris, Vienna đầu thế kỷ 20",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang0-pb-xa-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nha-pho-vang-bon-tang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy nhà phố vàng ba tầng",
+  "mo_ta": "Dãy nhà phố thấp hơn, tường vàng kem, ba hàng cửa sổ, mái nâu đỏ phẳng; làm lớp giữa sau dãy năm tầng. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "phố châu Âu, quảng trường",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang0-pb-xa-2.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-mai-pho-xa-xam-xanh",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng mái phố rất xa, xám xanh",
+  "mo_ta": "Đường bóng mái nhà, ống khói và một ngọn tháp, một sắc xám xanh; lớp xa nhất của thành phố. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "mọi cảnh thành phố châu Âu",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang0-pb-xa-3.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "tau-dien-vang-hai-toa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Tàu điện vàng hai toa",
+  "mo_ta": "Tàu điện thành phố hai toa vàng sọc trắng, cần lấy điện trên nóc, nhìn ngang. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "phố châu Âu đầu thế kỷ 20 ở lớp giữa hoặc xa",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang0-pb-xa-4.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "thanh-pho-xa-thap-nha-tho-doi-xanh",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Thành phố xa có tháp nhà thờ đôi, đồi xanh",
+  "mo_ta": "Bóng thành phố nhạt dưới dãy đồi xanh lam, hai tháp nhà thờ nhọn ở giữa. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "thị trấn Đức, Thụy Sĩ, Áo ở lớp xa",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pt-xa-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nha-mai-do-dau-hoi-bac",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy nhà mái đỏ đầu hồi bậc thang",
+  "mo_ta": "Dãy nhà phố cổ tường kem xám, mái ngói đỏ, đầu hồi bậc thang kiểu Bắc Âu. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "phố cổ Đức, Hà Lan, Thụy Sĩ",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pt-xa-2.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "mai-ngoi-do-ong-khoi-cua-mai",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Mái ngói đỏ có ống khói và cửa sổ mái",
+  "mo_ta": "Một mặt mái ngói đỏ dài, hai ống khói gạch, một cửa sổ mái; làm lớp gần dưới khung cửa sổ tầng cao. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "ngoài cửa sổ phòng áp mái, phố cổ",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pt-xa-3.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "doi-xanh-hai-sac-ven-ho",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy đồi xanh hai sắc ven hồ",
+  "mo_ta": "Dãy đồi thấp thoải, hai sắc xanh lục nhạt và sẫm chồng nhau. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "bờ hồ, đồng quê ôn đới",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-nn-xa-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "mat-ho-xanh-gon-sang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Mặt hồ xanh có gợn sáng",
+  "mo_ta": "Dải mặt hồ xanh lam, vài vệt gợn sáng, mép bờ cát nhạt. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "hồ, sông rộng, vịnh lặng",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-nn-xa-2.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-cay-thu-cam-vang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng cây thu cam vàng",
+  "mo_ta": "Rặng cây tán tròn xếp chồng, cam, vàng, xanh rêu, thân ngắn. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "khuôn viên, công viên, ven làng mùa thu",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pp-xa-a-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-cay-xuan-xanh-hoa-hong",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng cây xuân xanh, vài cây hoa hồng",
+  "mo_ta": "Rặng cây tán tròn xanh non, xen hai cây hoa hồng phấn. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "khuôn viên, công viên mùa xuân",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pp-xa-a-2.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bai-co-thu-loi-di-cong",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bãi cỏ thu có lối đi cong",
+  "mo_ta": "Dải bãi cỏ vàng xanh, bụi cam, lá rơi, một lối đi xám uốn cong. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "khuôn viên, công viên mùa thu (lớp giữa)",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pp-xa-a-3.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bai-co-xanh-loi-di-hoa-trang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bãi cỏ xanh có lối đi và bụi hoa trắng",
+  "mo_ta": "Dải bãi cỏ xanh, bụi hoa trắng, lối đi xám uốn cong. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "khuôn viên, công viên mùa xuân hè (lớp giữa)",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-chang1-pp-xa-a-4.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "nui-xa-xanh-xam-hai-dai",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Núi xa xanh xám, hai dải",
+  "mo_ta": "Hai dải núi xa một sắc xanh xám nhạt, sống núi mềm, không chia hai màu; dải 1 có đỉnh chính lệch phải, dải 2 lệch trái. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "lớp xa nhất mọi cảnh ngoài trời có núi",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/bnt-nuixa-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)  (bản 2: bnt-nuixa-2.png)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bo-bon-dai-que-xanh-xam",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bộ bốn dải quê xanh xám: đồi, cây xa, cây gần, bụi",
+  "mo_ta": "Bốn dải xếp lớp cho cảnh quê ôn đới trời mù: 1 đồi xa nhạt, 2 hàng cây xa xám xanh, 3 hàng cây gần có thân, 4 dải bụi thấp. dải nền xa phẳng, một sắc, nền trong suốt; vẽ lên một tấm <Plate> bằng LopXaAnh (mỗi dải một độ xa riêng, không gộp hai dải vào một tấm). Ảnh gốc Codex: public/einstein-do/ (tập lich-su/einstein, đã lên hình trong tập). Vào kho theo phiếu P1130-02 (Daniel duyệt 30/11/2026).",
+  "hop_voi": "ngoài cửa sổ văn phòng, khuôn viên, đồng quê",
+  "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-ptt-xa-v2-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)  (số 1–4, mỗi dải một độ xa)",
+  "code": "src/lib3/lopXaAnh.tsx"
  }
 ]
