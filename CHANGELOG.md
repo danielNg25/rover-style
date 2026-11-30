@@ -11,6 +11,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 - **Thêm đồ cho bộ khuôn nhân vật (phiếu P1130-01), chỉ thêm trường tuỳ chọn.** Đầu lâu `skull`, má hóp `hollow`, kính `goggles`, mặt nạ thở `gasMask`, nếp cằm `chinLines`, râu ngắn `beardShort`, mũ `cap.kind` `bowler`/`pillbox`/`cowl`, váy ngắn `skirtStyle: 'short'` + `skirtBands`, áo rách `tatter`, khăn quàng `neckScarf`, giáp `plate`/`pauldrons`/`bracers`, khiên tam giác `shield.shape: 'tri'`. Daniel cho Red Skull da đỏ ngoài `SKINS`. `chung/src/mould/draw.ts`. Hình không đổi khi không khai trường mới (dàn cap-1 57 người, 2 cỡ: 0 điểm ảnh khác).
 - **Kho chung thêm 23 món đồ Codex của tập Einstein (phiếu P1130-02, Daniel: "Duyệt cả hai").** Cây thu bốn cỡ, lá thu rời, cây thông ba cỡ, cây trụi lá ba cỡ, thuyền buồm xa (Pic2D); đài radio gỗ tắt/mở, ghế bập bênh, thuyền gỗ chèo (KhoiDun); 15 dải nền xa (dãy nhà phố, mái phố xa, tàu điện, thành phố tháp đôi, nhà đầu hồi bậc, mái ngói, đồi và mặt hồ, rặng cây thu/xuân, bãi cỏ có lối đi, núi xa, bộ bốn dải quê). Thêm `chung/src/lib3/lopXaAnh.tsx` (LopXaAnh chép nguyên văn từ kênh lich-su) để gọi các dải nền xa; 23 ảnh xem trước trong `chung/src/catalog/Catalog.tsx`; 23 mục trong `chung/assets/catalog.json`; ảnh ở `chung/public/einstein-do/`. Chỉ thêm, không sửa hàm có sẵn: dựng lại thì hình không đổi.
 
+### Dọn tranh gen (Daniel 30/11: "ừ xoá đi")
+
+- **Bỏ tranh gen và lời tả của tập Einstein khỏi `gen/`.** 8 tấm `gen/e1-*.png` và 10 lời tả `gen/prompts/e1-*.txt` đã vào git (cùng các file chưa vào git của tập) chuyển vào Thùng rác của máy. Các món đã cắt vẫn ở `public/einstein-do/`; kho chung và code không nạp file nào trong `gen/`, dựng lại thì hình không đổi.
+
 ## 2026-11-29
 
 ### Engine (Daniel duyệt 29/11)
