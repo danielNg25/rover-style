@@ -147,10 +147,20 @@ export type Spec = {
    *  shield: khiên tròn cầm trước người (rim, mid vòng ngoài và vòng giữa, centre tâm, star ngôi sao). */
   gaunt?: number;
   jacket?: {shirt?: string; lapel?: string; epaulets?: string; belt?: string; buttons?: string; pockets?: boolean};
-  skirtStyle?: 'pencil'; highWaist?: number; braces?: string;
+  skirtStyle?: 'pencil' | 'short'; highWaist?: number; braces?: string;
   star?: string; stripes?: [string, string]; straps?: string;
-  cap?: {kind: 'steel' | 'garrison'; color: string; trim?: string; mark?: string; wings?: string};
-  shield?: {rim: string; mid: string; centre: string; star: string; fist?: string; x?: number; y?: number; r?: number};
+  cap?: {kind: 'steel' | 'garrison' | 'bowler' | 'pillbox' | 'cowl'; color: string; trim?: string; mark?: string; wings?: string};
+  shield?: {rim: string; mid: string; centre: string; star: string; fist?: string; x?: number; y?: number; r?: number; shape?: 'tri'};
+  /** ---- THỬ 30/11/2026 (tập cap-1, lô chương 6–10 và mở đầu) ----
+   *  skull: đầu lâu (Red Skull): socket = màu hốc mắt và khe mũi, hollow = màu má hóp (mặc định tối hơn da 22 %); da đầu lâu do palette (da đỏ ngoài SKINS: Daniel cho phép).
+   *  hollow 0..1: má hóp và thái dương trũng (người đói). goggles {frame, lens, glint?}: kính bảo hộ che mắt. gasMask {color, filter?}: mặt nạ thở che nửa dưới mặt.
+   *  chinLines: màu ba nếp dọc ở cằm. beardShort: màu râu ngắn bám đường hàm và dải ria (`beard` cũ là râu đầy). cap.kind thêm 'bowler' (mũ quả dưa), 'pillbox' (mũ nhỏ nghiêng), 'cowl' (mũ trùm có chữ A và cánh nhỏ). skirtStyle 'short' + skirtBands (các màu dải váy).
+   *  tatter {mud, under?}: áo rách, lấm bùn. neckScarf {color}: khăn quàng cổ có đuôi. plate {color, trim, inset?, discs?}: giáp ngực. pauldrons {color, trim?}: vai giáp.
+   *  bracers: màu hai tay giáp (cẳng tay). shield.shape 'tri': khiên tam giác. */
+  skull?: {socket: string; hollow?: string}; hollow?: number; beardShort?: string;
+  goggles?: {frame: string; lens: string; glint?: string}; gasMask?: {color: string; filter?: string}; chinLines?: string;
+  tatter?: {mud: string; under?: string}; neckScarf?: {color: string}; skirtBands?: string[];
+  plate?: {color: string; trim: string; inset?: string; discs?: string}; pauldrons?: {color: string; trim?: string}; bracers?: string;
 };
 /** The part of the mould space a figure can reach (arms spread or raised); the texture covers exactly this. */
 export const BOX = {x: -240, y: -24, w: 1024, h: 1244};   // widened 22/11/2026: Doom's shoulders are broad, and his spread arms reach x -228 and 772
@@ -178,6 +188,7 @@ const K0 = {skinA: '#dba57d', skinB: '#cb9875', skinC: '#b98a6e', skin: '#cb9875
 let K = {...K0};
 /** set from the figure being drawn (drawFigureBase): gloves over the hands, stone plates, a metal sheen */
 let THIN_A = 1, THIN_L = 1;   // thử: tay, chân mảnh (spec.gaunt)
+let BRACER: string | null = null;
 let FIRE_BODY = false, GLOVE: {a: string; d: string} | null = null, ROCK: RockBody | null = null, SHEEN: string | null = null, ROLLED = false;
 export type Palette = Partial<typeof K0>;
 /** CHANNEL ADD-ONS (23/11/2026). A channel registers painters from its own folder; a figure asks for them with `spec.addOns`.
@@ -358,6 +369,8 @@ const headFront = (c: C, s: Spec) => {
   const jaw = `C${jn.slice(0, 6).join(' ')} L${jn[6]},${jn[7]} C${jn.slice(8).join(' ')}`;
   const face = `M81,300 C81,${h.skull + 60} 190,${h.skull} 272,${h.skull} C354,${h.skull} 463,${h.skull + 60} 463,300 ${jaw} Z`;
   fillP(c, face, skin);
+  if (s.skull) skullFace(c, s, face);
+  if (s.hollow) hollowCheeks(c, s, face);
   if (ROCK) rockTex(c, face, 50, 90, 490, 590);
   if (ROCK?.arm) { const m = 'M166,398 L232,376 L312,376 L378,398 L396,486 L330,530 L214,530 L148,486 Z'; fillP(c, m, K.skinB); strokeP(c, m, ROCK.crack, 8, 'butt'); }
   if (s.blush) ([132, 412] as number[]).forEach((bx) => { const g = s.blush + '66'; c.save(); c.clip(new Path2D(face)); c.translate(0, 404 * (1 - 0.62)); c.scale(1, 0.62); ell(c, bx, 404, 40, 40, g); c.restore(); });
@@ -365,6 +378,7 @@ const headFront = (c: C, s: Spec) => {
   if (!s.noEyes) { eye(c, 'L', e, skin, white, dy * 0.4, s.lashes); eye(c, 'R', e, skin, white, dy * 0.4, s.lashes); }
   if (s.browFront) { const by = 192 + (e.browY ?? 0) * 0.62 + dy * 0.4; brow(c, 'L', e.brow, by, 17); brow(c, 'R', e.brow, by, 17); }
   if (s.beard) { fillP(c, 'M84,330 Q110,372 180,384 Q272,360 364,384 Q434,372 460,330 Q470,470 400,560 Q272,640 144,560 Q74,470 84,330 Z', s.beard); fillP(c, blade([190, 404], [354, 404], 14, 26), shadeHex(s.beard, 1.12)); }
+  if (s.beardShort) beardTrim(c, s.beardShort, face);
   mouth(c, e.mouth, dy, s.lips);
   if (s.scar?.paint) scarMarks(c, s.scar, face);
   if (s.sideLocks && !bald) {   // a lock down each side of the face, over the edge of the cheek, to below the jaw
@@ -372,6 +386,7 @@ const headFront = (c: C, s: Spec) => {
     strokeP(c, 'M74,310 Q60,440 86,576 M470,310 Q484,440 458,576', K.hairLine, 4);
   }
   if (s.goatee) { fillP(c, 'M224,502 Q272,486 320,502 Q314,570 272,600 Q230,570 224,502 Z', s.goatee); fillP(c, blade([272, 506], [272, 584], 2, 8), shadeHex(s.goatee, 1.25)); }
+  if (s.chinLines) chinMarks(c, s);
   if (s.moustache) fillP(c, 'M272,408 Q236,386 196,404 Q170,414 158,392 Q160,428 196,430 Q238,434 272,418 Q306,434 348,430 Q384,428 386,392 Q374,414 348,404 Q308,386 272,408 Z', s.moustache);
   if (s.scarf) {
     const d = shadeHex(s.scarf, 0.78);
@@ -391,6 +406,7 @@ const headFront = (c: C, s: Spec) => {
     [[196, top + 92, '#c0243a'], [272, top + 84, '#2a8a5a'], [348, top + 92, '#c0243a']].forEach(([x, y, col]) => { ell(c, x as number, y as number, 14, 11, col as string); glint(c, (x as number) - 4, (y as number) - 4, 9); });
   }
   runAddOns(c, s, 'head');
+  if (s.gasMask || s.goggles) gearFace(c, s);
 };
 /** a small four-pointed sparkle */
 function glint(c: C, x: number, y: number, r: number) { fillP(c, `M${x},${y - r} Q${x + r * 0.18},${y - r * 0.18} ${x + r},${y} Q${x + r * 0.18},${y + r * 0.18} ${x},${y + r} Q${x - r * 0.18},${y + r * 0.18} ${x - r},${y} Q${x - r * 0.18},${y - r * 0.18} ${x},${y - r} Z`, '#ffffff'); }
@@ -536,6 +552,7 @@ const arm = (c: C, side: 'L' | 'R', p: ArmPose, sleeve: string, edge: string, ri
   // forearm: a sleeve that widens toward the cuff
   const d = `M-33,0 Q-36,-34 0,-34 Q36,-34 33,0 L43,${FL - 6} Q43,${FL + 8} 30,${FL + 8} L-30,${FL + 8} Q-43,${FL + 8} -43,${FL - 6} Z`;
   if (rim) strokeP(c, d, rim, 6); fillP(c, d, sleeve); if (ROLLED) rolledSleeve(c, FL, edge); if (ROCK || SHEEN) armLook(c, FL, 36, d); if (!ROLLED) seg(c, -41, FL - 12, 41, FL - 12, 3, edge, 'butt');
+  if (BRACER) { c.fillStyle = BRACER; c.beginPath(); c.roundRect(-45, FL * 0.34, 90, FL * 0.66 - 6, 8); c.fill(); seg(c, -44, FL * 0.34 + 10, 44, FL * 0.34 + 10, 4, shadeHex(BRACER, 0.66), 'butt'); }
   if (GLOVE) { c.fillStyle = GLOVE.a; c.beginPath(); c.roundRect(-45, FL - 18, 90, 28, 8); c.fill(); }
   c.restore();
   c.restore();
@@ -1108,6 +1125,7 @@ const scarMarks = (c: C, sc: NonNullable<Spec['scar']>, face: string) => {
 
 const chestExtras = (c: C, s: Spec) => {
   if (s.skirt && s.skirtStyle === 'pencil') pencilSkirt(c, s.skirt);
+  else if (s.skirt && s.skirtStyle === 'short') shortSkirt(c, s);
   else if (s.skirt) {   // drawn over the legs and the hip piece: a bell from the waistband to the ankles, folds, a hem band
     const d = shadeHex(s.skirt, 0.78), l = shadeHex(s.skirt, 1.12);
     fillP(c, 'M178,858 L366,858 L412,1126 Q272,1150 132,1126 Z', s.skirt);
@@ -1124,6 +1142,10 @@ const chestExtras = (c: C, s: Spec) => {
   if (s.apron) { const d = shadeHex(s.apron, 0.76); strokeP(c, 'M226,640 Q210,600 200,572 M318,640 Q334,600 344,572', d, 9); fillP(c, 'M222,636 L322,636 L330,760 L356,772 L366,940 Q272,958 178,940 L188,772 L214,760 Z', s.apron); strokeP(c, 'M188,772 Q272,790 356,772', d, 6); fillP(c, 'M240,820 L304,820 L300,880 L244,880 Z', d); }
   if (s.emblem) { fillP(c, 'M272,640 L318,706 L272,772 L226,706 Z', shadeHex(s.emblem, 0.7)); fillP(c, 'M272,654 L308,706 L272,758 L236,706 Z', s.emblem); }
   costumeExtras(c, s);
+  if (s.tatter) tatterDraw(c, s);
+  if (s.plate) plateDraw(c, s);
+  if (s.neckScarf) neckScarfDraw(c, s);
+  if (s.pauldrons) pauldronDraw(c, s);
   runAddOns(c, s, 'chest');
 };
 // ---------- dáng đánh nhau (23/11/2026): chỉ chạy khi posture có `hanh` ----------
@@ -1188,6 +1210,7 @@ const drawFigureBase = (c: C, s: Spec) => {
   K = {...K0, ...(s.palette ?? {})};
   if (s.palette?.skinB && !s.palette.skin) K.skin = s.palette.skinB;
   THIN_A = 1 - 0.34 * (s.gaunt ?? 0); THIN_L = 1 - 0.32 * (s.gaunt ?? 0);
+  BRACER = s.bracers ?? null;
   GLOVE = s.suit?.glove ? {a: s.suit.glove, d: s.suit.gloveDark ?? shadeHex(s.suit.glove, 0.72)} : null; ROCK = s.rock ?? null; SHEEN = s.sheen ?? null; ROLLED = !!s.rolled && s.outfit === 'vest';
   const back = s.view === 'back', hd = s.head ?? {}, u = upperT(s);
   const hs = s.headK ?? (s.build === 'adult' ? 0.8 : 1);   // Doom's masked face is the size of any adult's face; only the hood adds to it
@@ -1459,7 +1482,7 @@ export const paintLooseArm = (canvas: HTMLCanvasElement, s: Spec, a: LooseArm, s
   const c = canvas.getContext('2d')!;
   c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, w, h); c.setTransform(scale, 0, 0, scale, -B.x * scale, -B.y * scale);
   K = {...K0, ...(s.palette ?? {})}; if (s.palette?.skinB && !s.palette.skin) K.skin = s.palette.skinB;
-  GLOVE = null; ROCK = null; SHEEN = null;
+  GLOVE = null; ROCK = null; SHEEN = null; BRACER = null;
   if (a.gauntlet) {
     const kind = a.hand ?? 'open', keep = {skin: K.skin, skinDark: K.skinDark}; K.skin = K.plate; K.skinDark = K.plateLine;
     c.save(); c.rotate(((a.wrist ?? 0) * Math.PI) / 180); c.scale(1.4, 1.14); hand(c, kind, a.out ?? 1);
@@ -1567,6 +1590,7 @@ const hairDeco = (c: C, s: Spec) => {
 
 // ---- mũ ----
 const capDraw = (c: C, s: Spec) => {
+  if (capDraw2(c, s)) return;
   const cp = s.cap!, col = cp.color, d = shadeHex(col, 0.7), l = mixHex(col, '#ffffff', 0.16), mark = cp.mark;
   if (cp.kind === 'steel') {
     fillP(c, 'M54,238 C38,80 166,-20 272,-20 C378,-20 506,80 490,238 Q272,170 54,238 Z', col);
@@ -1589,9 +1613,149 @@ const capDraw = (c: C, s: Spec) => {
 // ---- khiên ----
 const shieldDraw = (c: C, s: Spec) => {
   const sh = s.shield!, x = sh.x ?? 190, y = sh.y ?? 800, r = sh.r ?? 140;
+  if (sh.shape === 'tri') {   // khiên tam giác sơn (bộ diễn sân khấu): vai phẳng, mũi nhọn; dải xanh có sao ở trên, sọc đỏ trắng ở dưới
+    const P = (k: number) => `M${x - r * k},${y - r * 1.0 * k} L${x + r * k},${y - r * 1.0 * k} L${x + r * k * 0.96},${y + r * 0.35 * k} Q${x + r * 0.5 * k},${y + r * 1.0 * k} ${x},${y + r * 1.3 * k} Q${x - r * 0.5 * k},${y + r * 1.0 * k} ${x - r * k * 0.96},${y + r * 0.35 * k} Z`;
+    fillP(c, P(1.07), shadeHex(sh.rim, 0.62)); fillP(c, P(1), sh.rim);
+    c.save(); c.clip(new Path2D(P(0.86)));
+    for (let i = 0; i < 7; i++) { c.fillStyle = i % 2 ? sh.mid : sh.rim; c.fillRect(x - r, y - r * 0.2 + i * r * 0.27, r * 2, r * 0.27 + 1); }
+    c.fillStyle = sh.centre; c.fillRect(x - r, y - r * 1.1, r * 2, r * 0.9);
+    c.restore();
+    fillP(c, starPath(x, y - r * 0.55, r * 0.3), sh.star);
+    c.fillStyle = sh.fist ?? '#6d4a2e'; c.beginPath(); c.roundRect(x - r - 12, y - 4, 58, 66, 22); c.fill(); seg(c, x - r + 20, y + 16, x - r + 20, y + 52, 3, shadeHex(sh.fist ?? '#6d4a2e', 0.65), 'butt');
+    return;
+  }
   ell(c, x + 6, y + 8, r + 4, r + 4, 'rgba(40,30,20,0.18)');
   ell(c, x, y, r + 5, r + 5, shadeHex(sh.rim, 0.62)); ell(c, x, y, r, r, sh.rim); ell(c, x, y, r * 0.78, r * 0.78, sh.mid); ell(c, x, y, r * 0.56, r * 0.56, sh.rim); ell(c, x, y, r * 0.38, r * 0.38, sh.centre);
   fillP(c, starPath(x, y, r * 0.31), sh.star);
   c.fillStyle = sh.fist ?? '#6d4a2e'; c.beginPath(); c.roundRect(x - r - 12, y + 6, 58, 66, 22); c.fill(); strokeP(c, `M${x - r + 8},${y + 24} L${x - r + 8},${y + 58}`, shadeHex(sh.fist ?? '#6d4a2e', 0.65), 3); seg(c, x - r + 20, y + 22, x - r + 20, y + 58, 3, shadeHex(sh.fist ?? '#6d4a2e', 0.65), 'butt');
   strokeP(c, `M${x - r * 0.74},${y - r * 0.42} A${r * 0.86},${r * 0.86} 0 0 1 ${x - r * 0.2},${y - r * 0.84}`, 'rgba(255,255,255,0.28)', 8);
+};
+
+// ======================================================================================================================================
+// THỬ 30/11/2026 (tập cap-1, lô chương 6–10 và đoạn mở đầu): CHỈ THÊM. Trường nào không khai báo thì hình KHÔNG đổi. Mảng phẳng, không gradient.
+// ======================================================================================================================================
+const mirrorD = (d: string) => d.replace(/(-?\d+(\.\d+)?),(-?\d+(\.\d+)?)/g, (_m, x, _a, y) => `${544 - Number(x)},${y}`);
+const both = (c: C, d: string, col: string) => { fillP(c, d, col); fillP(c, mirrorD(d), col); };
+
+/** đầu lâu (Red Skull): hốc mắt, gờ mày, má hóp, mũi hai khe, môi mỏng; vẽ ngay trên mặt, TRƯỚC mắt chuẩn (mắt vẫn do `matChuan` vẽ trong hốc) */
+const skullFace = (c: C, s: Spec, face: string) => {
+  const sk = s.skull!, dk = sk.socket, mid = sk.hollow ?? shadeHex(K.skinB, 0.78), dy = (s.faceDy ?? 0) * 0.4;
+  c.save(); c.clip(new Path2D(face)); c.translate(0, dy);
+  both(c, 'M96,250 L128,214 L214,206 L272,226 L272,360 L240,398 L176,402 L120,370 Z', dk);                 // hai hốc mắt nối qua sống mũi
+  both(c, 'M84,226 L132,196 L220,190 L272,210 L272,226 L214,206 L128,214 L96,250 Z', mid);                // gờ mày
+  both(c, 'M84,392 Q150,404 200,456 Q214,500 182,530 Q132,536 110,484 Q86,444 84,392 Z', mid);            // má hóp
+  both(c, 'M236,402 L254,402 L262,452 L246,470 L232,440 Z', dk);                                           // hai khe mũi
+  both(c, 'M110,300 L90,262 L104,232 L124,300 Z', mid);                                                    // thái dương trũng
+  c.restore();
+  const t = 450 + dy;
+  fillP(c, `M196,${t + 26} Q272,${t + 40} 348,${t + 26} L344,${t + 34} Q272,${t + 48} 200,${t + 34} Z`, dk);   // môi mỏng: một vệt tối
+};
+/** má hóp, thái dương trũng (người đói, tù binh): hai mảng tối phẳng dưới gò má; k 0..1 */
+const hollowCheeks = (c: C, s: Spec, face: string) => {
+  const k = Math.max(0, Math.min(1, s.hollow ?? 0)), col = mixHex(K.skinB, K.skinDark, 0.25 + 0.4 * k);
+  c.save(); c.clip(new Path2D(face));
+  both(c, `M96,412 Q142,422 ${184 - 4 * k},470 Q${186 - 4 * k},498 162,510 Q122,500 100,456 Z`, col);
+  both(c, 'M84,250 L108,238 L118,300 L96,306 Z', col);
+  c.restore();
+};
+/** kính bảo hộ và mặt nạ thở (lính Hydra): vẽ ĐÈ lên mặt, sau mắt chuẩn; kính che mắt nên không lộ mặt */
+const gearFace = (c: C, s: Spec) => {
+  const dy = (s.faceDy ?? 0) * 0.4;
+  c.save(); c.translate(0, dy);
+  if (s.gasMask) {
+    const m = s.gasMask, d = shadeHex(m.color, 0.66), l = shadeHex(m.color, 1.25);
+    fillP(c, 'M100,352 Q272,330 444,352 Q462,470 404,556 Q272,614 140,556 Q82,470 100,352 Z', m.color);
+    strokeP(c, 'M100,352 Q272,330 444,352', d, 8); strokeP(c, 'M272,370 L272,596', d, 4);
+    [140, 404].forEach((x) => { ell(c, x, 474, 40, 40, d); ell(c, x, 474, 32, 32, m.filter ?? shadeHex(m.color, 1.18)); [-14, 0, 14].forEach((o) => seg(c, x - 22, 474 + o, x + 22, 474 + o, 4, d, 'butt')); });
+    fillP(c, 'M232,470 L312,470 L322,540 Q272,566 222,540 Z', d); [492, 512, 532].forEach((y) => seg(c, 238, y, 306, y, 4, l, 'butt'));
+  }
+  if (s.goggles) {
+    const g = s.goggles, d = shadeHex(g.frame, 0.7);
+    seg(c, 40, 296, 504, 296, 30, g.frame, 'butt');                                         // dây kính quanh đầu
+    ([202, 342] as number[]).forEach((x) => { ell(c, x + 10, 300, 104, 104, d); ell(c, x + 10, 300, 94, 94, g.frame); ell(c, x + 10, 300, 78, 78, g.lens); });
+    ([202, 342] as number[]).forEach((x) => fillP(c, `M${x - 40},${248} Q${x - 4},${222} ${x + 36},${236} Q${x},${244} ${x - 40},${270} Z`, g.glint ?? shadeHex(g.lens, 1.9)));
+    fillP(c, 'M262,276 L292,276 L292,326 L262,326 Z', g.frame);
+  }
+  c.restore();
+};
+/** râu ngắn: một dải bám theo đường hàm từ tai tới cằm và dải ria trên môi; không phủ má như `beard` */
+const beardTrim = (c: C, col: string, face: string) => {
+  c.save(); c.clip(new Path2D(face));
+  fillP(c, 'M84,336 Q92,424 146,494 Q200,558 272,566 Q344,558 398,494 Q452,424 460,336 L440,346 Q430,430 384,474 Q330,506 272,502 Q214,506 160,474 Q114,430 104,346 Z', col);
+  fillP(c, 'M196,424 Q272,396 348,424 Q336,452 272,446 Q208,452 196,424 Z', col);
+  fillP(c, 'M232,508 Q272,500 312,508 Q306,552 272,562 Q238,552 232,508 Z', col);
+  c.restore();
+};
+/** vài nếp dọc ở cằm (Thanos) */
+const chinMarks = (c: C, s: Spec) => { const col = s.chinLines!, y = (s.faceDy ?? 0) * 0.4; [[236, 510, 540], [272, 504, 548], [308, 510, 540]].forEach(([x, a, b]) => seg(c, x, a + y, x, b + y, 7, col, 'butt')); };
+
+/** mũ mới: 'bowler' (mũ quả dưa), 'pillbox' (mũ nhỏ nghiêng của vũ nữ), 'cowl' (mũ trùm có chữ A và đôi cánh nhỏ của Captain) */
+const capDraw2 = (c: C, s: Spec): boolean => {
+  const cp = s.cap!, col = cp.color, d = shadeHex(col, 0.7), l = mixHex(col, '#ffffff', 0.16);
+  if (cp.kind === 'bowler') {
+    fillP(c, 'M104,214 C86,70 176,2 272,2 C368,2 458,70 440,214 Q272,176 104,214 Z', col);
+    fillP(c, 'M122,110 C150,56 214,28 284,26 C226,48 176,84 156,146 Z', l);
+    fillP(c, 'M100,198 Q272,160 444,198 L446,232 Q272,198 98,232 Z', cp.trim ?? d);
+    fillP(c, 'M38,236 Q70,196 112,214 Q272,178 432,214 Q474,196 506,236 Q480,268 440,252 Q272,214 104,252 Q64,268 38,236 Z', d);
+    return true;
+  }
+  if (cp.kind === 'pillbox') {
+    c.save(); c.translate(330, 96); c.rotate(0.2); c.translate(-330, -96);
+    fillP(c, 'M214,128 L204,56 Q250,22 330,24 Q410,22 456,56 L446,128 Q330,98 214,128 Z', col);
+    fillP(c, 'M204,56 Q250,22 330,24 Q410,22 456,56 Q330,40 204,56 Z', l);
+    strokeP(c, 'M212,122 Q330,92 448,122', cp.trim ?? d, 8);
+    if (cp.mark) fillP(c, starPath(330, 74, 20), cp.mark);
+    c.restore();
+    return true;
+  }
+  if (cp.kind === 'cowl') {
+    const wing = cp.wings;
+    fillP(c, 'M40,430 C10,130 130,-14 272,-14 C414,-14 534,130 504,430 L488,590 Q430,640 372,586 Q470,440 442,318 Q408,208 272,198 Q136,208 102,318 Q74,440 172,586 Q114,640 56,590 Z', col);
+    fillP(c, 'M118,128 C168,50 262,22 338,40 C282,56 202,84 156,150 Z', l);
+    strokeP(c, 'M104,320 Q136,208 272,198 Q408,208 440,320', d, 8);
+    fillP(c, 'M136,222 Q272,168 408,222 L402,246 Q272,194 142,246 Z', d);                               // dải trán
+    if (cp.mark) { strokeP(c, 'M236,196 L272,92 L308,196', cp.mark, 20); seg(c, 250, 160, 294, 160, 14, cp.mark, 'butt'); }
+    if (wing) ([-1, 1] as const).forEach((k) => { const x = 272 + k * 190; [[84, -80, 4], [100, -40, 3], [90, 0, 2]].forEach(([dx, ey, b]) => fillP(c, blade([x - k * 6, 150], [x + k * dx, 150 + ey - 6], b * k * 5, 26), wing)); });
+    return true;
+  }
+  return false;
+};
+
+/** váy ngắn (vũ nữ): chuông ngắn tới trên gối, dải màu ngang; chân dưới váy là màu `palette.shorts` */
+const shortSkirt = (c: C, s: Spec) => {
+  const bands = s.skirtBands ?? [s.skirt!], d = shadeHex(s.skirt!, 0.78), P = 'M178,858 L366,858 L404,1004 Q272,1030 140,1004 Z';
+  c.save(); c.clip(new Path2D(P));
+  const y0 = 850, h = (1040 - y0) / bands.length; bands.forEach((col, i) => { c.fillStyle = col; c.fillRect(120, y0 + i * h, 320, h + 1); });
+  c.restore();
+  strokeP(c, 'M214,872 Q204,940 184,1010 M272,872 L272,1022 M330,872 Q340,940 360,1010', d, 4); seg(c, 178, 864, 366, 864, 12, d, 'butt');
+};
+/** áo rách và lấm bùn (tù binh): vài mảng bùn phẳng, vết rách ở vai và gấu lộ áo lót */
+const tatterDraw = (c: C, s: Spec) => {
+  const t = s.tatter!, torso = 'M182,572 Q272,548 362,572 L376,884 L168,884 Z';
+  c.save(); c.clip(new Path2D(torso));
+  fillP(c, 'M196,590 L252,566 L232,640 L204,628 L214,606 Z', t.under ?? '#d9d0b8');                      // vai trái rách, lộ áo lót
+  fillP(c, 'M336,700 L380,690 L386,776 L350,790 L340,742 Z', t.under ?? '#d9d0b8');
+  [[190, 800, 40, 70], [300, 830, 70, 40], [214, 672, 30, 26], [330, 604, 36, 30], [260, 760, 28, 22]].forEach(([x, y, w, h]) => fillP(c, poly([[x, y], [x + w * 0.7, y - 8], [x + w, y + h * 0.4], [x + w * 0.6, y + h], [x + 6, y + h * 0.8]]), t.mud));
+  fillP(c, 'M168,858 L200,870 L214,846 L246,872 L268,850 L300,876 L326,848 L350,872 L376,856 L376,884 L168,884 Z', t.under ?? '#d9d0b8');   // gấu áo tua
+  c.restore();
+};
+/** khăn quàng cổ có đuôi buông trước ngực */
+const neckScarfDraw = (c: C, s: Spec) => {
+  const col = s.neckScarf!.color, d = shadeHex(col, 0.72), l = shadeHex(col, 1.14);
+  fillP(c, 'M186,552 Q272,596 358,552 L370,598 Q272,650 174,598 Z', col); strokeP(c, 'M178,578 Q272,630 366,578', d, 4);
+  fillP(c, 'M294,610 L352,598 L380,790 L330,800 L318,748 Z', col); strokeP(c, 'M330,630 L350,770', d, 4); strokeP(c, 'M300,640 L316,740', l, 4);
+};
+/** áo giáp ngực (Thor, Thanos): bản ngực, viền, các đĩa tròn; vai giáp; mảng giữa `inset` */
+const plateDraw = (c: C, s: Spec) => {
+  const p = s.plate!, d = shadeHex(p.trim, 0.7);
+  fillP(c, 'M196,580 Q272,556 348,580 L360,790 Q272,832 184,790 Z', p.color); strokeP(c, 'M196,580 Q272,556 348,580 L360,790 Q272,832 184,790 Z', p.trim, 6);
+  if (p.inset) { fillP(c, 'M232,600 Q272,586 312,600 L322,776 Q272,800 222,776 Z', p.inset); strokeP(c, 'M232,600 Q272,586 312,600 L322,776 Q272,800 222,776 Z', d, 4); }
+  if (p.discs) { [[224, 650, 30], [320, 650, 30], [272, 716, 22], [272, 772, 16]].forEach(([x, y, r]) => { ell(c, x, y, r + 5, r + 5, shadeHex(p.discs!, 0.62)); ell(c, x, y, r, r, p.discs!); ell(c, x, y, r * 0.6, r * 0.6, shadeHex(p.discs!, 0.82)); }); }
+  else strokeP(c, 'M272,596 L272,800', d, 5);
+};
+const pauldronDraw = (c: C, s: Spec) => {
+  const p = s.pauldrons!, d = shadeHex(p.color, 0.68);
+  const L = 'M100,610 Q104,540 180,534 L240,566 L218,654 Q148,672 100,610 Z';
+  both(c, L, p.color); strokeP(c, L, p.trim ?? d, 5); strokeP(c, mirrorD(L), p.trim ?? d, 5);
+  both(c, 'M118,598 Q132,556 182,552 L228,574 L214,610 Q160,628 118,598 Z', shadeHex(p.color, 1.12));
 };

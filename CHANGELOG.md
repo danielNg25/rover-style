@@ -4,6 +4,12 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-11-30
+
+### Engine (Daniel duyệt 30/11)
+
+- **Thêm đồ cho bộ khuôn nhân vật (phiếu P1130-01), chỉ thêm trường tuỳ chọn.** Đầu lâu `skull`, má hóp `hollow`, kính `goggles`, mặt nạ thở `gasMask`, nếp cằm `chinLines`, râu ngắn `beardShort`, mũ `cap.kind` `bowler`/`pillbox`/`cowl`, váy ngắn `skirtStyle: 'short'` + `skirtBands`, áo rách `tatter`, khăn quàng `neckScarf`, giáp `plate`/`pauldrons`/`bracers`, khiên tam giác `shield.shape: 'tri'`. Daniel cho Red Skull da đỏ ngoài `SKINS`. `chung/src/mould/draw.ts`. Hình không đổi khi không khai trường mới (dàn cap-1 57 người, 2 cỡ: 0 điểm ảnh khác).
+
 ## 2026-11-29
 
 ### Engine (Daniel duyệt 29/11)
