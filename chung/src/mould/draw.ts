@@ -337,7 +337,7 @@ const headFront = (c: C, s: Spec) => {
   const full = s.addOns?.find((a) => ADD_ONS[a.id]?.headFull);
   if (full) { ADD_ONS[full.id].headFull!(c, s, full.opt ?? {}); return; }
   if (s.bandage) { bandagedHead(c, s); return; }
-  const bald = s.hair === 'bald', h = bald ? {...HAIR.sweep, skull: 90} : HAIR[s.hair === 'sweep' ? 'sweep' : (s.hair === 'smooth' || s.hair === 'part' || s.hair === 'victory' || s.hair === 'slick') ? 'smooth' : 'level'], n = h.top.length, e = s.expr, dy = s.faceDy ?? 0;
+  const bald = s.hair === 'bald' || s.cap?.kind === 'cowl', h = bald ? {...HAIR.sweep, skull: 90} : HAIR[s.hair === 'sweep' ? 'sweep' : (s.hair === 'smooth' || s.hair === 'part' || s.hair === 'victory' || s.hair === 'slick') ? 'smooth' : 'level'], n = h.top.length, e = s.expr, dy = s.faceDy ?? 0;
   runAddOns(c, s, 'headBack');
   if (s.longHair && !bald) {   // long hair behind the face, over the shoulders, down to the chest, in a cut edge
     const col = typeof s.longHair === 'string' ? s.longHair : K.hair, ln = shadeHex(col, 0.78);
@@ -1566,6 +1566,7 @@ const victoryBack = (c: C) => {
 };
 /** phần tóc vẽ đè lên trán, sau khi mặt đã vẽ: rẽ ngôi lệch chải sang phải, chải bóng ra sau, hoặc hai cuộn victory rolls */
 const hairDeco = (c: C, s: Spec) => {
+  if (s.cap?.kind === 'cowl') return;   // tóc nằm trong mũ trùm
   const hc = K.hair, hl = K.hairLine, dk = shadeHex(hc, 0.62);
   if (s.hair === 'part') {
     fillP(c, 'M84,330 C56,250 54,170 88,116 C128,52 196,10 272,10 C352,10 432,42 470,108 C502,164 494,252 468,330 L458,268 C448,230 410,214 362,222 C320,176 252,146 198,154 C152,164 124,200 108,268 Z', hc);
@@ -1709,13 +1710,20 @@ const capDraw2 = (c: C, s: Spec): boolean => {
     return true;
   }
   if (cp.kind === 'cowl') {
-    const wing = cp.wings;
-    fillP(c, 'M40,430 C10,130 130,-14 272,-14 C414,-14 534,130 504,430 L488,590 Q430,640 372,586 Q470,440 442,318 Q408,208 272,198 Q136,208 102,318 Q74,440 172,586 Q114,640 56,590 Z', col);
-    fillP(c, 'M118,128 C168,50 262,22 338,40 C282,56 202,84 156,150 Z', l);
-    strokeP(c, 'M104,320 Q136,208 272,198 Q408,208 440,320', d, 8);
-    fillP(c, 'M136,222 Q272,168 408,222 L402,246 Q272,194 142,246 Z', d);                               // dải trán
-    if (cp.mark) { strokeP(c, 'M236,196 L272,92 L308,196', cp.mark, 20); seg(c, 250, 160, 294, 160, 14, cp.mark, 'butt'); }
-    if (wing) ([-1, 1] as const).forEach((k) => { const x = 272 + k * 190; [[84, -80, 4], [100, -40, 3], [90, 0, 2]].forEach(([dx, ey, b]) => fillP(c, blade([x - k * 6, 150], [x + k * dx, 150 + ey - 6], b * k * 5, 26), wing)); });
+    // mũ trùm vải ôm đầu như bộ đồ phim (Daniel 30/11/2026: "cho cái mặt nạ có bao phần mắt"): che trán, thái dương, quanh mắt, hai má trên và cổ;
+    // hai lỗ mắt khoét theo mắt chuẩn (mắt đã vẽ trước, lộ qua lỗ), ô hở dưới lộ mũi, miệng, cằm
+    const wing = cp.wings, ey = 300 + (s.faceDy ?? 0) * 0.4, ex = [202, 354], hx = 84, hy = 88;
+    const ngoai = 'M44,470 C28,250 118,62 272,58 C426,62 516,250 500,470 L470,566 Q458,614 396,620 L148,620 Q86,614 74,566 Z';
+    const duoi = `M112,${ey + 86} Q196,${ey + 112} 278,${ey + 96} Q360,${ey + 112} 444,${ey + 86} L456,440 C456,500 402,550 278,550 C154,550 100,500 100,440 Z`;
+    c.save();
+    ex.forEach((x) => { const q = new Path2D(); q.rect(-400, -400, 1400, 1600); q.ellipse(x, ey, hx, hy, 0, 0, Math.PI * 2); c.clip(q, 'evenodd'); });
+    c.fillStyle = col; c.fill(new Path2D(ngoai + ' ' + duoi), 'evenodd');
+    fillP(c, 'M126,168 C160,104 230,82 312,84 C252,100 196,124 158,186 Z', l);
+    ex.forEach((x) => { c.beginPath(); c.ellipse(x, ey, hx, hy, 0, 0, Math.PI * 2); c.strokeStyle = d; c.lineWidth = 7; c.stroke(); });
+    strokeP(c, duoi, d, 7);
+    c.restore();
+    if (cp.mark) { strokeP(c, 'M240,190 L272,104 L304,190', cp.mark, 18); seg(c, 252, 160, 292, 160, 13, cp.mark, 'butt'); }
+    if (wing) ([-1, 1] as const).forEach((k) => { const x = 272 + k * 214; [[66, -64, 4], [80, -30, 3], [72, 2, 2]].forEach(([dx, ey2, b]) => fillP(c, blade([x - k * 20, 214], [x + k * dx, 214 + ey2 - 6], b * k * 5, 24), wing)); });
     return true;
   }
   return false;
