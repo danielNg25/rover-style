@@ -6,6 +6,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-01
 
+### Engine (Daniel duyệt 01/12: "Duyệt P1201-04")
+
+- **Bộ khuôn có tay kim loại (phiếu P1201-04).** Trường tuỳ chọn `metalArm: 'L' | 'R'` (theo bên khung khi không lật): cánh tay bạc xám chia đốt, chỏm vai tròn có ngôi sao đỏ, bàn tay kim loại, theo mọi tư thế tay kể cả tay đưa ra trước. `chung/src/mould/draw.ts`. Không khai trường này thì hình không đổi (đo 155 người của dàn cap-1: 0 điểm ảnh khác); chỉ Bucky của cap-1 đổi khi dựng lại.
+
 ### Công cụ (Daniel duyệt 01/12: "Duyệt tất cả")
 
 - **`cut.py` hết viền hồng ở mép món cắt (phiếu P1201-01).** Dải mép 2 px tô bằng màu lõi gần nhất, độ trong theo tỉ lệ trộn với nền hồng (trước đây mép trộn nền của món sáng như mây trắng vẫn bị coi là lõi). `chung/tools/cut.py`. Chỉ ảnh cắt lại sau khi sửa mới đổi; ảnh đã cắt trong `chung/public` không tự đổi.

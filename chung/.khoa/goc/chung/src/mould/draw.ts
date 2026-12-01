@@ -161,6 +161,10 @@ export type Spec = {
   goggles?: {frame: string; lens: string; glint?: string}; gasMask?: {color: string; filter?: string}; chinLines?: string;
   tatter?: {mud: string; under?: string}; neckScarf?: {color: string}; skirtBands?: string[];
   plate?: {color: string; trim: string; inset?: string; discs?: string}; pauldrons?: {color: string; trim?: string}; bracers?: string;
+  /** (P1201-04, 01/12/2026) metalArm 'L' | 'R': cánh tay kim loại bạc xám chia đốt, chỏm vai tròn có ngôi sao đỏ, bàn tay kim loại; theo mọi tư thế tay
+   *  (armL / armR, cả tay đưa ra trước). Theo BÊN KHUNG khi không lật: tay trái của người nhìn thẳng mặt nằm bên phải khung, nên khai 'R'.
+   *  Không khai thì hình không đổi. */
+  metalArm?: 'L' | 'R';
 };
 /** The part of the mould space a figure can reach (arms spread or raised); the texture covers exactly this. */
 export const BOX = {x: -240, y: -24, w: 1024, h: 1244};   // widened 22/11/2026: Doom's shoulders are broad, and his spread arms reach x -228 and 772
@@ -190,6 +194,8 @@ let K = {...K0};
 let THIN_A = 1, THIN_L = 1;   // thử: tay, chân mảnh (spec.gaunt)
 let BRACER: string | null = null;
 let FIRE_BODY = false, GLOVE: {a: string; d: string} | null = null, ROCK: RockBody | null = null, SHEEN: string | null = null, ROLLED = false;
+let METAL: 'L' | 'R' | null = null;
+const MT = {base: '#8d939b', plate: '#b3b9c1', seam: '#4b5058', star: '#b8231b'};
 export type Palette = Partial<typeof K0>;
 /** CHANNEL ADD-ONS (23/11/2026). A channel registers painters from its own folder; a figure asks for them with `spec.addOns`.
  *  Layers, all in mould units: headBack = inside the head's transform, before the hair and the face (long hair behind the head);
@@ -538,22 +544,44 @@ const hand = (c: C, kind: Hand, out: number) => {
 };
 
 // ---------- arms ----------
+/** tay kim loại (Spec.metalArm, P1201-04): mảng phẳng bạc xám chia đốt bằng đường ron, vai có ngôi sao đỏ; vẽ trong hệ của cánh tay (vai ở 0,0, tay buông xuống theo +y) */
+const metalHand = (mt: boolean, fn: () => void) => { if (!mt) { fn(); return; } const g = GLOVE; GLOVE = {a: MT.plate, d: MT.seam}; fn(); GLOVE = g; };
+const metalStar = (c: C) => { const x = METAL === 'L' ? 16 : -16; ell(c, x, 30, 30, 30, MT.plate); fillP(c, starPath(x, 32, 25), MT.star); };
+const metalUpper = (c: C, UL: number, star = true) => {
+  seg(c, 0, 0, 0, UL, 64, MT.seam); seg(c, 0, 0, 0, UL, 57, MT.base);
+  fillP(c, `M-26,${UL * 0.5} L26,${UL * 0.5} L26,${UL * 0.82} L-26,${UL * 0.82} Z`, MT.plate);
+  [UL * 0.5, UL * 0.82].forEach((y) => seg(c, -31, y, 31, y, 4, MT.seam, 'butt'));
+  ell(c, 0, 8, 42, 40, MT.seam); ell(c, 0, 8, 38, 36, MT.plate);               // chỏm vai: một tấm tròn lớn
+  if (star) metalStar(c);
+  strokeP(c, `M-30,${UL - 6} Q0,${UL + 6} 30,${UL - 6}`, MT.seam, 5);
+};
+const metalFore = (c: C, d: string, FL: number) => {
+  fillP(c, d, MT.base); strokeP(c, d, MT.seam, 4);
+  c.save(); c.clip(new Path2D(d));
+  [[-34, 0.10], [0.10, 0.36], [0.36, 0.62], [0.62, 0.86]].forEach(([a, b], i) => { if (i % 2 === 0) return; fillP(c, `M-50,${FL * a} L50,${FL * a} L50,${FL * b} L-50,${FL * b} Z`, MT.plate); });
+  fillP(c, `M-50,${FL * 0.62} L50,${FL * 0.62} L50,${FL * 0.86} L-50,${FL * 0.86} Z`, MT.plate);
+  [0.10, 0.36, 0.62, 0.86].forEach((k) => seg(c, -48, FL * k, 48, FL * k, 4, MT.seam, 'butt'));
+  c.restore();
+  seg(c, -42, FL - 4, 42, FL - 4, 7, MT.seam, 'butt');
+};
 const ARM = {L: {x: 180, k: 1, out: -1}, R: {x: 364, k: -1, out: 1}}, UP = 110, FORE = 108, SH_Y = 612;
 const arm = (c: C, side: 'L' | 'R', p: ArmPose, sleeve: string, edge: string, rim: string | null, upper = true) => {
-  const a = ARM[side], rad = Math.PI / 180, UL = UP * (p.len ?? 1), FL = FORE * (p.len ?? 1);
+  const a = ARM[side], rad = Math.PI / 180, UL = UP * (p.len ?? 1), FL = FORE * (p.len ?? 1), mt = METAL === side;
   if (p.stretch !== undefined && p.stretch > 1) { rubberArm(c, a, p, sleeve, edge, rim); return; }
   c.save(); c.translate(a.x + a.out * (ROCK?.out ?? 0), SH_Y); c.rotate(a.k * p.sh * rad);
   if (p.smear) { c.filter = 'blur(7px)'; c.globalAlpha = 0.8; }
-  if (upper) { c.save(); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (rim) seg(c, 0, 0, 0, UL, 70 * THIN_A, rim); seg(c, 0, 0, 0, UL, 64 * THIN_A, sleeve); if (ROCK || SHEEN) armLook(c, UL, 32); c.restore(); }
+  if (upper) { c.save(); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (mt) metalUpper(c, UL, !!p.front || !!(upper && p.front)); else { if (rim) seg(c, 0, 0, 0, UL, 70 * THIN_A, rim); seg(c, 0, 0, 0, UL, 64 * THIN_A, sleeve); } if (ROCK || SHEEN) armLook(c, UL, 32); c.restore(); }
+  if (mt && !upper && !p.front) { c.save(); metalStar(c); c.restore(); }
   c.translate(0, UL); c.rotate(a.k * (p.el ?? 0) * rad);
-  c.save(); c.translate(0, FL); c.rotate(a.k * (p.wrist ?? 0) * rad); c.scale(1.12 * (ROCK?.fist ?? 1), 1.12 * (ROCK?.fist ?? 1)); hand(c, p.hand ?? 'relaxed', a.out); if (ROCK?.fist && (p.hand ?? 'relaxed') === 'relaxed') rockTex(c, 'M-30,26 Q-30,-2 -2,-2 L2,-2 Q30,-2 30,26 L30,62 Q30,90 2,90 L-2,90 Q-30,90 -30,62 Z', -36, -8, 36, 94);
+  c.save(); c.translate(0, FL); c.rotate(a.k * (p.wrist ?? 0) * rad); c.scale(1.12 * (ROCK?.fist ?? 1), 1.12 * (ROCK?.fist ?? 1)); metalHand(mt, () => hand(c, p.hand ?? 'relaxed', a.out)); if (ROCK?.fist && (p.hand ?? 'relaxed') === 'relaxed') rockTex(c, 'M-30,26 Q-30,-2 -2,-2 L2,-2 Q30,-2 30,26 L30,62 Q30,90 2,90 L-2,90 Q-30,90 -30,62 Z', -36, -8, 36, 94);
   if (ROCK?.fist && (p.hand === 'fist' || p.hand === 'grip')) { rockTex(c, 'M-34,20 Q-34,-4 -8,-4 L8,-4 Q34,-4 34,20 L34,42 Q34,66 8,66 L-8,66 Q-34,66 -34,42 Z', -40, -10, 40, 72); seg(c, -33, 30, 33, 30, 4, ROCK.crack, 'butt'); [-17, 0, 17].forEach((kx) => seg(c, kx, 30, kx, 65, 4, ROCK!.crack, 'butt')); } c.restore();
   c.save(); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (THIN_A !== 1) c.scale(THIN_A, 1);
   // forearm: a sleeve that widens toward the cuff
   const d = `M-33,0 Q-36,-34 0,-34 Q36,-34 33,0 L43,${FL - 6} Q43,${FL + 8} 30,${FL + 8} L-30,${FL + 8} Q-43,${FL + 8} -43,${FL - 6} Z`;
-  if (rim) strokeP(c, d, rim, 6); fillP(c, d, sleeve); if (ROLLED) rolledSleeve(c, FL, edge); if (ROCK || SHEEN) armLook(c, FL, 36, d); if (!ROLLED) seg(c, -41, FL - 12, 41, FL - 12, 3, edge, 'butt');
-  if (BRACER) { c.fillStyle = BRACER; c.beginPath(); c.roundRect(-45, FL * 0.34, 90, FL * 0.66 - 6, 8); c.fill(); seg(c, -44, FL * 0.34 + 10, 44, FL * 0.34 + 10, 4, shadeHex(BRACER, 0.66), 'butt'); }
-  if (GLOVE) { c.fillStyle = GLOVE.a; c.beginPath(); c.roundRect(-45, FL - 18, 90, 28, 8); c.fill(); }
+  if (mt) metalFore(c, d, FL); else {
+  if (rim) strokeP(c, d, rim, 6); fillP(c, d, sleeve); if (ROLLED) rolledSleeve(c, FL, edge); if (ROCK || SHEEN) armLook(c, FL, 36, d); if (!ROLLED) seg(c, -41, FL - 12, 41, FL - 12, 3, edge, 'butt'); }
+  if (BRACER && !mt) { c.fillStyle = BRACER; c.beginPath(); c.roundRect(-45, FL * 0.34, 90, FL * 0.66 - 6, 8); c.fill(); seg(c, -44, FL * 0.34 + 10, 44, FL * 0.34 + 10, 4, shadeHex(BRACER, 0.66), 'butt'); }
+  if (GLOVE && !mt) { c.fillStyle = GLOVE.a; c.beginPath(); c.roundRect(-45, FL - 18, 90, 28, 8); c.fill(); }
   c.restore();
   c.restore();
 };
@@ -1210,7 +1238,7 @@ const drawFigureBase = (c: C, s: Spec) => {
   K = {...K0, ...(s.palette ?? {})};
   if (s.palette?.skinB && !s.palette.skin) K.skin = s.palette.skinB;
   THIN_A = 1 - 0.34 * (s.gaunt ?? 0); THIN_L = 1 - 0.32 * (s.gaunt ?? 0);
-  BRACER = s.bracers ?? null;
+  BRACER = s.bracers ?? null; METAL = s.metalArm ?? null;
   GLOVE = s.suit?.glove ? {a: s.suit.glove, d: s.suit.gloveDark ?? shadeHex(s.suit.glove, 0.72)} : null; ROCK = s.rock ?? null; SHEEN = s.sheen ?? null; ROLLED = !!s.rolled && s.outfit === 'vest';
   const back = s.view === 'back', hd = s.head ?? {}, u = upperT(s);
   const hs = s.headK ?? (s.build === 'adult' ? 0.8 : 1);   // Doom's masked face is the size of any adult's face; only the hood adds to it
@@ -1397,10 +1425,10 @@ const drawPosed = (c: C, s: Spec, P: Posture, vestRest: (noArms?: boolean) => vo
       const s0 = us.pt(b0[0], b0[1]), e0 = us.pt(e0b[0], e0b[1]), w0 = us.pt(w0b[0], w0b[1]), sT: Pt = [272 + o * 172, Math.min(s0[1], 945)], wT: Pt = [272 + o * 186, SOLE_Y - 72], eT = towards(sT, wT, 0.5);   // the shoulders stand clear of the big head
       const A0 = towards(s0, sT, t), E = towards(e0, eT, t), W = towards(w0, wT, t), rot = (u: Pt, v: Pt) => Math.atan2(-(v[0] - u[0]), v[1] - u[1]), fl = Math.hypot(W[0] - E[0], W[1] - E[1]);
       let h0 = us.a + t2 + a.k * (p.wrist ?? 0) * RAD; h0 = Math.atan2(Math.sin(h0), Math.cos(h0));
-      c.save(); c.translate(A0[0], A0[1]); c.rotate(rot(A0, E)); const ul = Math.hypot(E[0] - A0[0], E[1] - A0[1]); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (rim) seg(c, 0, 0, 0, ul, 70, rim); seg(c, 0, 0, 0, ul, 64, sleeve); if (ROCK || SHEEN) armLook(c, ul, 32); c.restore();
-      c.save(); c.translate(W[0], W[1]); c.rotate(h0 * (1 - t)); if (ROCK?.fist) c.scale(ROCK.fist, ROCK.fist); if (t > 0.5) flatHand(c, -a.out); else { c.scale(1.12, 1.12 - 0.52 * t); hand(c, p.hand ?? 'relaxed', a.out); } c.restore();
+      c.save(); c.translate(A0[0], A0[1]); c.rotate(rot(A0, E)); const ul = Math.hypot(E[0] - A0[0], E[1] - A0[1]); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (METAL === sd) metalUpper(c, ul); else { if (rim) seg(c, 0, 0, 0, ul, 70, rim); seg(c, 0, 0, 0, ul, 64, sleeve); } if (ROCK || SHEEN) armLook(c, ul, 32); c.restore();
+      c.save(); c.translate(W[0], W[1]); c.rotate(h0 * (1 - t)); if (ROCK?.fist) c.scale(ROCK.fist, ROCK.fist); metalHand(METAL === sd, () => { if (t > 0.5) flatHand(c, -a.out); else { c.scale(1.12, 1.12 - 0.52 * t); hand(c, p.hand ?? 'relaxed', a.out); } }); c.restore();
       const d = `M-33,0 Q-36,-34 0,-34 Q36,-34 33,0 L43,${fl - 6} Q43,${fl + 8} 30,${fl + 8} L-30,${fl + 8} Q-43,${fl + 8} -43,${fl - 6} Z`;
-      c.save(); c.translate(E[0], E[1]); c.rotate(rot(E, W)); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (rim) strokeP(c, d, rim, 6); fillP(c, d, sleeve); if (ROCK || SHEEN) armLook(c, fl, 36, d); seg(c, -41, fl - 12, 41, fl - 12, 3, edge, 'butt'); if (GLOVE) { c.fillStyle = GLOVE.a; c.beginPath(); c.roundRect(-45, fl - 18, 90, 28, 8); c.fill(); } c.restore();
+      c.save(); c.translate(E[0], E[1]); c.rotate(rot(E, W)); if (ROCK?.arm) c.scale(ROCK.arm, 1); if (METAL === sd) metalFore(c, d, fl); else { if (rim) strokeP(c, d, rim, 6); fillP(c, d, sleeve); if (ROCK || SHEEN) armLook(c, fl, 36, d); seg(c, -41, fl - 12, 41, fl - 12, 3, edge, 'butt'); } if (GLOVE && METAL !== sd) { c.fillStyle = GLOVE.a; c.beginPath(); c.roundRect(-45, fl - 18, 90, 28, 8); c.fill(); } c.restore();
     });
     c.setTransform(keep);
   };
@@ -1482,7 +1510,7 @@ export const paintLooseArm = (canvas: HTMLCanvasElement, s: Spec, a: LooseArm, s
   const c = canvas.getContext('2d')!;
   c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, w, h); c.setTransform(scale, 0, 0, scale, -B.x * scale, -B.y * scale);
   K = {...K0, ...(s.palette ?? {})}; if (s.palette?.skinB && !s.palette.skin) K.skin = s.palette.skinB;
-  GLOVE = null; ROCK = null; SHEEN = null; BRACER = null;
+  GLOVE = null; ROCK = null; SHEEN = null; BRACER = null; METAL = null;
   if (a.gauntlet) {
     const kind = a.hand ?? 'open', keep = {skin: K.skin, skinDark: K.skinDark}; K.skin = K.plate; K.skinDark = K.plateLine;
     c.save(); c.rotate(((a.wrist ?? 0) * Math.PI) / 180); c.scale(1.4, 1.14); hand(c, kind, a.out ?? 1);
