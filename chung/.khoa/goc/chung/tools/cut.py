@@ -42,12 +42,22 @@ for i, (lb, area, x0, y0, x1, y1) in enumerate(big, 1):
     rgb = im.crop((X0, Y0, X1, Y1))
     # de-spill: replace pixels that are still magenta-ish at the edge by a blurred interior colour
     arr = np.array(rgb).astype(int); dd = dist[Y0:Y1, X0:X1]
-    inner = Image.composite(rgb, Image.new('RGB', rgb.size, (0, 0, 0)), Image.fromarray(((dd > 120) * 255).astype('uint8')))
-    g = inner
-    for _ in range(5):
-        g = Image.composite(g, g.filter(ImageFilter.MaxFilter(3)), g.convert('L').point(lambda v: 255 if v > 0 else 0))
-    rgb2 = Image.composite(rgb, g, Image.fromarray(((dd > 120) * 255).astype('uint8')))
-    out = rgb2.convert('RGBA'); out.putalpha(alpha)
+    # P1201-01 (Daniel duyệt 01/12/2026): bỏ dải mép 2 px khỏi phần lõi (mép trộn nền hồng của món sáng như mây trắng vẫn cách nền > 120
+    # nên trước đây bị coi là lõi, để lại viền hồng), tô dải mép bằng màu lõi gần nhất, alpha theo tỉ lệ trộn giữa nền hồng và màu lõi
+    core = Image.fromarray(((dd > 120) * 255).astype('uint8')).filter(ImageFilter.MinFilter(5))
+    has = core.point(lambda v: 255 if v > 0 else 0)
+    g = Image.composite(rgb, Image.new('RGB', rgb.size, (0, 0, 0)), core)
+    for _ in range(8):
+        grown_g = g.filter(ImageFilter.MaxFilter(3)); grown_h = has.filter(ImageFilter.MaxFilter(3))
+        g = Image.composite(g, grown_g, has); has = grown_h
+    F = np.array(g).astype(float); P = arr.astype(float); M = bgc.astype(float)
+    FM = F - M; den = np.maximum((FM ** 2).sum(-1), 1.0)
+    mix = np.clip(((P - M) * FM).sum(-1) / den, 0, 1)
+    coreA = np.array(core) > 0; hasA = np.array(has) > 0
+    band = (~coreA) & hasA
+    out_rgb = np.where(band[..., None], F, P).astype('uint8')
+    al = np.array(alpha).astype(float); al = np.where(band, np.minimum(al, mix * 255), al)
+    out = Image.fromarray(out_rgb).convert('RGBA'); out.putalpha(Image.fromarray(al.astype('uint8')))
     name = f'{prefix}-{i}.png'; out.save(os.path.join(outdir, name))
     meta.append({'n': i, 'file': name, 'bbox': [X0, Y0, X1, Y1], 'w': X1 - X0, 'h': Y1 - Y0})
     d.rectangle((X0, Y0, X1, Y1), outline=(255, 255, 0), width=3); d.text((X0 + 6, Y0 + 4), str(i), fill=(255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0), font_size=40)

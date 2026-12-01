@@ -4,6 +4,12 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-01
+
+### Công cụ (Daniel duyệt 01/12: "Duyệt tất cả")
+
+- **`cut.py` hết viền hồng ở mép món cắt (phiếu P1201-01).** Dải mép 2 px tô bằng màu lõi gần nhất, độ trong theo tỉ lệ trộn với nền hồng (trước đây mép trộn nền của món sáng như mây trắng vẫn bị coi là lõi). `chung/tools/cut.py`. Chỉ ảnh cắt lại sau khi sửa mới đổi; ảnh đã cắt trong `chung/public` không tự đổi.
+
 ## 2026-11-30
 
 ### Engine (Daniel duyệt 30/11)
