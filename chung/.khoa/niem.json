@@ -170,8 +170,8 @@
    "co": 10409
   },
   "chung/src/catalog/Catalog.tsx": {
-   "bam": "ee0da902ca15dbb3c436887259180b286ae9947dc751ac7b552d13697c35e090",
-   "co": 75346
+   "bam": "f847377ac3ba46500b103f49c199ae47d87fba8745aa86b7779985705d88940a",
+   "co": 92043
   },
   "chung/src/chars/_lib/_template-demo.ts": {
    "bam": "b1129aad5c547ce6de155171daafdcc23f5daa7bff9f00f7d492ed02ab4ec806",
@@ -1396,6 +1396,10 @@
   "chung/src/lib3/lopXaAnh.tsx": {
    "bam": "89a5d8c9a85a65156a8ffcd53531cfaeda5c677523bee93d28937f02b220f780",
    "co": 4193
+  },
+  "chung/src/catalog/khoCap1.tsx": {
+   "bam": "4f3dcef4b8e6265881d48039c245e24367dae5a915037cf702ff9172a9ab3dee",
+   "co": 15963
   }
  }
 }

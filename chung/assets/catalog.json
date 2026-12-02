@@ -4270,5 +4270,1965 @@
   "hop_voi": "ngoài cửa sổ văn phòng, khuôn viên, đồng quê",
   "goi": "<LopXaAnh id=\"...\" d={300} from={EYE} lop={[{src: 'einstein-do/e1-lo2-ptt-xa-v2-1.png', day: 60, cao: 230, rong: 1600}]} />  (src/lib3/lopXaAnh.tsx)  (số 1–4, mỗi dải một độ xa)",
   "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bang-dong-ho-buong-lai-xam-xanh-nhieu-nut",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng điều khiển buồng lái xám xanh, nhiều núm",
+  "mo_ta": "Bảng điều khiển buồng lái xám xanh, nhiều núm. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-dong-ho-buong-lai-xam-xanh-nhieu-nut.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/bang-dong-ho-buong-lai-xam-xanh-nhieu-nut.png\" w={5.6} depth={0.2} bo={0.02} ar={263 / 1745} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ghe-phi-cong-da-nau-tua-dau-tay-vin",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế phi công da nâu, tựa đầu, tay vịn",
+  "mo_ta": "Ghế phi công da nâu, tựa đầu, tay vịn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ghe-phi-cong-da-nau-tua-dau-tay-vin.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ghe-phi-cong-da-nau-tua-dau-tay-vin.png\" w={0.85} depth={0.45} bo={0.04} ar={617 / 410} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "can-gat-ga-go-nau-tren-hop",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cần gạt ga gỗ nâu trên hộp",
+  "mo_ta": "Cần gạt ga gỗ nâu trên hộp. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/can-gat-ga-go-nau-tren-hop.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/can-gat-ga-go-nau-tren-hop.png\" w={0.4} depth={0.3} bo={0.02} ar={439 / 206} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-tron-thep-nho-co-hop-nap-mo",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn tròn thép nhỏ có hộp nắp mở",
+  "mo_ta": "Bàn tròn thép nhỏ có hộp nắp mở. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-tron-thep-nho-co-hop-nap-mo.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/ban-tron-thep-nho-co-hop-nap-mo.png\" w={0.55} ar={651 / 325} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-xam-kim-loai-co-may-vo-tuyen",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn kim loại xám có máy vô tuyến và tai nghe",
+  "mo_ta": "Bàn kim loại xám có máy vô tuyến và tai nghe. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-xam-kim-loai-co-may-vo-tuyen.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ban-xam-kim-loai-co-may-vo-tuyen.png\" w={0.55} depth={0.3} bo={0.02} ar={481 / 586} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ghe-xep-khung-xam-nhat",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế xếp khung xám nhạt",
+  "mo_ta": "Ghế xếp khung xám nhạt. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ghe-xep-khung-xam-nhat.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ghe-xep-khung-xam-nhat.png\" w={0.8} depth={0.12} bo={0.015} ar={483 / 387} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "vo-lang-tau-thep-xam-tren-tru",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Vô lăng thép xám trên trụ",
+  "mo_ta": "Vô lăng thép xám trên trụ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/vo-lang-tau-thep-xam-tren-tru.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/vo-lang-tau-thep-xam-tren-tru.png\" w={0.5} depth={0.1} bo={0.02} ar={344 / 302} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tam-thep-dinh-tan-dai-xam-bac",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tấm thép đinh tán dài xám bạc",
+  "mo_ta": "Tấm thép đinh tán dài xám bạc. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-thep-dinh-tan-dai-xam-bac.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/tam-thep-dinh-tan-dai-xam-bac.png\" w={2} depth={0.15} bo={0.015} ar={184 / 922} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ap-phich-quyen-anh-nen-hong-nhat",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Áp phích quyền anh nền hồng nhạt",
+  "mo_ta": "Áp phích quyền anh nền hồng nhạt. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ap-phich-quyen-anh-nen-hong-nhat.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ap-phich-quyen-anh-nen-hong-nhat.png\" w={0.62} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ap-phich-chu-den-nen-vang-kem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Áp phích chữ đen nền vàng kem",
+  "mo_ta": "Áp phích chữ đen nền vàng kem. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ap-phich-chu-den-nen-vang-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ap-phich-chu-den-nen-vang-kem.png\" w={0.46} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-bang-vai-tron-kem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn băng vải tròn kem",
+  "mo_ta": "Cuộn băng vải tròn kem. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-bang-vai-tron-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-bang-vai-tron-kem.png\" w={0.13} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-bang-vai-trai-dai-kem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn băng vải trải dài, kem",
+  "mo_ta": "Cuộn băng vải trải dài, kem. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-bang-vai-trai-dai-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-bang-vai-trai-dai-kem.png\" w={0.22} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ban-do-the-gioi-khung-go-nau-nen-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bản đồ thế giới khung gỗ nâu, nền xanh",
+  "mo_ta": "Bản đồ thế giới khung gỗ nâu, nền xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-do-the-gioi-khung-go-nau-nen-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ban-do-the-gioi-khung-go-nau-nen-xanh.png\" w={2.1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tam-rem-xanh-xam-nhieu-nep-treo-thanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tấm rèm xanh xám nhiều nếp, treo thanh",
+  "mo_ta": "Tấm rèm xanh xám nhiều nếp, treo thanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-rem-xanh-xam-nhieu-nep-treo-thanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/tam-rem-xanh-xam-nhieu-nep-treo-thanh.png\" w={2.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tivi-den-trang-be-anten-chu-v",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tivi đen trắng vỏ kem, ăng-ten chữ V",
+  "mo_ta": "Tivi đen trắng vỏ kem, ăng-ten chữ V. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tivi-den-trang-be-anten-chu-v.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/tivi-den-trang-be-anten-chu-v.png\" w={0.62} depth={0.4} bo={0.02} ar={572 / 512} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "xe-day-hang-khung-thep-hai-banh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Xe đẩy hàng khung thép hai bánh",
+  "mo_ta": "Xe đẩy hàng khung thép hai bánh. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/xe-day-hang-khung-thep-hai-banh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/xe-day-hang-khung-thep-hai-banh.png\" w={1} depth={0.55} bo={0.012} ar={405 / 591} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-thep-xam-bon-chan",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn thép xám bốn chân",
+  "mo_ta": "Bàn thép xám bốn chân. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-thep-xam-bon-chan.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ban-thep-xam-bon-chan.png\" w={1.68} depth={0.55} bo={0.012} ar={324 / 676} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tam-rem-kem-buoc-day-nua-trai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tấm rèm kem buộc dây, nửa trái",
+  "mo_ta": "Tấm rèm kem buộc dây, nửa trái. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-rem-kem-buoc-day-nua-trai.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/tam-rem-kem-buoc-day-nua-trai.png\" w={0.46} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tam-rem-kem-buoc-day-nua-phai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tấm rèm kem buộc dây, nửa phải",
+  "mo_ta": "Tấm rèm kem buộc dây, nửa phải. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-rem-kem-buoc-day-nua-phai.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/tam-rem-kem-buoc-day-nua-phai.png\" w={0.46} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "den-treo-chao-xam-day-xich",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn treo chao xám, dây xích",
+  "mo_ta": "Đèn treo chao xám, dây xích. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/den-treo-chao-xam-day-xich.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/den-treo-chao-xam-day-xich.png\" w={0.577} ar={1036 / 443} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cot-sat-den-chan-dinh-gi-nghieng",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cột sắt đen nghiêng, chân đinh gỉ",
+  "mo_ta": "Cột sắt đen nghiêng, chân đinh gỉ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-sat-den-chan-dinh-gi-nghieng.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/cot-sat-den-chan-dinh-gi-nghieng.png\" w={0.857} depth={0.25} bo={0.02} ar={525 / 300} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chong-ruong-den-sat-do-hai-tang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chồng rương đen đai sắt đỏ",
+  "mo_ta": "Chồng rương đen đai sắt đỏ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chong-ruong-den-sat-do-hai-tang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/chong-ruong-den-sat-do-hai-tang.png\" w={1.35} depth={0.7} bo={0.02} ar={362 / 700} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "den-long-treo-tuong-bong-cam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn lồng treo tường, bóng cam",
+  "mo_ta": "Đèn lồng treo tường, bóng cam. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/den-long-treo-tuong-bong-cam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/den-long-treo-tuong-bong-cam.png\" w={0.381} depth={0.14} bo={0.015} ar={325 / 225} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cuon-ong-day-den-co-ke-dau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn ống dây đen có kẹp giấy",
+  "mo_ta": "Cuộn ống dây đen có kẹp giấy. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-ong-day-den-co-ke-dau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-ong-day-den-co-ke-dau.png\" w={0.7} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-ho-go-mai-vom-mat-kem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đồng hồ để bàn gỗ mái vòm mặt kem",
+  "mo_ta": "Đồng hồ để bàn gỗ mái vòm mặt kem. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-ho-go-mai-vom-mat-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/dong-ho-go-mai-vom-mat-kem.png\" w={0.17} depth={0.07} bo={0.01} ar={547 / 506} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "to-lich-thang-trang-co-ngay-khoanh-do",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tờ lịch tháng trắng, một ngày khoanh đỏ",
+  "mo_ta": "Tờ lịch tháng trắng, một ngày khoanh đỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/to-lich-thang-trang-co-ngay-khoanh-do.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/to-lich-thang-trang-co-ngay-khoanh-do.png\" w={0.42} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ban-do-thanh-pho-gap-dan-bang-keo",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bản đồ thành phố gấp nếp, dán băng keo",
+  "mo_ta": "Bản đồ thành phố gấp nếp, dán băng keo. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-do-thanh-pho-gap-dan-bang-keo.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ban-do-thanh-pho-gap-dan-bang-keo.png\" w={0.85} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "chong-ruong-den-quai-xach-sat-do",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chồng bốn rương đen, quai xách, đai đỏ",
+  "mo_ta": "Chồng bốn rương đen, quai xách, đai đỏ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chong-ruong-den-quai-xach-sat-do.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/chong-ruong-den-quai-xach-sat-do.png\" w={2} depth={0.9} bo={0.025} ar={366 / 578} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-thep-co-may-vo-tuyen-va-tai-nghe",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn thép có máy vô tuyến và tai nghe",
+  "mo_ta": "Bàn thép có máy vô tuyến và tai nghe. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-thep-co-may-vo-tuyen-va-tai-nghe.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ban-thep-co-may-vo-tuyen-va-tai-nghe.png\" w={1.792} depth={0.6} bo={0.02} ar={379 / 485} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "den-treo-chao-den-day-xich-bong-vang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn treo chao đen, dây xích, bóng vàng",
+  "mo_ta": "Đèn treo chao đen, dây xích, bóng vàng. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/den-treo-chao-den-day-xich-bong-vang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/den-treo-chao-den-day-xich-bong-vang.png\" w={0.8} ar={376 / 502} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chan-dung-ba-chan-sat-den",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Giá ba chân sắt đen",
+  "mo_ta": "Giá ba chân sắt đen. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chan-dung-ba-chan-sat-den.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/chan-dung-ba-chan-sat-den.png\" w={0.368} depth={0.22} bo={0.012} ar={545 / 668} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "den-long-sat-den-kinh-do-treo-xich",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn lồng sắt đen kính đỏ, treo xích",
+  "mo_ta": "Đèn lồng sắt đen kính đỏ, treo xích. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/den-long-sat-den-kinh-do-treo-xich.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/den-long-sat-den-kinh-do-treo-xich.png\" w={0.262} depth={0.14} bo={0.012} ar={594 / 283} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ruy-bang-den-treo-co-no-tang-le",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Rèm vải đen treo có nơ, tang lễ",
+  "mo_ta": "Rèm vải đen treo có nơ, tang lễ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ruy-bang-den-treo-co-no-tang-le.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ruy-bang-den-treo-co-no-tang-le.png\" w={2.3} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "can-suc-khoe-tru-cao-xam-ban-treo",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cân sức khỏe trụ cao, xám",
+  "mo_ta": "Cân sức khỏe trụ cao, xám. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/can-suc-khoe-tru-cao-xam-ban-treo.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/can-suc-khoe-tru-cao-xam-ban-treo.png\" w={0.52} depth={0.26} bo={0.025} seg={4} ar={680 / 280} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ghe-go-nan-lung-cao-nau-sam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế gỗ nan lưng cao, nâu sẫm",
+  "mo_ta": "Ghế gỗ nan lưng cao, nâu sẫm. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ghe-go-nan-lung-cao-nau-sam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ghe-go-nan-lung-cao-nau-sam.png\" w={0.54} depth={0.42} bo={0.03} seg={4} ar={614 / 364} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tu-thuoc-treo-tuong-trang-hai-canh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tủ thuốc treo tường trắng hai cánh kính",
+  "mo_ta": "Tủ thuốc treo tường trắng hai cánh kính. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tu-thuoc-treo-tuong-trang-hai-canh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/tu-thuoc-treo-tuong-trang-hai-canh.png\" w={0.55} depth={0.16} bo={0.012} seg={3} ar={448 / 456} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "bang-ghim-go-nau-ghi-chu-nhieu-mau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng ghim gỗ nâu, ghi chú nhiều màu",
+  "mo_ta": "Bảng ghim gỗ nâu, ghi chú nhiều màu. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-ghim-go-nau-ghi-chu-nhieu-mau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/bang-ghim-go-nau-ghi-chu-nhieu-mau.png\" w={1.2} depth={0.07} bo={0.015} seg={3} ar={495 / 881} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chong-thu-tem-do-xep-lech",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chồng thư có tem đỏ, xếp lệch",
+  "mo_ta": "Chồng thư có tem đỏ, xếp lệch. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chong-thu-tem-do-xep-lech.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/chong-thu-tem-do-xep-lech.png\" w={0.34} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "chai-ruou-xanh-reu-co-nut",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chai rượu xanh rêu",
+  "mo_ta": "Chai rượu xanh rêu. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chai-ruou-xanh-reu-co-nut.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/chai-ruou-xanh-reu-co-nut.png\" w={0.108} ar={368 / 133} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chai-ruou-do-nau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chai rượu đỏ nâu",
+  "mo_ta": "Chai rượu đỏ nâu. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chai-ruou-do-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/chai-ruou-do-nau.png\" w={0.107} ar={370 / 132} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chai-ruou-vo-co-xanh-reu",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chai rượu xanh rêu vỡ cổ",
+  "mo_ta": "Chai rượu xanh rêu vỡ cổ. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chai-ruou-vo-co-xanh-reu.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/chai-ruou-vo-co-xanh-reu.png\" w={0.108} ar={334 / 133} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chai-ruou-ruou-do-dau-chai-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chai rượu còn rượu đỏ",
+  "mo_ta": "Chai rượu còn rượu đỏ. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/chai-ruou-ruou-do-dau-chai-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/chai-ruou-ruou-do-dau-chai-xanh.png\" w={0.105} ar={369 / 133} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-thuy-tinh-vo-mieng",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cốc thủy tinh vỡ miệng",
+  "mo_ta": "Cốc thủy tinh vỡ miệng. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-thuy-tinh-vo-mieng.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-thuy-tinh-vo-mieng.png\" w={0.086} ar={205 / 147} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-thuy-tinh-nguyen",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cốc thủy tinh nguyên",
+  "mo_ta": "Cốc thủy tinh nguyên. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-thuy-tinh-nguyen.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-thuy-tinh-nguyen.png\" w={0.085} ar={181 / 134} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-go-vo-doi-hai-mau-nau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tấm gỗ gãy đôi, hai màu nâu",
+  "mo_ta": "Tấm gỗ gãy đôi, hai màu nâu. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-go-vo-doi-hai-mau-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/ban-go-vo-doi-hai-mau-nau.png\" w={2.2} depth={0.1} bo={0.015} seg={3} ar={191 / 1017} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "rem-san-khau-do-tua-nua-trai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Rèm sân khấu đỏ tía, buộc tua vàng, nửa trái",
+  "mo_ta": "Rèm sân khấu đỏ tía, buộc tua vàng, nửa trái. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rem-san-khau-do-tua-nua-trai.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/rem-san-khau-do-tua-nua-trai.png\" w={2.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "rem-san-khau-do-tua-nua-phai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Rèm sân khấu đỏ tía, buộc tua vàng, nửa phải",
+  "mo_ta": "Rèm sân khấu đỏ tía, buộc tua vàng, nửa phải. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rem-san-khau-do-tua-nua-phai.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/rem-san-khau-do-tua-nua-phai.png\" w={2.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-day-da-nau-xoan",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn dây da nâu",
+  "mo_ta": "Cuộn dây da nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-day-da-nau-xoan.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-day-da-nau-xoan.png\" w={0.75} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-day-dong-quan-quanh-trong-go",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn dây đồng quấn quanh trống gỗ",
+  "mo_ta": "Cuộn dây đồng quấn quanh trống gỗ. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-day-dong-quan-quanh-trong-go.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/cuon-day-dong-quan-quanh-trong-go.png\" w={0.6} vung={[0, 0, 0.78, 1]} ar={295 / 432} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ban-ve-thiet-ke-hinh-tron-duong-cong-nen-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bản vẽ kỹ thuật nền xanh, hình tròn, đường cong",
+  "mo_ta": "Bản vẽ kỹ thuật nền xanh, hình tròn, đường cong. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ban-ve-thiet-ke-hinh-tron-duong-cong-nen-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/ban-ve-thiet-ke-hinh-tron-duong-cong-nen-xanh.png\" w={0.62} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-ghim-ban-ve-khung-go-nen-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng ghim bản vẽ, khung gỗ, nền xanh",
+  "mo_ta": "Bảng ghim bản vẽ, khung gỗ, nền xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-ghim-ban-ve-khung-go-nen-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-ghim-ban-ve-khung-go-nen-xanh.png\" w={3.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-den-phan-trang-ve-banh-rang-khung-go",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng đen vẽ phấn bánh răng, khung gỗ",
+  "mo_ta": "Bảng đen vẽ phấn bánh răng, khung gỗ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-den-phan-trang-ve-banh-rang-khung-go.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-den-phan-trang-ve-banh-rang-khung-go.png\" w={2.5} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "may-tien-kim-loai-xam-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy tiện kim loại xám xanh",
+  "mo_ta": "Máy tiện kim loại xám xanh. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/may-tien-kim-loai-xam-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/may-tien-kim-loai-xam-xanh.png\" w={2.6} depth={0.6} bo={0.012} seg={3} ar={539 / 1145} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "lo-suoi-gang-den-lua-hong-ong-khoi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Lò sưởi gang đen, lửa hồng, ống khói",
+  "mo_ta": "Lò sưởi gang đen, lửa hồng, ống khói. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/lo-suoi-gang-den-lua-hong-ong-khoi.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phòng làm việc, phòng thí nghiệm, văn phòng thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/lo-suoi-gang-den-lua-hong-ong-khoi.png\" w={0.95} depth={0.6} bo={0.012} seg={3} ar={659 / 464} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-go-buoc-day-thung-ba-vong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cọc gỗ buộc ba vòng dây thừng",
+  "mo_ta": "Cọc gỗ buộc ba vòng dây thừng. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-go-buoc-day-thung-ba-vong.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-go-buoc-day-thung-ba-vong.png\" w={0.64} ar={482 / 297} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-go-tron-no-nut-nho",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cọc gỗ tròn thấp, nứt nẻ",
+  "mo_ta": "Cọc gỗ tròn thấp, nứt nẻ. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-go-tron-no-nut-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-go-tron-no-nut-nho.png\" w={0.5} ar={391 / 232} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cuon-day-thung-tron-xep-lop",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cuộn dây thừng tròn xếp lớp",
+  "mo_ta": "Cuộn dây thừng tròn xếp lớp. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-day-thung-tron-xep-lop.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/cuon-day-thung-tron-xep-lop.png\" w={0.66} ar={275 / 425} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cuon-day-thung-vang-xoan-oc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cuộn dây thừng vàng xoắn ốc",
+  "mo_ta": "Cuộn dây thừng vàng xoắn ốc. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-day-thung-vang-xoan-oc.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-day-thung-vang-xoan-oc.png\" w={0.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-quang-cao-xanh-ngoc-mang-vang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bảng quảng cáo xanh ngọc, mảng vàng",
+  "mo_ta": "Bảng quảng cáo xanh ngọc, mảng vàng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-quang-cao-xanh-ngoc-mang-vang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-quang-cao-xanh-ngoc-mang-vang.png\" w={1.32} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-quang-cao-tim-ba-soc-dung",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bảng quảng cáo tím, ba sọc đứng",
+  "mo_ta": "Bảng quảng cáo tím, ba sọc đứng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-quang-cao-tim-ba-soc-dung.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-quang-cao-tim-ba-soc-dung.png\" w={1} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thap-bang-quang-cao-sau-o-mau",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp biển quảng cáo sáu ô màu",
+  "mo_ta": "Tháp biển quảng cáo sáu ô màu. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/thap-bang-quang-cao-sau-o-mau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/thap-bang-quang-cao-sau-o-mau.png\" w={6.2} depth={3.5} ar={1013 / 353} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "bang-quang-cao-xanh-cham-manh-hong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bảng quảng cáo xanh chàm, mảnh màu",
+  "mo_ta": "Bảng quảng cáo xanh chàm, mảnh màu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-quang-cao-xanh-cham-manh-hong.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-quang-cao-xanh-cham-manh-hong.png\" w={2.59} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-quang-cao-do-hai-vong-tron",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bảng quảng cáo đỏ, hai vòng tròn",
+  "mo_ta": "Bảng quảng cáo đỏ, hai vòng tròn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-quang-cao-do-hai-vong-tron.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/bang-quang-cao-do-hai-vong-tron.png\" w={3.58} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bang-quang-cao-cam-dia-kem",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bảng quảng cáo cam, đĩa kem",
+  "mo_ta": "Bảng quảng cáo cam, đĩa kem. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bang-quang-cao-cam-dia-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/bang-quang-cao-cam-dia-kem.png\" w={4.4} depth={0.3} ar={356 / 457} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "thung-go-do-nau-dai-sat-den",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Thùng gỗ nâu đỏ, đai sắt đen",
+  "mo_ta": "Thùng gỗ nâu đỏ, đai sắt đen. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/thung-go-do-nau-dai-sat-den.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/thung-go-do-nau-dai-sat-den.png\" w={0.9} depth={0.62} ar={448 / 622} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tam-be-tong-xam-vo-nut-lon",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tấm bê tông xám vỡ, nứt lớn",
+  "mo_ta": "Tấm bê tông xám vỡ, nứt lớn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-be-tong-xam-vo-nut-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/tam-be-tong-xam-vo-nut-lon.png\" w={1} depth={0.3} ar={744 / 730} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tam-be-tong-xam-sut-goc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tấm bê tông xám sứt góc",
+  "mo_ta": "Tấm bê tông xám sứt góc. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tam-be-tong-xam-sut-goc.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/tam-be-tong-xam-sut-goc.png\" w={1} depth={0.3} ar={549 / 548} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cot-dien-go-nghieng-day-thong-xuong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột điện gỗ nghiêng, dây thòng xuống",
+  "mo_ta": "Cột điện gỗ nghiêng, dây thòng xuống. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-dien-go-nghieng-day-thong-xuong.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/cot-dien-go-nghieng-day-thong-xuong.png\" w={1.12} depth={0.09} bo={0.012} ar={901 / 350} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "nap-ham-thep-tron-dinh-tan-xanh-xam",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Nắp hầm thép tròn đinh tán, xanh xám",
+  "mo_ta": "Nắp hầm thép tròn đinh tán, xanh xám. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/nap-ham-thep-tron-dinh-tan-xanh-xam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/nap-ham-thep-tron-dinh-tan-xanh-xam.png\" w={1.52} depth={0.2} bo={0.03} seg={6} ar={649 / 648} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cuon-day-thung-vang-xoay-tron-lon",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cuộn dây thừng vàng quay tròn, cỡ lớn",
+  "mo_ta": "Cuộn dây thừng vàng quay tròn, cỡ lớn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-day-thung-vang-xoay-tron-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-day-thung-vang-xoay-tron-lon.png\" w={0.95} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "manh-vach-thep-xam-xe-rach-1",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảnh vách thép xám xé rách (1)",
+  "mo_ta": "Mảnh vách thép xám xé rách (1). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/manh-vach-thep-xam-xe-rach-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/manh-vach-thep-xam-xe-rach-1.png\" w={1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "manh-vach-thep-xam-xe-rach-2",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảnh vách thép xám xé rách, dài nhọn",
+  "mo_ta": "Mảnh vách thép xám xé rách, dài nhọn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/manh-vach-thep-xam-xe-rach-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/manh-vach-thep-xam-xe-rach-2.png\" w={0.85} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-ong-day-xam-co-dau-noi",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cuộn ống dây xám có đầu nối",
+  "mo_ta": "Cuộn ống dây xám có đầu nối. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cuon-ong-day-xam-co-dau-noi.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/cuon-ong-day-xam-co-dau-noi.png\" w={0.75} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "mang-tuong-vo-kem-co-thep-do-cao",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảng tường vỡ kem, cốt thép đỏ, cao",
+  "mo_ta": "Mảng tường vỡ kem, cốt thép đỏ, cao. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/mang-tuong-vo-kem-co-thep-do-cao.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/mang-tuong-vo-kem-co-thep-do-cao.png\" w={1.655} depth={0.42} bo={0.02} ar={407 / 259} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "mang-tuong-vo-kem-co-thep-do-vua",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảng tường vỡ kem, cốt thép đỏ, vừa",
+  "mo_ta": "Mảng tường vỡ kem, cốt thép đỏ, vừa. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/mang-tuong-vo-kem-co-thep-do-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/mang-tuong-vo-kem-co-thep-do-vua.png\" w={1.584} depth={0.4} bo={0.02} ar={292 / 257} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "mang-tuong-vo-kem-co-thep-do-thap",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảng tường vỡ kem, cốt thép đỏ, thấp",
+  "mo_ta": "Mảng tường vỡ kem, cốt thép đỏ, thấp. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/mang-tuong-vo-kem-co-thep-do-thap.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/mang-tuong-vo-kem-co-thep-do-thap.png\" w={1.967} depth={0.4} bo={0.02} ar={197 / 310} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-gach-vun-kem-co-cot-nghieng",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống gạch vụn kem, cột nghiêng",
+  "mo_ta": "Đống gạch vụn kem, cột nghiêng. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-gach-vun-kem-co-cot-nghieng.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/dong-gach-vun-kem-co-cot-nghieng.png\" w={1.239} depth={0.6} bo={0.02} ar={248 / 384} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "manh-vo-kem-cong-nho-1",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảnh vỏ kem cong nhỏ (1)",
+  "mo_ta": "Mảnh vỏ kem cong nhỏ (1). Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/manh-vo-kem-cong-nho-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/manh-vo-kem-cong-nho-1.png\" w={0.6} depth={0.04} bo={0.005} ar={89 / 267} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "manh-vo-kem-cong-nho-2",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mảnh vỏ kem cong nhỏ (2)",
+  "mo_ta": "Mảnh vỏ kem cong nhỏ (2). Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/manh-vo-kem-cong-nho-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/manh-vo-kem-cong-nho-2.png\" w={0.35} depth={0.04} bo={0.005} ar={82 / 169} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-go-xam-nut-doc-gay",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cọc gỗ xám nứt, đầu tròn",
+  "mo_ta": "Cọc gỗ xám nứt, đầu tròn. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-go-xam-nut-doc-gay.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-go-xam-nut-doc-gay.png\" w={0.5} ar={312 / 76} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "coc-go-xam-gay-nhon",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cọc gỗ xám gãy nhọn",
+  "mo_ta": "Cọc gỗ xám gãy nhọn. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/coc-go-xam-gay-nhon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/coc-go-xam-gay-nhon.png\" w={0.4} ar={241 / 94} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "thap-ang-ten-chao-thep-phu-tuyet",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp ăng-ten chảo thép, phủ tuyết",
+  "mo_ta": "Tháp ăng-ten chảo thép, phủ tuyết. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/thap-ang-ten-chao-thep-phu-tuyet.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/thap-ang-ten-chao-thep-phu-tuyet.png\" w={1.718} depth={0.56} bo={0.034} ar={751 / 288} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cot-den-duong-sat-den-phu-tuyet",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột đèn đường sắt đen, phủ tuyết",
+  "mo_ta": "Cột đèn đường sắt đen, phủ tuyết. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-den-duong-sat-den-phu-tuyet.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiTien src=\"cap1-do/cot-den-duong-sat-den-phu-tuyet.png\" w={0.841} ar={697 / 176} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "oto-xanh-reu-doi-30-nhin-nghieng",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Ô tô xanh rêu đời 30, nhìn nghiêng",
+  "mo_ta": "Ô tô xanh rêu đời 30, nhìn nghiêng. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/oto-xanh-reu-doi-30-nhin-nghieng.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/oto-xanh-reu-doi-30-nhin-nghieng.png\" w={3.7} depth={1.4} bo={0.06} bz={0.12} seg={4} ar={782 / 1761} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "oto-do-ruou-vang-nhin-nghieng-nen-kem",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Ô tô đỏ rượu vang đời 40, mui kem, nhìn nghiêng",
+  "mo_ta": "Ô tô đỏ rượu vang đời 40, mui kem, nhìn nghiêng. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/oto-do-ruou-vang-nhin-nghieng-nen-kem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<KhoiDun src=\"cap1-do/oto-do-ruou-vang-nhin-nghieng-nen-kem.png\" w={4.5} depth={1.3} bo={0.025} bz={0.05} seg={6} ar={531 / 1603} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "co-soc-do-kem-treo-tren-cot-cao",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cờ sọc đỏ kem treo trên cột cao",
+  "mo_ta": "Cờ sọc đỏ kem treo trên cột cao. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/co-soc-do-kem-treo-tren-cot-cao.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/co-soc-do-kem-treo-tren-cot-cao.png\" w={1.9} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-co-tam-giac-nhieu-mau-gian-cao",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Dây cờ đuôi nheo nhiều màu căng cao",
+  "mo_ta": "Dây cờ đuôi nheo nhiều màu căng cao. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-co-tam-giac-nhieu-mau-gian-cao.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "phố, bến, sân ngoài trời thời 1940",
+  "goi": "<Pic2D src=\"cap1-do/day-co-tam-giac-nhieu-mau-gian-cao.png\" w={6.33} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tuong-gach-do-cau-thang-thoat-hiem-cua-so-rem-ngay",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Tường gạch đỏ, cầu thang thoát hiểm, cửa sổ rèm, ban ngày",
+  "mo_ta": "Tường gạch đỏ, cầu thang thoát hiểm, cửa sổ rèm, ban ngày. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tuong-gach-do-cau-thang-thoat-hiem-cua-so-rem-ngay.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh ngoài trời, căn cứ, phố cũ",
+  "goi": "<Pic2D src=\"cap1-do/tuong-gach-do-cau-thang-thoat-hiem-cua-so-rem-ngay.png\" w={4.94} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tuong-gach-xanh-cham-cau-thang-thoat-hiem-dem",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Tường gạch xanh chàm, cầu thang thoát hiểm, ban đêm",
+  "mo_ta": "Tường gạch xanh chàm, cầu thang thoát hiểm, ban đêm. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tuong-gach-xanh-cham-cau-thang-thoat-hiem-dem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh ngoài trời, căn cứ, phố cũ",
+  "goi": "<Pic2D src=\"cap1-do/tuong-gach-xanh-cham-cau-thang-thoat-hiem-dem.png\" w={4.94} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ham-may-bay-vom-ban-tru-tuyet-cua-toi",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà vòm bán trụ phủ tuyết, cửa tối",
+  "mo_ta": "Nhà vòm bán trụ phủ tuyết, cửa tối. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/ham-may-bay-vom-ban-tru-tuyet-cua-toi.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh ngoài trời, căn cứ, phố cũ",
+  "goi": "<KhoiDun src=\"cap1-do/ham-may-bay-vom-ban-tru-tuyet-cua-toi.png\" w={17.35} depth={5.48} bo={0.183} ar={735 / 1614} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "nha-bun-ke-be-tong-phu-tuyet-hai-cua-so",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Lô cốt bê tông phủ tuyết, hai ô cửa hẹp",
+  "mo_ta": "Lô cốt bê tông phủ tuyết, hai ô cửa hẹp. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/nha-bun-ke-be-tong-phu-tuyet-hai-cua-so.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh ngoài trời, căn cứ, phố cũ",
+  "goi": "<KhoiDun src=\"cap1-do/nha-bun-ke-be-tong-phu-tuyet-hai-cua-so.png\" w={3.8} depth={2.2} bo={0.06} ar={444 / 712} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cong-vom-da-xam-tron-vien-day",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cổng vòm xám trơn, viền dày",
+  "mo_ta": "Cổng vòm xám trơn, viền dày. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cong-vom-da-xam-tron-vien-day.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh ngoài trời, căn cứ, phố cũ",
+  "goi": "<KhoiDun src=\"cap1-do/cong-vom-da-xam-tron-vien-day.png\" w={7.4} depth={0.4} bo={0.02} ar={782 / 1520} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cay-tan-tron-vua-thot-than-nau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây tán tròn vừa, thân nâu",
+  "mo_ta": "Cây tán tròn vừa, thân nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tan-tron-vua-thot-than-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tan-tron-vua-thot-than-nau.png\" w={2.9} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-xanh-tron-thap",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Bụi xanh tròn thấp",
+  "mo_ta": "Bụi xanh tròn thấp. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bui-xanh-tron-thap.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/bui-xanh-tron-thap.png\" w={1.7} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-xanh-hoa-vang-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Bụi xanh có hoa vàng nhỏ",
+  "mo_ta": "Bụi xanh có hoa vàng nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bui-xanh-hoa-vang-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/bui-xanh-hoa-vang-nho.png\" w={2.7} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-cao-vang-nhat",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm cỏ cao vàng nhạt",
+  "mo_ta": "Khóm cỏ cao vàng nhạt. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-co-cao-vang-nhat.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-co-cao-vang-nhat.png\" w={1.4} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-cao-nau-xanh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm cỏ cao nâu xanh",
+  "mo_ta": "Khóm cỏ cao nâu xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-co-cao-nau-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-co-cao-nau-xanh.png\" w={1.29} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-hoa-cuc-trang-nhi-vang",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm hoa cúc trắng nhị vàng",
+  "mo_ta": "Khóm hoa cúc trắng nhị vàng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-hoa-cuc-trang-nhi-vang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-hoa-cuc-trang-nhi-vang.png\" w={1.07} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "go-tuyet-xam-xanh-dinh-trang-1",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Gò tuyết đá xám xanh, đỉnh trắng (1)",
+  "mo_ta": "Gò tuyết đá xám xanh, đỉnh trắng (1). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/go-tuyet-xam-xanh-dinh-trang-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/go-tuyet-xam-xanh-dinh-trang-1.png\" w={2.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "go-tuyet-xam-xanh-dinh-trang-2",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Gò tuyết đá xám xanh, đỉnh trắng (2)",
+  "mo_ta": "Gò tuyết đá xám xanh, đỉnh trắng (2). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/go-tuyet-xam-xanh-dinh-trang-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/go-tuyet-xam-xanh-dinh-trang-2.png\" w={8} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "go-tuyet-xam-xanh-dinh-trang-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Gò tuyết đá xám xanh, đỉnh trắng, nhỏ",
+  "mo_ta": "Gò tuyết đá xám xanh, đỉnh trắng, nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/go-tuyet-xam-xanh-dinh-trang-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/go-tuyet-xam-xanh-dinh-trang-nho.png\" w={1.5} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-da-xam-khoi-lon-va-manh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống đá xám, khối lớn và mảnh",
+  "mo_ta": "Đống đá xám, khối lớn và mảnh. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-da-xam-khoi-lon-va-manh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/dong-da-xam-khoi-lon-va-manh.png\" w={1.9} depth={0.9} bo={0.04} ar={433 / 825} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-rom-kho-nau-xam",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống rơm khô nâu xám",
+  "mo_ta": "Đống rơm khô nâu xám. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-rom-kho-nau-xam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/dong-rom-kho-nau-xam.png\" w={0.95} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-keo-tan-det-than-cam-lon",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây keo tán dẹt thân cam, cỡ vừa",
+  "mo_ta": "Cây keo tán dẹt thân cam, cỡ vừa. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-keo-tan-det-than-cam-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-keo-tan-det-than-cam-lon.png\" w={2.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-keo-tan-det-hai-tang-than-cam",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây keo tán dẹt hai tầng, thân cam",
+  "mo_ta": "Cây keo tán dẹt hai tầng, thân cam. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-keo-tan-det-hai-tang-than-cam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-keo-tan-det-hai-tang-than-cam.png\" w={3.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-keo-tan-det-ba-tang-lon-khom-hoa-vang",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây keo tán dẹt ba tầng, cỡ lớn",
+  "mo_ta": "Cây keo tán dẹt ba tầng, cỡ lớn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-keo-tan-det-ba-tang-lon-khom-hoa-vang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-keo-tan-det-ba-tang-lon-khom-hoa-vang.png\" w={4.8} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-hoa-vang-tron-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm hoa tròn vàng nhỏ",
+  "mo_ta": "Khóm hoa tròn vàng nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-hoa-vang-tron-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-hoa-vang-tron-nho.png\" w={0.52} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-hoa-vang-cao-nhieu-bong",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm hoa vàng cao nhiều bông",
+  "mo_ta": "Khóm hoa vàng cao nhiều bông. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-hoa-vang-cao-nhieu-bong.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-hoa-vang-cao-nhieu-bong.png\" w={0.29} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-hoa-vang-cao-mot-nhanh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm hoa vàng cao, thân nghiêng",
+  "mo_ta": "Khóm hoa vàng cao, thân nghiêng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-hoa-vang-cao-mot-nhanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-hoa-vang-cao-mot-nhanh.png\" w={0.26} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-hoa-vang-thap-ba-bong",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm hoa vàng thấp ba bông",
+  "mo_ta": "Khóm hoa vàng thấp ba bông. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-hoa-vang-thap-ba-bong.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-hoa-vang-thap-ba-bong.png\" w={0.29} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-dat-da-tim-lon",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống đất đá tím sẫm, lớn",
+  "mo_ta": "Đống đất đá tím sẫm, lớn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-dat-da-tim-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/dong-dat-da-tim-lon.png\" w={2.343} depth={0.3} bo={0.02} ar={253 / 456} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-dat-da-tim-vua",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống đất đá tím sẫm, vừa",
+  "mo_ta": "Đống đất đá tím sẫm, vừa. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-dat-da-tim-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/dong-dat-da-tim-vua.png\" w={1.477} depth={0.28} bo={0.018} ar={191 / 332} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-dat-da-tim-dai",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống đất đá tím sẫm, dài",
+  "mo_ta": "Đống đất đá tím sẫm, dài. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-dat-da-tim-dai.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/dong-dat-da-tim-dai.png\" w={1.657} depth={0.25} bo={0.015} ar={214 / 572} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-la-kho-nau-cam-day",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống lá khô nâu cam",
+  "mo_ta": "Đống lá khô nâu cam. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-la-kho-nau-cam-day.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/dong-la-kho-nau-cam-day.png\" w={2.6} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dai-la-kho-nau-cam-rai-rac",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Dải lá khô nâu cam rải rác",
+  "mo_ta": "Dải lá khô nâu cam rải rác. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-la-kho-nau-cam-rai-rac.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/dai-la-kho-nau-cam-rai-rac.png\" w={3.71} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bo-hoa-trang-nhi-vang-la-xanh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Bó hoa nhỏ trắng nhị vàng, lá xanh",
+  "mo_ta": "Bó hoa nhỏ trắng nhị vàng, lá xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bo-hoa-trang-nhi-vang-la-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/bo-hoa-trang-nhi-vang-la-xanh.png\" w={0.34} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-phu-tuyet-lon",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông phủ tuyết, cỡ lớn",
+  "mo_ta": "Cây thông phủ tuyết, cỡ lớn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-phu-tuyet-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-phu-tuyet-lon.png\" w={2.47} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-phu-tuyet-vua",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông phủ tuyết, cỡ vừa",
+  "mo_ta": "Cây thông phủ tuyết, cỡ vừa. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-phu-tuyet-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-phu-tuyet-vua.png\" w={2.84} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-phu-tuyet-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông phủ tuyết, cỡ nhỏ",
+  "mo_ta": "Cây thông phủ tuyết, cỡ nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-phu-tuyet-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-phu-tuyet-nho.png\" w={3.73} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-phu-tuyet-nghieng-canh-da",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông phủ tuyết nghiêng, cạnh tảng đá",
+  "mo_ta": "Cây thông phủ tuyết nghiêng, cạnh tảng đá. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-phu-tuyet-nghieng-canh-da.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-phu-tuyet-nghieng-canh-da.png\" w={2.49} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tru-la-mua-dong-than-nau-xam-don",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây trụi lá mùa đông, thân đơn nâu xám",
+  "mo_ta": "Cây trụi lá mùa đông, thân đơn nâu xám. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tru-la-mua-dong-than-nau-xam-don.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tru-la-mua-dong-than-nau-xam-don.png\" w={7} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tru-la-mua-dong-hai-than-nau-xam",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây trụi lá mùa đông, hai thân nâu xám",
+  "mo_ta": "Cây trụi lá mùa đông, hai thân nâu xám. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tru-la-mua-dong-hai-than-nau-xam.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tru-la-mua-dong-hai-than-nau-xam.png\" w={9} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "tang-da-xam-phu-tuyet-vua",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám phủ tuyết, cỡ vừa",
+  "mo_ta": "Tảng đá xám phủ tuyết, cỡ vừa. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-phu-tuyet-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiTien src=\"cap1-do/tang-da-xam-phu-tuyet-vua.png\" w={0.9} ar={348 / 473} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tang-da-xam-det-phu-tuyet",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám dẹt phủ tuyết",
+  "mo_ta": "Tảng đá xám dẹt phủ tuyết. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-det-phu-tuyet.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiTien src=\"cap1-do/tang-da-xam-det-phu-tuyet.png\" w={1.2} ar={294 / 562} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cum-ba-tang-da-nho-phu-tuyet",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cụm ba tảng đá nhỏ phủ tuyết",
+  "mo_ta": "Cụm ba tảng đá nhỏ phủ tuyết. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cum-ba-tang-da-nho-phu-tuyet.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/cum-ba-tang-da-nho-phu-tuyet.png\" w={1} depth={0.5} bo={0.06} ar={202 / 457} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tang-da-xam-lon-phu-tuyet",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám lớn phủ tuyết",
+  "mo_ta": "Tảng đá xám lớn phủ tuyết. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục đứng theo bóng ảnh; đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-lon-phu-tuyet.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiTien src=\"cap1-do/tang-da-xam-lon-phu-tuyet.png\" w={1.6} ar={618 / 645} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dong-tuyet-tron-bong-trang-xanh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Đống tuyết tròn xốp, trắng xanh",
+  "mo_ta": "Đống tuyết tròn xốp, trắng xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-tuyet-tron-bong-trang-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/dong-tuyet-tron-bong-trang-xanh.png\" w={2.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "go-tuyet-dai-thoai-trang-xanh",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Gò tuyết dài thoải, trắng xanh",
+  "mo_ta": "Gò tuyết dài thoải, trắng xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/go-tuyet-dai-thoai-trang-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/go-tuyet-dai-thoai-trang-xanh.png\" w={3.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-xanh-ret-hai-tang-sac-vang-xanh-1",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông hai sắc xanh rêu và xanh đậm, thân thẳng",
+  "mo_ta": "Cây thông hai sắc xanh rêu và xanh đậm, thân thẳng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-xanh-ret-hai-tang-sac-vang-xanh-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-xanh-ret-hai-tang-sac-vang-xanh-1.png\" w={2.5} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-thong-xanh-ret-hai-sac-nghieng",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông hai sắc xanh rêu và xanh đậm, nghiêng",
+  "mo_ta": "Cây thông hai sắc xanh rêu và xanh đậm, nghiêng. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-xanh-ret-hai-sac-nghieng.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-xanh-ret-hai-sac-nghieng.png\" w={2.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "than-go-nau-nam-ngang-dau-nut",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Thân gỗ nâu nằm ngang, đầu nứt",
+  "mo_ta": "Thân gỗ nâu nằm ngang, đầu nứt. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/than-go-nau-nam-ngang-dau-nut.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/than-go-nau-nam-ngang-dau-nut.png\" w={2.4} depth={0.3} bo={0.1} vung={[0, 0.3, 1, 1]} ar={160 / 667} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tang-da-xam-xanh-lon-nguyen-khoi",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám xanh lớn",
+  "mo_ta": "Tảng đá xám xanh lớn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-xanh-lon-nguyen-khoi.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/tang-da-xam-xanh-lon-nguyen-khoi.png\" w={1.3} depth={0.5} bo={0.12} ar={187 / 306} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tang-da-xam-xanh-vua",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám xanh vừa",
+  "mo_ta": "Tảng đá xám xanh vừa. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-xanh-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/tang-da-xam-xanh-vua.png\" w={1.35} depth={0.5} bo={0.12} ar={145 / 243} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tang-da-xam-xanh-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Tảng đá xám xanh nhỏ",
+  "mo_ta": "Tảng đá xám xanh nhỏ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, mặt sau tối hơn, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/tang-da-xam-xanh-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<KhoiDun src=\"cap1-do/tang-da-xam-xanh-nho.png\" w={0.8} depth={0.35} bo={0.08} ar={92 / 222} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cay-thong-xanh-reu-doi-mat-nhon",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây thông xanh rêu, đỉnh nhọn",
+  "mo_ta": "Cây thông xanh rêu, đỉnh nhọn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-thong-xanh-reu-doi-mat-nhon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-thong-xanh-reu-doi-mat-nhon.png\" w={2.3} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-bu-xanh-xam-than-nau-den",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây tán bù xù xanh xám, thân nâu đen",
+  "mo_ta": "Cây tán bù xù xanh xám, thân nâu đen. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tan-bu-xanh-xam-than-nau-den.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tan-bu-xanh-xam-than-nau-den.png\" w={3.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-det-xanh-reu-than-nau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây tán dẹt xanh rêu, thân nâu",
+  "mo_ta": "Cây tán dẹt xanh rêu, thân nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tan-det-xanh-reu-than-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tan-det-xanh-reu-than-nau.png\" w={4.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-tron-xanh-reu-hai-sac-than-nau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Cây tán tròn hai sắc xanh rêu, thân nâu",
+  "mo_ta": "Cây tán tròn hai sắc xanh rêu, thân nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cay-tan-tron-xanh-reu-hai-sac-than-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/cay-tan-tron-xanh-reu-hai-sac-than-nau.png\" w={2.8} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-cao-vang-nau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm cỏ cao vàng nâu",
+  "mo_ta": "Khóm cỏ cao vàng nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-co-cao-vang-nau.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-co-cao-vang-nau.png\" w={2.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-cao-vang-nau-nho",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Khóm cỏ cao vàng nâu, nhỏ",
+  "mo_ta": "Khóm cỏ cao vàng nâu, nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/khom-co-cao-vang-nau-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "ngoài trời, ven đường, rừng, núi tuyết",
+  "goi": "<Pic2D src=\"cap1-do/khom-co-cao-vang-nau-nho.png\" w={2.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bot-song-trang-nho-1",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Bọt sóng trắng nhỏ (1)",
+  "mo_ta": "Bọt sóng trắng nhỏ (1). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bot-song-trang-nho-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/bot-song-trang-nho-1.png\" w={2.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bot-song-trang-nho-2",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Bọt sóng trắng nhỏ (2)",
+  "mo_ta": "Bọt sóng trắng nhỏ (2). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bot-song-trang-nho-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/bot-song-trang-nho-2.png\" w={1.1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cot-khoi-nau-xam-lon",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Cột khói nâu xám cỡ lớn",
+  "mo_ta": "Cột khói nâu xám cỡ lớn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-khoi-nau-xam-lon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/cot-khoi-nau-xam-lon.png\" w={1.37} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cot-khoi-nau-xam-vua",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Cột khói nâu xám cỡ vừa",
+  "mo_ta": "Cột khói nâu xám cỡ vừa. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-khoi-nau-xam-vua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/cot-khoi-nau-xam-vua.png\" w={1.39} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cot-khoi-nau-xam-nho",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Cột khói nâu xám cỡ nhỏ",
+  "mo_ta": "Cột khói nâu xám cỡ nhỏ. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/cot-khoi-nau-xam-nho.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/cot-khoi-nau-xam-nho.png\" w={1.77} pos={[x, 0, z]} />  (cỡ gợi ý)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "vet-nut-troi-lon-kem-vang-vien-xam-xanh",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Vệt nứt trời lớn, kem vàng viền xám xanh",
+  "mo_ta": "Vệt nứt trời lớn, kem vàng viền xám xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (giấy, vải, cây cỏ, hiệu ứng), dựng đúng như trong tập. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/vet-nut-troi-lon-kem-vang-vien-xam-xanh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "cảnh có khói, sóng, bầu trời",
+  "goi": "<Pic2D src=\"cap1-do/vet-nut-troi-lon-kem-vang-vien-xam-xanh.png\" w={11} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bong-thanh-pho-cang-sau-do-nhieu-cua-so-sang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng thành phố cảng xám tím, nhiều cửa sổ sáng",
+  "mo_ta": "Bóng thành phố cảng xám tím, nhiều cửa sổ sáng. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-thanh-pho-cang-sau-do-nhieu-cua-so-sang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-thanh-pho-cang-sau-do-nhieu-cua-so-sang.png', day: …, cao: 231, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-dao-thap-tim-xam-xa-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đảo thấp tím xám ở xa (1)",
+  "mo_ta": "Dải đảo thấp tím xám ở xa (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-dao-thap-tim-xam-xa-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-dao-thap-tim-xam-xa-1.png', day: …, cao: 124, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-dao-thap-tim-xam-xa-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đảo thấp tím xám ở xa (2)",
+  "mo_ta": "Dải đảo thấp tím xám ở xa (2). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-dao-thap-tim-xam-xa-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-dao-thap-tim-xam-xa-2.png', day: …, cao: 115, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-dao-thap-tim-xam-xa-3",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đảo thấp tím xám ở xa (3)",
+  "mo_ta": "Dải đảo thấp tím xám ở xa (3). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-dao-thap-tim-xam-xa-3.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-dao-thap-tim-xam-xa-3.png', day: …, cao: 212, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-xanh-xam-cua-so-vang-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy tòa nhà xanh xám, vài cửa sổ vàng",
+  "mo_ta": "Dãy tòa nhà xanh xám, vài cửa sổ vàng. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-xanh-xam-cua-so-vang-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-xanh-xam-cua-so-vang-xa.png', day: …, cao: 226, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "toa-nha-thap-dem-cua-so-sang-vang-bon-nuoc",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Tòa nhà cao đêm, cửa sổ sáng vàng, tháp nước mái",
+  "mo_ta": "Tòa nhà cao đêm, cửa sổ sáng vàng, tháp nước mái. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/toa-nha-thap-dem-cua-so-sang-vang-bon-nuoc.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/toa-nha-thap-dem-cua-so-sang-vang-bon-nuoc.png', day: …, cao: 226, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-thong-xanh-dam-nhieu-lop-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng thông xanh đậm nhiều lớp",
+  "mo_ta": "Rặng thông xanh đậm nhiều lớp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rang-thong-xanh-dam-nhieu-lop-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/rang-thong-xanh-dam-nhieu-lop-xa.png', day: …, cao: 196, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-cay-tan-tron-xanh-vang-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng cây tán tròn xanh và vàng nhạt",
+  "mo_ta": "Rặng cây tán tròn xanh và vàng nhạt. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rang-cay-tan-tron-xanh-vang-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/rang-cay-tan-tron-xanh-vang-xa.png', day: …, cao: 217, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dam-may-trang-day-lop-day-xam-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Đám mây trắng đáy xám (1)",
+  "mo_ta": "Đám mây trắng đáy xám (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dam-may-trang-day-lop-day-xam-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dam-may-trang-day-lop-day-xam-1.png', day: …, cao: 254, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dam-may-trang-day-lop-day-xam-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Đám mây trắng đáy xám (2)",
+  "mo_ta": "Đám mây trắng đáy xám (2). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dam-may-trang-day-lop-day-xam-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dam-may-trang-day-lop-day-xam-2.png', day: …, cao: 235, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dam-may-trang-day-lop-day-xam-3",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Đám mây trắng đáy xám (3)",
+  "mo_ta": "Đám mây trắng đáy xám (3). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dam-may-trang-day-lop-day-xam-3.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dam-may-trang-day-lop-day-xam-3.png', day: …, cao: 301, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "vet-may-trang-dai-manh-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Vệt mây trắng dài mảnh (1)",
+  "mo_ta": "Vệt mây trắng dài mảnh (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/vet-may-trang-dai-manh-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/vet-may-trang-dai-manh-1.png', day: …, cao: 64, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "vet-may-trang-dai-manh-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Vệt mây trắng dài mảnh (2)",
+  "mo_ta": "Vệt mây trắng dài mảnh (2). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/vet-may-trang-dai-manh-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/vet-may-trang-dai-manh-2.png', day: …, cao: 67, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-xanh-nhat-cao-thap-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng các tòa nhà xanh nhạt cao thấp",
+  "mo_ta": "Bóng các tòa nhà xanh nhạt cao thấp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-xanh-nhat-cao-thap-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-xanh-nhat-cao-thap-xa.png', day: …, cao: 538, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-xanh-xam-thap-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng các tòa nhà xanh xám thấp",
+  "mo_ta": "Bóng các tòa nhà xanh xám thấp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-xanh-xam-thap-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-xanh-xam-thap-xa.png', day: …, cao: 513, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-day-nha-xam-xanh-cua-so-vang-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng dãy nhà xám xanh, cửa sổ vàng nhỏ",
+  "mo_ta": "Bóng dãy nhà xám xanh, cửa sổ vàng nhỏ. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-day-nha-xam-xanh-cua-so-vang-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-day-nha-xam-xanh-cua-so-vang-xa.png', day: …, cao: 441, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-day-nha-xam-nhat-thap-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng dãy nhà xám nhạt thấp",
+  "mo_ta": "Bóng dãy nhà xám nhạt thấp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-day-nha-xam-nhat-thap-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-day-nha-xam-nhat-thap-xa.png', day: …, cao: 261, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-xam-xanh-nhat-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi xám xanh nhạt, rất xa",
+  "mo_ta": "Dãy núi xám xanh nhạt, rất xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-xam-xanh-nhat-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-xam-xanh-nhat-xa.png', day: …, cao: 148, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-xanh-xam-dam-tam-giua",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi xanh xám đậm, tầm giữa",
+  "mo_ta": "Dãy núi xanh xám đậm, tầm giữa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-xanh-xam-dam-tam-giua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-xanh-xam-dam-tam-giua.png', day: …, cao: 229, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "nui-lon-cham-dam-hai-dinh",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Núi lớn xanh chàm đậm, hai đỉnh",
+  "mo_ta": "Núi lớn xanh chàm đậm, hai đỉnh. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/nui-lon-cham-dam-hai-dinh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/nui-lon-cham-dam-hai-dinh.png', day: …, cao: 309, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-cao-xanh-nhat-ban-ngay",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy tòa nhà cao xanh nhạt, ban ngày",
+  "mo_ta": "Dãy tòa nhà cao xanh nhạt, ban ngày. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-cao-xanh-nhat-ban-ngay.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-cao-xanh-nhat-ban-ngay.png', day: …, cao: 766, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-cao-xanh-ngoc-tim-hoang-hon",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy tòa nhà cao xanh ngọc, tím, hoàng hôn",
+  "mo_ta": "Dãy tòa nhà cao xanh ngọc, tím, hoàng hôn. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-cao-xanh-ngoc-tim-hoang-hon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-cao-xanh-ngoc-tim-hoang-hon.png', day: …, cao: 752, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-cao-xanh-cham-dem-it-den",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy tòa nhà cao xanh chàm ban đêm",
+  "mo_ta": "Dãy tòa nhà cao xanh chàm ban đêm. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-cao-xanh-cham-dem-it-den.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-cao-xanh-cham-dem-it-den.png', day: …, cao: 794, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-cao-xanh-ngoc-dem-cua-so-sang",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy tòa nhà cao xanh ngọc ban đêm, cửa sổ sáng",
+  "mo_ta": "Dãy tòa nhà cao xanh ngọc ban đêm, cửa sổ sáng. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-cao-xanh-ngoc-dem-cua-so-sang.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-cao-xanh-ngoc-dem-cua-so-sang.png', day: …, cao: 775, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-tim-xam-xa-song-nhe",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đồi tím xám ở xa, sóng nhẹ",
+  "mo_ta": "Dải đồi tím xám ở xa, sóng nhẹ. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-tim-xam-xa-song-nhe.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-tim-xam-xa-song-nhe.png', day: …, cao: 97, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-xanh-reu-tam-giua",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đồi xanh rêu, tầm giữa",
+  "mo_ta": "Dải đồi xanh rêu, tầm giữa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-xanh-reu-tam-giua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-xanh-reu-tam-giua.png', day: …, cao: 110, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-thong-xanh-reu-dam-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng thông xanh rêu đậm ở xa",
+  "mo_ta": "Rặng thông xanh rêu đậm ở xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rang-thong-xanh-reu-dam-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/rang-thong-xanh-reu-dam-xa.png', day: …, cao: 128, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-cay-tru-la-nau-xam-hai-lop-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng cây trụi lá nâu xám, dày (1)",
+  "mo_ta": "Rặng cây trụi lá nâu xám, dày (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rang-cay-tru-la-nau-xam-hai-lop-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/rang-cay-tru-la-nau-xam-hai-lop-1.png', day: …, cao: 266, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-tuyet-xanh-xam-dinh-nhon-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi tuyết xanh xám, đỉnh nhọn (1)",
+  "mo_ta": "Dãy núi tuyết xanh xám, đỉnh nhọn (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon-1.png', day: …, cao: 178, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-tuyet-xanh-xam-dinh-nhon-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi tuyết xanh xám, đỉnh nhọn (2)",
+  "mo_ta": "Dãy núi tuyết xanh xám, đỉnh nhọn (2). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon-2.png', day: …, cao: 176, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-doi-tuyet-mo-xa-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy đồi tuyết mờ ở xa (1)",
+  "mo_ta": "Dãy đồi tuyết mờ ở xa (1). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-doi-tuyet-mo-xa-1.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-doi-tuyet-mo-xa-1.png', day: …, cao: 111, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-doi-tuyet-mo-xa-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy đồi tuyết mờ ở xa (2)",
+  "mo_ta": "Dãy đồi tuyết mờ ở xa (2). Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-doi-tuyet-mo-xa-2.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-doi-tuyet-mo-xa-2.png', day: …, cao: 131, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-tuyet-tim-nhat-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi tuyết tím nhạt, rất xa",
+  "mo_ta": "Dãy núi tuyết tím nhạt, rất xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-tuyet-tim-nhat-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-tuyet-tim-nhat-xa.png', day: …, cao: 150, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-tuyet-xanh-xam-nhieu-dinh",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi tuyết xanh xám nhiều đỉnh",
+  "mo_ta": "Dãy núi tuyết xanh xám nhiều đỉnh. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-tuyet-xanh-xam-nhieu-dinh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-tuyet-xanh-xam-nhieu-dinh.png', day: …, cao: 230, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-thong-xanh-den-dam-day",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng thông xanh đen dày",
+  "mo_ta": "Rặng thông xanh đen dày. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/rang-thong-xanh-den-dam-day.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/rang-thong-xanh-den-dam-day.png', day: …, cao: 298, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-nha-chau-troi-xam-xanh-nhieu-cua-so",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng nhà cao tầng xám xanh nhiều cửa sổ",
+  "mo_ta": "Bóng nhà cao tầng xám xanh nhiều cửa sổ. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-nha-chau-troi-xam-xanh-nhieu-cua-so.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-nha-chau-troi-xam-xanh-nhieu-cua-so.png', day: …, cao: 264, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-mai-nha-xam-xanh-cau-thang-thoat-hiem",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng mái nhà xám xanh, cầu thang thoát hiểm, tháp nước",
+  "mo_ta": "Bóng mái nhà xám xanh, cầu thang thoát hiểm, tháp nước. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-mai-nha-xam-xanh-cau-thang-thoat-hiem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-mai-nha-xam-xanh-cau-thang-thoat-hiem.png', day: …, cao: 223, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-xanh-nhat-cao-thap",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng tòa nhà xanh nhạt cao thấp",
+  "mo_ta": "Bóng tòa nhà xanh nhạt cao thấp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-xanh-nhat-cao-thap.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-xanh-nhat-cao-thap.png', day: …, cao: 230, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dong-gach-do-nat-bong-xam-nhat",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng đống đổ nát xám nhạt, tháp ống khói",
+  "mo_ta": "Bóng đống đổ nát xám nhạt, tháp ống khói. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dong-gach-do-nat-bong-xam-nhat.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dong-gach-do-nat-bong-xam-nhat.png', day: …, cao: 440, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nui-tuyet-xanh-xam-dinh-nhon",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy núi tuyết xanh xám, đỉnh nhọn",
+  "mo_ta": "Dãy núi tuyết xanh xám, đỉnh nhọn. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/day-nui-tuyet-xanh-xam-dinh-nhon.png', day: …, cao: 336, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "hang-thong-xanh-xam-nhat-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Hàng thông xanh xám nhạt, rất xa",
+  "mo_ta": "Hàng thông xanh xám nhạt, rất xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/hang-thong-xanh-xam-nhat-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-thong-xanh-xam-nhat-xa.png', day: …, cao: 151, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "hang-thong-xanh-luc-dam-tam-giua",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Hàng thông xanh lục đậm, tầm giữa",
+  "mo_ta": "Hàng thông xanh lục đậm, tầm giữa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/hang-thong-xanh-luc-dam-tam-giua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-thong-xanh-luc-dam-tam-giua.png', day: …, cao: 242, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-xanh-xam-nhat-thap",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đồi xanh xám nhạt, thấp",
+  "mo_ta": "Dải đồi xanh xám nhạt, thấp. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-xanh-xam-nhat-thap.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-xanh-xam-nhat-thap.png', day: …, cao: 105, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-nui-xam-tim-nhat-mem",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải núi xám tím nhạt, sống núi mềm",
+  "mo_ta": "Dải núi xám tím nhạt, sống núi mềm. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-nui-xam-tim-nhat-mem.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-nui-xam-tim-nhat-mem.png', day: …, cao: 207, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-xanh-xam-cay-tron-nho-tren-dinh",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đồi xanh xám, vài cây tròn nhỏ trên đỉnh",
+  "mo_ta": "Dải đồi xanh xám, vài cây tròn nhỏ trên đỉnh. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-xanh-xam-cay-tron-nho-tren-dinh.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-xanh-xam-cay-tron-nho-tren-dinh.png', day: …, cao: 226, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "dai-doi-xanh-reu-dam-thong-bui",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đồi xanh rêu đậm, thông và bụi",
+  "mo_ta": "Dải đồi xanh rêu đậm, thông và bụi. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/dai-doi-xanh-reu-dam-thong-bui.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/dai-doi-xanh-reu-dam-thong-bui.png', day: …, cao: 269, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bong-toa-nha-xam-xanh-nhat-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Bóng tòa nhà xám xanh nhạt, rất xa",
+  "mo_ta": "Bóng tòa nhà xám xanh nhạt, rất xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/bong-toa-nha-xam-xanh-nhat-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/bong-toa-nha-xam-xanh-nhat-xa.png', day: …, cao: 212, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "hang-cay-tan-tron-nho-xanh-xam-sat-nhau-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Hàng cây tán tròn nhỏ xanh xám, sát nhau, rất xa",
+  "mo_ta": "Hàng cây tán tròn nhỏ xanh xám, sát nhau, rất xa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/hang-cay-tan-tron-nho-xanh-xam-sat-nhau-xa.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-cay-tan-tron-nho-xanh-xam-sat-nhau-xa.png', day: …, cao: 91, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "hang-cay-tan-tron-xanh-reu-tam-giua",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Hàng cây tán tròn xanh rêu, tầm giữa",
+  "mo_ta": "Hàng cây tán tròn xanh rêu, tầm giữa. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/hang-cay-tan-tron-xanh-reu-tam-giua.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-cay-tan-tron-xanh-reu-tam-giua.png', day: …, cao: 140, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "hang-cay-tan-tron-xanh-reu-thua-gan",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Hàng cây tán tròn xanh rêu, thưa, gần",
+  "mo_ta": "Hàng cây tán tròn xanh rêu, thưa, gần. Dải nền xa (LopXaAnh, vẽ trên một tấm Plate): hình bóng nhìn thẳng, một sắc phẳng; mỗi dải một tấm riêng ở độ xa riêng. Đã lên hình trong tập phim-tv/cap-1 (Captain America); cỡ lấy theo code tập. Ảnh: public/cap1-do/hang-cay-tan-tron-xanh-reu-thua-gan.png (đã khử viền hồng). Vào kho theo phiếu kho cap-1 (Daniel 02/12/2026: \"nếu đã dựng rồi thì bỏ vào kho\").",
+  "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-cay-tan-tron-xanh-reu-thua-gan.png', day: …, cao: 169, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
  }
 ]

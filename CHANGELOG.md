@@ -4,6 +4,12 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-02
+
+### Kho chung (Daniel duyệt 02/12: "Duyệt P1202-01")
+
+- **Kho chung thêm 196 món đồ Codex của tập Captain America (phiếu P1202-01).** Chỉ món đã lên hình trong tập phim-tv/cap-1 (Daniel: "nếu đã dựng rồi thì bỏ vào kho, còn chưa thì thôi"), dựng đúng kiểu đã dựng, cỡ theo code tập: 53 khối đùn (bàn ghế, máy, xe, ô tô, hầm, tường đổ, đá), 19 khối tiện (chai, cốc, cọc gỗ, đèn treo, đá tròn phủ tuyết), 74 món phẳng thật (giấy, áp phích, rèm, bản đồ, cây cỏ, khói, vết nứt trời), 50 dải nền xa (núi, đồi, rặng cây, dãy nhà). Ảnh đã khử viền hồng ở `chung/public/cap1-do/<id>.png`; ảnh xem trước trong file mới `chung/src/catalog/khoCap1.tsx`, gộp vào PREVIEWS của `chung/src/catalog/Catalog.tsx`; 196 mục trong `chung/assets/catalog.json`. Chỉ thêm, không sửa hàm có sẵn: dựng lại thì hình không đổi.
+
 ## 2026-12-01
 
 ### Engine (Daniel duyệt 01/12: "Duyệt P1201-04")
