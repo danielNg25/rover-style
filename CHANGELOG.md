@@ -6,6 +6,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-03
 
+### Trang duyệt (Daniel 03/12: "ok, 1 thì nên cho lời đọc chạy dưới, 2 ok ko sao", phiếu P1203-05)
+
+- **Công cụ mới `chung/tools/trang-duyet/`** (`chay.py`, `xem_gop_y.py`, `index.html`, `app.js`, `app.css`, `DOC-TOI.md`): trang chạy trên máy (127.0.0.1:8791) để Daniel đọc bảng đạo diễn và bảng bối cảnh, xem ảnh phân cảnh và video, khoanh vùng, góp ý theo khung và cụm từ, ghi lời duyệt; góp ý lưu ở `<tập>/duyet/gop-y.jsonl`. `CLAUDE.md` (mục Gửi duyệt qua trang duyệt, bước 6), skill 4 (mục Trang duyệt), thẻ luật điều 10 sửa theo; PDF bảng phân cảnh chỉ làm khi Daniel bảo. Dựng lại thì hình KHÔNG đổi.
+
 ### Luật và workflow (Daniel 03/12: "ok dồng ý", phiếu P1203-04)
 
 - **Bảng đạo diễn theo cụm từ, bảng bối cảnh dùng lại, bảng khung máy mẫu; agent rà tắt mặc định.** Skill 0: danh sách cảnh viết thành bảng theo cụm từ của lời (khung lấy từ file mốc tiếng), thêm bảng bối cảnh của tập (dùng lại kèm ảnh, dựng mới kèm lý do) và mục Khung máy mẫu; Daniel duyệt bảng của mọi chương ở bước 4. Thư mục mới `chung/skills/khung-may/` (K01–K18 đo từ kênh gốc, hai tấm ảnh ví dụ, cách đặt máy). Workflow `dung-canh-3d`: cảnh quay và diễn mỗi chương một agent, tối đa 6 nhóm và 10 agent; agent rà và vòng sửa chỉ chạy cho bối cảnh mới hoặc khi `ra_soat: true`; người dựng tự kiểm, nộp lưới ảnh. Skill 4, thẻ luật điều 10, `CLAUDE.md` sửa theo; cổng bảng phân cảnh giữ, kiểm trên trang duyệt (chưa có trang: PDF). File chính: `.claude/workflows/dung-canh-3d.js`, `chung/skills/0-dao-dien.md`. Dựng lại thì hình KHÔNG đổi (chỉ luật và workflow).

@@ -18,8 +18,8 @@
    "co": 11714
   },
   "CLAUDE.md": {
-   "bam": "2719ea89b044542e5e1db4e05be9e6bb0c52d71c4d7dd66bc4f376e33c283c06",
-   "co": 9144
+   "bam": "6e80a7c67cd4096d070f806722ffb41debc4e14b7945e8655c71492fcb60fddc",
+   "co": 10435
   },
   "chung/compare.sh": {
    "bam": "93fdda1711eadadca8b5241612c7e13aab8565241f80f03395effec7e467a3d3",
@@ -94,16 +94,16 @@
    "co": 42489
   },
   "chung/skills/4-quy-trinh.md": {
-   "bam": "766f92f9c0a0f9581f8fbd2bc3b9edfe2e2be416557eeb4d1475fea9c08c6669",
-   "co": 25788
+   "bam": "7e73d1c617908d4938cc188a76d8217802d0de801b808bce1bc246d8b3df5364",
+   "co": 28278
   },
   "chung/skills/LUAT-RUT-GON.md": {
    "bam": "4a7da796445b69669eefc44e8b7252f39a90223ee09a33d9ad1f6e60fe87189b",
    "co": 14751
   },
   "chung/skills/THE-LUAT-CUNG.md": {
-   "bam": "3e1242e5e7d96d3cb2392991d0aa2940236bc05761e36bc122527fe2cc576591",
-   "co": 8152
+   "bam": "6bfd6e4bdf4bfda1f39325e999885c076cefb0537058edf6db8e47f39ac34659",
+   "co": 8242
   },
   "chung/skills/bang-cham/BANG-CHAM.md": {
    "bam": "e50eb323a4873c7537646a431f507b088c1968576d3495dbf83c38f89e5d182a",
@@ -1412,6 +1412,14 @@
   "chung/skills/khung-may/khung-may-mau.json": {
    "bam": "909679e92a4a78db12789fb1bfaea386a00f5c2e02fe2d9c6b773d4378ec4575",
    "co": 19881
+  },
+  "chung/tools/trang-duyet/chay.py": {
+   "bam": "98c60c3b3eabfaa9ca640a14103eb238ea8b2fe02f018a14d07f8387f726e8a7",
+   "co": 13340
+  },
+  "chung/tools/trang-duyet/xem_gop_y.py": {
+   "bam": "cd053fd1a84aad5364d66a508b77437cdc44ae704acdf00cf6f9b216581ab310",
+   "co": 4667
   }
  }
 }
