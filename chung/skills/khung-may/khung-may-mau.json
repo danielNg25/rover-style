@@ -1,0 +1,987 @@
+[
+ {
+  "ma": "K01",
+  "ten": "Một người nhỏ giữa cảnh rộng",
+  "so_nguoi": "1",
+  "co": "toàn cảnh, thấy cả người (người cao 40–50% khung)",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m366",
+   "m528",
+   "d074",
+   "m469"
+  ],
+  "uoc_so_khung": "khoảng 45",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     10,
+     15
+    ],
+    "dinh_dau_pct": [
+     30,
+     40
+    ],
+    "thap_nhat_pct": [
+     75,
+     85
+    ],
+    "tam_x_pct": [
+     30,
+     55
+    ]
+   },
+   "do_vat": "không có vật che người; cột, ngai, đá, thông ở hai bên làm khung nhẹ",
+   "nen_sau_dau": "tường máy, núi, trời; rõ, không mờ",
+   "chan_troi_hoac_mep_san_pct": [
+    50,
+    70
+   ],
+   "so_anh_do": [
+    "m366",
+    "m528",
+    "d074"
+   ]
+  },
+  "ghi_chu": "Người luôn nằm trên nửa dưới, chân thấy hết, quanh người còn trống 20–30% mỗi bên."
+ },
+ {
+  "ma": "K02",
+  "ten": "Một người toàn thân đứng gần",
+  "so_nguoi": "1",
+  "co": "toàn thân, chân sát mép dưới (người cao 60–90% khung)",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m278",
+   "d033",
+   "d034",
+   "m529"
+  ],
+  "uoc_so_khung": "khoảng 30",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     20,
+     30
+    ],
+    "dinh_dau_pct": [
+     5,
+     35
+    ],
+    "thap_nhat_pct": [
+     90,
+     95
+    ],
+    "tam_x_pct": [
+     35,
+     70
+    ]
+   },
+   "do_vat": "vật nền (bia, cửa hàng) nằm một bên, không che người",
+   "nen_sau_dau": "cửa kính, bia, thông, đồi; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    55,
+    80
+   ],
+   "so_anh_do": [
+    "m278",
+    "d033",
+    "d034",
+    "m529",
+    "m511"
+   ]
+  },
+  "ghi_chu": "Chân không bị cắt; đầu to bằng 1/4 đến 1/3 bề cao người (kiểu hoạt hình đầu to)."
+ },
+ {
+  "ma": "K03",
+  "ten": "Một người từ đầu gối lên",
+  "so_nguoi": "1",
+  "co": "từ đầu gối/đùi lên",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m367",
+   "m421",
+   "m362",
+   "m565"
+  ],
+  "uoc_so_khung": "khoảng 50",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     25,
+     40
+    ],
+    "dinh_dau_pct": [
+     10,
+     30
+    ],
+    "thap_nhat_pct": [
+     80,
+     100
+    ],
+    "tam_x_pct": [
+     20,
+     60
+    ]
+   },
+   "do_vat": "cửa, bảng tên, cột hoặc dung nham chiếm cạnh bên; có khi che từ thắt lưng xuống (m565)",
+   "nen_sau_dau": "tường, cửa, cờ; rõ, không mờ",
+   "chan_troi_hoac_mep_san_pct": [
+    60,
+    85
+   ],
+   "so_anh_do": [
+    "m367",
+    "m421",
+    "m362",
+    "m565"
+   ]
+  },
+  "ghi_chu": "Tay luôn vào khung (ngực, hông, bánh xe, vẫy). Người lệch trái 20–35 % khi bên phải có cửa hay bảng."
+ },
+ {
+  "ma": "K04",
+  "ten": "Cận ngực, một người",
+  "so_nguoi": "1",
+  "co": "từ ngực/vai lên; đầu 45–70% khung",
+  "huong": "chính diện (mắt liếc sang bên)",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m283",
+   "d022",
+   "m512",
+   "d112",
+   "d062"
+  ],
+  "uoc_so_khung": "khoảng 60",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     45,
+     70
+    ],
+    "dinh_dau_pct": [
+     10,
+     20
+    ],
+    "thap_nhat_pct": [
+     100,
+     100
+    ],
+    "tam_x_pct": [
+     35,
+     55
+    ]
+   },
+   "do_vat": "đồ nội thất hai bên (bình hoa, sách, đĩa, ngai) làm khung; không che mặt",
+   "nen_sau_dau": "tường, màn, kệ; rõ, không nhòe",
+   "chan_troi_hoac_mep_san_pct": [
+    65,
+    80
+   ],
+   "so_anh_do": [
+    "m283",
+    "d022",
+    "m512",
+    "d112",
+    "d158",
+    "d062",
+    "m281"
+   ]
+  },
+  "ghi_chu": "Vai chạm mép dưới. Tay hầu hết vào khung ở phần dưới (55–95%): chỉ, vẫy, ôm ngực. Khi giới thiệu nhân vật có nhãn tên chữ + mũi tên ở 30–45% chiều cao, cạnh đầu."
+ },
+ {
+  "ma": "K05",
+  "ten": "Mặt lấp khung",
+  "so_nguoi": "1",
+  "co": "mặt chiếm gần cả khung (đầu 75–90%)",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m372",
+   "m580",
+   "m451",
+   "d166",
+   "m537"
+  ],
+  "uoc_so_khung": "khoảng 35",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     75,
+     90
+    ],
+    "dinh_dau_pct": [
+     0,
+     10
+    ],
+    "thap_nhat_pct": [
+     100,
+     100
+    ],
+    "tam_x_pct": [
+     45,
+     60
+    ]
+   },
+   "do_vat": "không; chỉ còn mảng nền nhỏ ở hai bên",
+   "nen_sau_dau": "màn, kệ, tường chỉ lộ 10–25% ở hai bên",
+   "chan_troi_hoac_mep_san_pct": [
+    0,
+    0
+   ],
+   "so_anh_do": [
+    "m372",
+    "m580",
+    "m451",
+    "d166",
+    "m537",
+    "m411"
+   ]
+  },
+  "ghi_chu": "Đây là kiểu duy nhất để đỉnh đầu sát hoặc bị mép trên cắt (0–2%). Cằm ở 80–90%, vai chỉ lộ ở 90–100%. Gần như không có người thứ hai."
+ },
+ {
+  "ma": "K06",
+  "ten": "Một người quay lưng nhìn cảnh",
+  "so_nguoi": "1",
+  "co": "toàn thân hoặc từ gối lên, thấy lưng",
+  "huong": "quay lưng",
+  "may": "ngang tầm mắt, đôi khi hơi thấp",
+  "vi_du": [
+   "m481",
+   "d101",
+   "m465",
+   "d003"
+  ],
+  "uoc_so_khung": "khoảng 12",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     15,
+     30
+    ],
+    "dinh_dau_pct": [
+     10,
+     35
+    ],
+    "thap_nhat_pct": [
+     70,
+     100
+    ],
+    "tam_x_pct": [
+     50,
+     55
+    ]
+   },
+   "do_vat": "lan can, ngai, lửa, trụ cột đối xứng hai bên; người ở giữa",
+   "nen_sau_dau": "thành phố, núi, trời, ngai (thứ người đang nhìn); rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    50,
+    55
+   ],
+   "so_anh_do": [
+    "m481",
+    "d101",
+    "m465",
+    "d003",
+    "d002"
+   ]
+  },
+  "ghi_chu": "Luôn đứng chính giữa 50–55% ngang. Lan can hoặc đường chân trời ở 50%. d003 và d002 là phiên bản gần máy: áo choàng chiếm 30–60% chiều cao."
+ },
+ {
+  "ma": "K07",
+  "ten": "Hai người toàn thân cách nhau",
+  "so_nguoi": "2",
+  "co": "toàn thân cả hai",
+  "huong": "chính diện cả hai",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m288",
+   "d167",
+   "d050",
+   "m425",
+   "m344"
+  ],
+  "uoc_so_khung": "khoảng 35",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     10,
+     30
+    ],
+    "dinh_dau_pct": [
+     15,
+     45
+    ],
+    "thap_nhat_pct": [
+     85,
+     95
+    ],
+    "tam_x_pct": [
+     30,
+     50
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     10,
+     30
+    ],
+    "dinh_dau_pct": [
+     15,
+     45
+    ],
+    "thap_nhat_pct": [
+     85,
+     95
+    ],
+    "tam_x_pct": [
+     60,
+     80
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     1.0,
+     1.3
+    ]
+   },
+   "do_vat": "tủ kính, cửa, bồn cây, kho vàng ở sau hoặc giữa hai người; không che người",
+   "nen_sau_dau": "mặt tiền nhà, tường; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    65,
+    80
+   ],
+   "so_anh_do": [
+    "m288",
+    "d167",
+    "d050",
+    "m344",
+    "m425"
+   ]
+  },
+  "ghi_chu": "Hai đầu gần bằng nhau, khoảng cách tâm hai người 30–45% bề ngang, chân cùng mức 85–95%."
+ },
+ {
+  "ma": "K08",
+  "ten": "Hai người nửa thân cạnh nhau",
+  "so_nguoi": "2",
+  "co": "từ ngực/thắt lưng lên cả hai; đầu 25–45%",
+  "huong": "chính diện cả hai",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d063",
+   "m507",
+   "d054",
+   "d079",
+   "m351"
+  ],
+  "uoc_so_khung": "khoảng 45",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     25,
+     45
+    ],
+    "dinh_dau_pct": [
+     5,
+     30
+    ],
+    "thap_nhat_pct": [
+     85,
+     100
+    ],
+    "tam_x_pct": [
+     20,
+     35
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     30,
+     45
+    ],
+    "dinh_dau_pct": [
+     10,
+     35
+    ],
+    "thap_nhat_pct": [
+     85,
+     100
+    ],
+    "tam_x_pct": [
+     65,
+     80
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     1.0,
+     1.25
+    ]
+   },
+   "do_vat": "bàn/bình nước/kệ sách ở đáy khung (m507 bàn ở 85%), bảng và máy ở phía sau; không che mặt",
+   "nen_sau_dau": "kệ sách, tường, cửa; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    80,
+    90
+   ],
+   "so_anh_do": [
+    "d063",
+    "m507",
+    "d054",
+    "d079",
+    "m289",
+    "m351",
+    "m410"
+   ]
+  },
+  "ghi_chu": "Mỗi người chiếm một nửa khung; đỉnh đầu lệch nhau tối đa 20%. Không cái đầu nào bị cắt. Tay thường vào khung (chỉ, vẫy, khoanh)."
+ },
+ {
+  "ma": "K09",
+  "ten": "Hai người lệch cỡ gần xa",
+  "so_nguoi": "2 (nhóm nhỏ)",
+  "co": "người gần từ ngực lên, người xa toàn thân nhỏ",
+  "huong": "chính diện cả hai",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d142",
+   "d098",
+   "d225",
+   "m298"
+  ],
+  "uoc_so_khung": "khoảng 10",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     25,
+     45
+    ],
+    "dinh_dau_pct": [
+     15,
+     50
+    ],
+    "thap_nhat_pct": [
+     90,
+     100
+    ],
+    "tam_x_pct": [
+     20,
+     30
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     13,
+     25
+    ],
+    "dinh_dau_pct": [
+     25,
+     45
+    ],
+    "thap_nhat_pct": [
+     70,
+     95
+    ],
+    "tam_x_pct": [
+     55,
+     80
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     0.4,
+     0.7
+    ]
+   },
+   "do_vat": "ngai, ghế, bậc thang đặt người xa cao hơn nền; không che người",
+   "nen_sau_dau": "tường có hoa văn, cổng; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    75,
+    95
+   ],
+   "so_anh_do": [
+    "d142",
+    "d098",
+    "d225",
+    "m298"
+   ]
+  },
+  "ghi_chu": "Chỉ khi cố ý tạo chiều sâu mới thấy lệch cỡ: người gần có đầu gấp 1,4–2,3 lần. Người xa đứng cao hơn người gần và chân hiện rõ. Mọi kiểu khác trong bộ chỉ lệch tới 1,3."
+ },
+ {
+  "ma": "K10",
+  "ten": "Qua vai",
+  "so_nguoi": "2",
+  "co": "từ ngực/thắt lưng lên; người gần quay lưng hoặc nửa mặt, cắt ở mép",
+  "huong": "mặt chính diện ở một bên + lưng/nửa người ở bên kia",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d052",
+   "d213",
+   "d236",
+   "d214"
+  ],
+  "uoc_so_khung": "khoảng 12",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     30,
+     40
+    ],
+    "dinh_dau_pct": [
+     15,
+     35
+    ],
+    "thap_nhat_pct": [
+     100,
+     100
+    ],
+    "tam_x_pct": [
+     25,
+     35
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     30,
+     40
+    ],
+    "dinh_dau_pct": [
+     7,
+     35
+    ],
+    "thap_nhat_pct": [
+     100,
+     100
+    ],
+    "tam_x_pct": [
+     70,
+     80
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     1.1,
+     1.3
+    ]
+   },
+   "do_vat": "lưng người gần đóng khung một bên (hoặc chỉ một mảng áo đỏ 85–100% ở mép, d236)",
+   "nen_sau_dau": "thấy rõ qua giữa khung",
+   "chan_troi_hoac_mep_san_pct": [
+    70,
+    85
+   ],
+   "so_anh_do": [
+    "d052",
+    "d213",
+    "d236",
+    "d214"
+   ]
+  },
+  "ghi_chu": "Người quay lưng chỉ chiếm 25–45% bề ngang bên mép, đầu lớn hơn 1,1–1,3 lần; mặt người kia nằm ở 1/3 trái, rõ ràng. Phía người quay lưng có thể bị mép phải cắt."
+ },
+ {
+  "ma": "K11",
+  "ten": "Nhóm 3–5 người hàng ngang",
+  "so_nguoi": "3–5",
+  "co": "toàn thân hoặc từ gối lên",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m279",
+   "d093",
+   "m384",
+   "m552",
+   "d132"
+  ],
+  "uoc_so_khung": "khoảng 40",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     10,
+     20
+    ],
+    "dinh_dau_pct": [
+     30,
+     60
+    ],
+    "thap_nhat_pct": [
+     75,
+     100
+    ],
+    "tam_x_pct": [
+     10,
+     90
+    ]
+   },
+   "do_vat": "bàn, bục, bệ, tượng chiếm tâm hoặc rìa; người xếp trước/ bên cạnh",
+   "nen_sau_dau": "nhà, tường, cây; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    60,
+    90
+   ],
+   "so_anh_do": [
+    "m279",
+    "d093",
+    "m384",
+    "m552",
+    "d176",
+    "d182",
+    "d177",
+    "d132",
+    "m408"
+   ]
+  },
+  "ghi_chu": "Các đầu cùng một hàng (đỉnh lệch tới 10%), đầu bằng nhau ±30%; trẻ em đầu bằng 0,7 người lớn. Người mép phải/trái có thể bị mép khung cắt (m552), tượng đồ khổng lồ ở mép (m384)."
+ },
+ {
+  "ma": "K12",
+  "ten": "Đám đông",
+  "so_nguoi": "6 trở lên",
+  "co": "toàn cảnh; đầu người xa 5–10%",
+  "huong": "chính diện hoặc quay lưng",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m393",
+   "m483",
+   "m544",
+   "m555"
+  ],
+  "uoc_so_khung": "khoảng 14",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     5,
+     30
+    ],
+    "dinh_dau_pct": [
+     40,
+     75
+    ],
+    "thap_nhat_pct": [
+     75,
+     100
+    ],
+    "tam_x_pct": [
+     10,
+     90
+    ]
+   },
+   "do_vat": "cờ, bậc, màn hình lớn; đám đông chiếm 1/3 dưới",
+   "nen_sau_dau": "tòa nhà, rừng; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    55,
+    80
+   ],
+   "so_anh_do": [
+    "m393",
+    "m483",
+    "m544",
+    "d098"
+   ]
+  },
+  "ghi_chu": "Nếu có người gần máy (m393, d098) thì đầu họ gấp 2–3 lần người đông phía sau; đám đông là dải ngang, chân cắt ở 75–100%."
+ },
+ {
+  "ma": "K13",
+  "ten": "Người ngồi sau bàn hoặc trên ngai",
+  "so_nguoi": "1 (đôi khi có người nhỏ ở xa)",
+  "co": "từ eo/ngực lên, hoặc toàn thân ngồi",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d181",
+   "d186",
+   "m266",
+   "d005"
+  ],
+  "uoc_so_khung": "khoảng 28",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     20,
+     45
+    ],
+    "dinh_dau_pct": [
+     0,
+     40
+    ],
+    "thap_nhat_pct": [
+     80,
+     100
+    ],
+    "tam_x_pct": [
+     50,
+     62
+    ]
+   },
+   "do_vat": "bàn/ngai/xe lăn ở giữa; mép bàn che người ở 78–90% chiều cao; chồng giấy, bình ở hai bên",
+   "nen_sau_dau": "ghế cao, cửa sổ, tường; rõ, đối xứng",
+   "chan_troi_hoac_mep_san_pct": [
+    78,
+    90
+   ],
+   "so_anh_do": [
+    "d181",
+    "d186",
+    "m266",
+    "m362",
+    "d005",
+    "m572",
+    "d144"
+   ]
+  },
+  "ghi_chu": "Người ngồi nằm chính giữa 50–62%. Mép bàn ở 78–90% chặn thân; tay đặt lên bàn trong khung. Chồng giấy hai bên đóng khung (d186)."
+ },
+ {
+  "ma": "K14",
+  "ten": "Người nằm",
+  "so_nguoi": "1–2",
+  "co": "toàn thân ngang giường/sàn; có thể thêm người đứng cạnh",
+  "huong": "nằm ngang, mặt hướng lên hoặc nghiêng",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "m464",
+   "d029",
+   "d262",
+   "m463"
+  ],
+  "uoc_so_khung": "khoảng 12",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     20,
+     30
+    ],
+    "dinh_dau_pct": [
+     20,
+     55
+    ],
+    "thap_nhat_pct": [
+     75,
+     95
+    ],
+    "tam_x_pct": [
+     55,
+     85
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     35,
+     40
+    ],
+    "dinh_dau_pct": [
+     5,
+     10
+    ],
+    "thap_nhat_pct": [
+     50,
+     60
+    ],
+    "tam_x_pct": [
+     20,
+     30
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     1.2,
+     1.4
+    ]
+   },
+   "do_vat": "giường/đệm đỡ người ở 70–90% chiều cao; máy móc, gối quanh",
+   "nen_sau_dau": "tường phòng; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    70,
+    90
+   ],
+   "so_anh_do": [
+    "m464",
+    "d029",
+    "d262",
+    "m463"
+   ]
+  },
+  "ghi_chu": "Thân dài 40–60% bề ngang khung, nằm gọn trên mặt giường. Người đứng cạnh (d029) có đầu gấp 1,2–1,4 lần đầu người nằm và đứng ở nửa trái. Chỉ thấy người nằm ở m463, thân bị mép dưới và phải cắt."
+ },
+ {
+  "ma": "K15",
+  "ten": "Người cạnh máy lớn",
+  "so_nguoi": "1–2",
+  "co": "toàn thân hoặc từ đùi lên",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d172",
+   "d121",
+   "m454",
+   "d107"
+  ],
+  "uoc_so_khung": "khoảng 28",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     15,
+     30
+    ],
+    "dinh_dau_pct": [
+     25,
+     30
+    ],
+    "thap_nhat_pct": [
+     78,
+     100
+    ],
+    "tam_x_pct": [
+     25,
+     45
+    ]
+   },
+   "nguoi_thu_hai": {
+    "dau_cao_pct": [
+     10,
+     20
+    ],
+    "dinh_dau_pct": [
+     30,
+     35
+    ],
+    "thap_nhat_pct": [
+     75,
+     80
+    ],
+    "tam_x_pct": [
+     60,
+     80
+    ],
+    "ti_le_dau_so_voi_nguoi_chinh": [
+     0.65,
+     0.85
+    ]
+   },
+   "do_vat": "máy, vòng cổng, quả cầu chiếm 40–70% bề ngang và 50–75% chiều cao, đặt phía sau và bên phải; không che mặt người",
+   "nen_sau_dau": "vỏ máy, bảng thông số, ống; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    75,
+    80
+   ],
+   "so_anh_do": [
+    "d172",
+    "d121",
+    "m454",
+    "d060"
+   ]
+  },
+  "ghi_chu": "Người luôn ở trái 25–45% còn máy ở phải; người trong máy (ghế, buồng) nhỏ hơn 0,65–0,85. d060 là vật to không người."
+ },
+ {
+  "ma": "K16",
+  "ten": "Cận đồ vật, không người",
+  "so_nguoi": "0",
+  "co": "cận một món đồ ở giữa khung",
+  "huong": "không có người",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d084",
+   "d090",
+   "d014",
+   "m560",
+   "d060"
+  ],
+  "uoc_so_khung": "khoảng 10",
+  "do": {
+   "do_vat": "một món ở giữa: x 50–55%, cao 25–85% khung, đáy món ở 80–95%; không có tay, không có mặt người",
+   "nen_sau_dau": "một lớp vật phía sau (tường treo búa, lưng ngai, tượng, núi); rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    75,
+    95
+   ],
+   "so_anh_do": [
+    "d084",
+    "d090",
+    "d014",
+    "m560"
+   ]
+  },
+  "ghi_chu": "Cận đồ vật thì không có người, kể cả không có tay. Muốn thấy tay phải dùng kiểu K18."
+ },
+ {
+  "ma": "K17",
+  "ten": "Toàn cảnh nơi chốn, không người hoặc người li ti",
+  "so_nguoi": "0 hoặc li ti (đầu dưới 8%)",
+  "co": "toàn cảnh",
+  "huong": "–",
+  "may": "ngang tầm mắt hoặc từ trên xuống (đảo, thành phố)",
+  "vi_du": [
+   "m457",
+   "m473",
+   "m263",
+   "d240",
+   "m491"
+  ],
+  "uoc_so_khung": "khoảng 80",
+  "do": {
+   "do_vat": "toàn cảnh có bờ, thành phố, đảo, núi; vật chính ở giữa hoặc chia lớp ngang",
+   "nen_sau_dau": "trời 40–55% phía trên",
+   "chan_troi_hoac_mep_san_pct": [
+    50,
+    80
+   ],
+   "so_anh_do": [
+    "m457",
+    "m473",
+    "m263",
+    "d240"
+   ]
+  },
+  "ghi_chu": "Gồm cả cảnh trừu tượng (vũ trụ, lửa, vụ nổ) và cảnh có người rất nhỏ (m426). Phần ước gồm cả ~12 khung lẻ khó xếp."
+ },
+ {
+  "ma": "K18",
+  "ten": "Người thao tác đồ trên bàn hoặc đe",
+  "so_nguoi": "1",
+  "co": "từ ngực/thắt lưng lên; bàn cắt ngang",
+  "huong": "chính diện",
+  "may": "ngang tầm mắt",
+  "vi_du": [
+   "d077",
+   "d037",
+   "m309",
+   "m499"
+  ],
+  "uoc_so_khung": "khoảng 15",
+  "do": {
+   "nguoi_chinh": {
+    "dau_cao_pct": [
+     30,
+     40
+    ],
+    "dinh_dau_pct": [
+     5,
+     20
+    ],
+    "thap_nhat_pct": [
+     100,
+     100
+    ],
+    "tam_x_pct": [
+     30,
+     50
+    ]
+   },
+   "do_vat": "bàn/đe/bệ ở 50–85% chiều cao; đồ cầm hoặc đặt trên bàn ở nửa dưới 55–95%",
+   "nen_sau_dau": "tường treo dụng cụ; rõ",
+   "chan_troi_hoac_mep_san_pct": [
+    50,
+    85
+   ],
+   "so_anh_do": [
+    "d077",
+    "d037",
+    "m309",
+    "m499"
+   ]
+  },
+  "ghi_chu": "Thấy cả mặt (đầu 30–40%) và tay đang cầm hoặc đặt trên bàn. Đồ vật cạnh người, không che mặt. Bàn cắt thân ở 75–85%."
+ }
+]

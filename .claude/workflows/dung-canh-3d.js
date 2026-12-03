@@ -1,20 +1,21 @@
 export const meta = {
   name: 'dung-canh-3d',
-  description: 'cutout3d: 1 agent chọn bộ cảnh mẫu của video gốc cho từng nhóm, rồi dựng song song các nhóm cảnh (bối cảnh, cảnh quay, diễn): mỗi nhóm 1 agent dựng + 1 agent rà (đoán mù tấm lạc loài, chấm bảng chấm 8 mục), HỎNG thì sửa 1 vòng',
-  whenToUse: 'Mọi lượt dựng bối cảnh, cảnh quay hoặc diễn của dự án cutout3d (hoạt hình cắt giấy three.js). Phiên chính không tự dựng. Tối đa 3 nhóm. Hai nhóm là tối đa 7 agent; ba nhóm là tối đa 10 agent: hỏi Daniel trước khi chạy.',
+  description: 'cutout3d: 1 agent chọn bộ cảnh mẫu của video gốc cho từng nhóm, rồi dựng song song các nhóm cảnh (bối cảnh, cảnh quay, diễn), mỗi nhóm (mỗi chương) MỘT agent dựng tự kiểm. Agent rà và vòng sửa chỉ chạy cho bối cảnh MỚI (hoặc khi truyền ra_soat: true)',
+  whenToUse: 'Mọi lượt dựng bối cảnh, cảnh quay hoặc diễn của dự án cutout3d (hoạt hình cắt giấy three.js). Phiên chính không tự dựng. Cảnh quay và diễn: mỗi chương một nhóm, tối đa 6 nhóm (1 agent chọn mẫu + 6 agent dựng = 7). Nhóm bối cảnh mới tốn 3 agent (dựng, rà, sửa): hơn 7 agent thì hỏi Daniel trước khi chạy.',
   phases: [
     { title: 'Chọn mẫu', detail: 'một agent đọc mô tả từng nhóm trong danh sách cảnh, chọn 8–12 khung của video gốc và vài tấm cắt cận' },
     { title: 'Dựng', detail: 'mỗi nhóm một agent dựng theo thẻ luật cứng + skill của vai, nhìn bộ cảnh mẫu được giao' },
-    { title: 'Rà', detail: 'agent khác đoán mù tấm lạc loài, chấm bảng chấm 8 mục bằng hình, chạy kiem_bong, kiem_canh, kiểm vật lý' },
-    { title: 'Sửa', detail: 'nhóm HỎNG: một agent mới sửa đúng các điểm hỏng (có lọc) rồi tự chấm lại' },
+    { title: 'Rà', detail: 'chỉ bối cảnh MỚI (hoặc ra_soat: true): agent khác đoán mù tấm lạc loài, chấm bảng chấm 8 mục bằng hình, chạy kiem_bong, kiem_canh, kiểm vật lý' },
+    { title: 'Sửa', detail: 'chỉ nhóm có rà và bị chấm HỎNG: một agent mới sửa đúng các điểm hỏng (có lọc) rồi tự chấm lại' },
   ],
 }
 // args: {
 //   kenh: 'phim-tv', tap: '<tập>', ma: '<mã đoạn>'                bắt buộc
 //   danh_sach: đường dẫn danh sách cảnh (tính từ cutout3d/)          bắt buộc; mỗi bối cảnh có dòng mô tả (nơi chốn, văn hoá, thời đại, giờ, đồ vật, không khí)
-//   nhom: [{ ten: 'lang-chang-vang', viec: 'boi-canh' | 'canh-quay' | 'dien', canh: ['xx-01', …], ghi_chu?: 'đường dẫn ghi chú sân khấu hoặc lời dặn ngắn' }]   tối đa 3
+//   nhom: [{ ten: 'lang-chang-vang', viec: 'boi-canh' | 'canh-quay' | 'dien', canh: ['xx-01', …], ghi_chu?: 'đường dẫn ghi chú sân khấu hoặc lời dặn ngắn' }]   tối đa 6 nhóm và 10 agent một lượt; cảnh quay và diễn: MỖI CHƯƠNG MỘT NHÓM
 //   mau?: ['đường dẫn ảnh đã duyệt để so', …]                     ảnh cảnh của dự án mà Daniel đã duyệt (nếu có)
-//   sua?: true                                                        mặc định true: nhóm HỎNG được một vòng sửa
+//   ra_soat?: true | false                                            mặc định (không truyền): chỉ nhóm 'boi-canh' dựng MỚI có agent rà; true: nhóm nào cũng rà; false: không nhóm nào rà (03/12/2026)
+//   sua?: true                                                        mặc định true: nhóm CÓ RÀ và bị chấm HỎNG được một vòng sửa; nhóm không rà thì không có vòng sửa tự động
 //   model?: 'opus'                                                    mặc định sonnet; 'opus' chỉ khi Daniel yêu cầu
 //   goc: '/đường/dẫn/tới/cutout3d'                                  bắt buộc: đường dẫn tuyệt đối của thư mục cutout3d trên máy đang chạy (trong chung/: cd .. && pwd)
 //   chi_thiet_ke?: true                                               chỉ chạy bước chọn mẫu rồi dừng: trả về bộ cảnh mẫu, TRANH BỐI CẢNH MẪU gen bằng Codex và BẢNG THIẾT KẾ bối cảnh (các lớp, từng món kèm loại và kết quả tra kho, màu) để gửi Daniel duyệt trước khi dựng (tên cũ chi_khuon vẫn nhận).
@@ -43,13 +44,20 @@ if (!D.che_do_thu) {
 if (thieu.length) throw new Error('CHƯA ĐƯỢC CHẠY, thiếu lời duyệt của Daniel (quy trình: CLAUDE.md ở gốc cutout3d; xem tập đang ở bước nào: python3 tools/buoc.py):\n- ' + thieu.join('\n- ') + '\nTruyền args.duyet = { … } với NGUYÊN VĂN lời Daniel và ngày. Không tự viết lời duyệt.')
 const TIEP = CHI_TK ? "VIỆC KẾ: gửi Daniel TRANH BỐI CẢNH MẪU của từng bối cảnh mới (thiet_ke.tranh_mau, gửi thẳng ảnh bằng SendUserFile) cùng BẢNG THIẾT KẾ của nó (trường chon: các lớp, từng món kèm loại và kết quả tra kho, màu), rồi DỪNG. Daniel có thể tự gen tranh khác rồi lưu đè vào đúng đường dẫn tranh_mau. Có lời duyệt mới chạy lại với args.chon = kết quả này (sửa theo lời Daniel nếu ông đổi món) và args.duyet.thiet_ke = nguyên văn lời duyệt. Ghi: python3 tools/buoc.py dat boi-canh cho-duyet."
   : coViec('dien') ? 'VIỆC KẾ: soi ảnh từng nhóm, chạy tools/kiem-canh.sh, ghép chương và dựng cỡ 2 (2560×1440), gửi Daniel rồi DỪNG chờ duyệt. Ghi: python3 tools/buoc.py dat dien cho-duyet.'
-  : coViec('canh-quay') ? "VIỆC KẾ: ghép bảng phân cảnh PDF (python3 tools/bang_phan_canh.py), soi theo bảng chấm, gửi Daniel rồi DỪNG. Chưa có lời duyệt bảng phân cảnh thì KHÔNG chạy nhóm 'dien'. Ghi: python3 tools/buoc.py dat bang-phan-canh cho-duyet."
+  : coViec('canh-quay') ? "VIỆC KẾ: phiên chính mở lưới ảnh của từng nhóm ra soi (không có agent rà), rồi đưa bảng phân cảnh của CẢ LÔ lên trang duyệt cho Daniel (chưa có trang duyệt thì ghép PDF: python3 tools/bang_phan_canh.py), gửi Daniel rồi DỪNG. Chưa có lời duyệt bảng phân cảnh thì KHÔNG chạy nhóm 'dien'. Ghi: python3 tools/buoc.py dat bang-phan-canh cho-duyet."
   : "VIỆC KẾ: soi ảnh bối cảnh cạnh tranh bối cảnh mẫu đã duyệt và tấm ghép bộ cảnh mẫu; món mới xin vào kho chung thì gửi Daniel ảnh từng món và chờ duyệt. Sau đó chạy nhóm 'canh-quay' để làm bảng phân cảnh."
 // args.goc (bắt buộc từ 26/11/2026): workflow không tự biết dự án nằm ở đâu và không ghi sẵn đường dẫn của máy nào; phiên chính truyền vào.
 if (typeof A.goc !== 'string' || !/^(\/|[A-Za-z]:[\\/])/.test(A.goc)) throw new Error('CHƯA ĐƯỢC CHẠY, thiếu args.goc: truyền đường dẫn TUYỆT ĐỐI của thư mục cutout3d trên máy đang chạy (thư mục chứa CLAUDE.md của dự án; đang đứng trong chung/ thì là kết quả của lệnh: cd .. && pwd). Chưa agent nào chạy; thêm goc rồi gọi lại.')
 const ROOT = A.goc.replace(/[\\/]+$/, '')
-const NHOM = A.nhom.slice(0, 3)
-if (A.nhom.length > 3) log(`chỉ chạy 3 nhóm đầu; bỏ: ${A.nhom.slice(3).map((n) => n.ten).join(', ')}`)
+// Từ 03/12/2026 (phiếu P1203-04; Daniel đối chiếu tập Buffett: bản có agent rà tốn ~10,5 triệu token rồi bị chê, bản một agent mỗi chương không rà được duyệt):
+// agent rà và vòng sửa tự động TẮT mặc định. Chỉ chạy cho nhóm 'boi-canh' dựng MỚI (không có sua_cu), hoặc khi phiên chính truyền ra_soat: true.
+// Nhóm không rà: người dựng tự chạy kiem_bong, kiem_canh, kiem_cam và nộp lưới ảnh; Daniel duyệt trên trang duyệt (chưa có trang thì ảnh, PDF như cũ).
+const CAN_RA = (n) => A.ra_soat === true || (A.ra_soat !== false && n.viec === 'boi-canh' && !n.sua_cu)
+const SO_AGENT = (ds) => 1 + ds.reduce((s, n) => s + (CAN_RA(n) ? 3 : 1), 0)
+let NHOM = A.nhom.slice(0, 6)
+while (NHOM.length > 1 && SO_AGENT(NHOM) > 10) NHOM = NHOM.slice(0, -1)
+if (A.nhom.length > NHOM.length) log(`chỉ chạy ${NHOM.length} nhóm đầu (tối đa 6 nhóm và 10 agent một lượt); bỏ: ${A.nhom.slice(NHOM.length).map((n) => n.ten).join(', ')}`)
+log(`lượt này tối đa ${SO_AGENT(NHOM)} agent (${NHOM.filter(CAN_RA).length} nhóm có rà và sửa); hơn 7 agent thì phải có lời Daniel trước khi chạy`)
 const SUA = A.sua !== false
 const OPT = { model: A.model === 'opus' ? 'opus' : 'sonnet', effort: 'medium' }   // args.model: 'opus' chỉ khi Daniel yêu cầu (mặc định sonnet)
 const TV = `${ROOT}/chung/skills/canh-mau`
@@ -184,7 +192,9 @@ Cách dùng (skill 1, mục Cảnh mẫu của cảnh): MỞ XEM HẾT bộ cả
 (2) GHÉP theo TRANH BỐI CẢNH MẪU: bố cục, các lớp, vị trí và cỡ tương đối của các món, hướng sáng lấy theo tranh đã duyệt, đủ các món của bảng thiết kế. Đăng ký thêm MỘT composition chỉ để kiểm, tên \`<id bối cảnh>-truot\`: bối cảnh trống, máy dời NGANG thuần 3 m suốt cảnh (truyền thẳng dx từ -1,5 tới 1,5 vào bối cảnh), rồi chạy \`python3 tools/truot_may.py <id>-truot\` (ngoài sandbox), MỞ ảnh nó ghép ra và nộp ảnh đó trong trường anh: lớp gần phải trôi nhiều, lớp xa trôi ít, mỗi lớp một độ trôi riêng; hai thứ ở hai độ sâu mà trôi bằng nhau là đang dính một tấm, tách ra rồi mới nộp. Tranh là hình phẳng, cảnh của bạn là sân khấu 3D: mỗi món đặt ở đúng độ sâu của nó, giữ dải đất ngang cho người đứng. KHÔNG dán tranh mẫu làm nền, KHÔNG cắt tranh mẫu ra làm đồ, không chép bố cục của một khung video gốc nào; mức dày không thưa hơn tranh, không lớp nào là khối xám trống; bóng do engine lo (skill 1, mục Bóng): KHÔNG đặt vệt bóng dưới người hay đồ vật, không tự chỉnh độ nhoè bóng, đèn chính đặt từ phía máy; đồ nhỏ đặt gần máy không được to quá tỉ lệ thật so với người; cỡ cảnh, chỗ đứng của người vẫn theo danh sách cảnh;
 (3) MÀU theo tranh bối cảnh mẫu đã duyệt, nhìn thêm bộ cảnh mẫu; đo tham khảo trên ảnh dựng ra: \`python3 tools/do_mau_khuon.py <ảnh của mình> ${(m.thiet_ke.khung_mau || []).join(' ')}\`. Dòng CANH nằm ngoài khoảng thì xem lại màu vật liệu và đèn (đèn làm mặt nhận sáng nhạt đi: tô vật liệu sẫm hơn hoặc hạ đèn). Con số KHÔNG phải cổng: không lọc màu ảnh, không bỏ món, không thêm món để vào khoảng. Nộp cả tấm đồ trong trường anh.` : ''} Dựng xong, làm phép tấm lạc loài: \`python3 tools/canh_mau.py luoi ${TAM(n)}/luoi-${n.ten}.jpg <ảnh tiêu biểu nhất của nhóm> <5 mã khung của bộ cảnh mẫu>\`, mở lưới ra nhìn xem ô của mình lạc ở điểm nào (đồ vật sơ hơn hay rối hơn, mức gọn, màu, cỡ người, bóng, hạt) rồi sửa và làm lại lưới. Nộp đường dẫn lưới cuối cùng ở trường luoi; không ghi ô nào là của mình ở bất cứ đâu trong báo cáo.
 ` : ''}
-Làm đúng thứ tự skill của vai. Trước khi báo xong: \`python3 tools/kiem_bong.py <file đã sửa>\` và \`python3 tools/kiem_canh.py <file đã sửa>\` không có LOI; tự chấm 8 mục bảng chấm trên ảnh của mình (đặt cạnh ảnh ĐẠT), sửa mục hỏng trong ngân sách dựng của skill 4. Ảnh tạm để ở ${TAM(n)}/. Viết báo cáo ${OUTD}/bao-cao-${n.ten}.md theo mẫu skill 4.`,
+${n.viec !== 'boi-canh' ? `KHUNG MÁY (03/12/2026): danh sách cảnh là BẢNG ĐẠO DIỄN theo cụm từ; mỗi chỗ cắt ghi một MÃ KHUNG (K01–K18) của chung/skills/khung-may/KHUNG-MAY-MAU.md. Đọc file đó và mở tấm ảnh ví dụ của các mã mình dùng (chung/skills/khung-may/tam-khung-may-1.jpg, -2.jpg) TRƯỚC khi đặt máy. Hai người cùng khung đứng CÙNG ĐỘ SÂU (lệch không quá 0,3 m; hai đầu lệch tối đa 1,25 lần); mốc có sẵn của bối cảnh lệch sâu hơn thì đặt chỗ đứng mới cho cảnh đó và ghi vào báo cáo. Đầu người chính không bị mép khung cắt (trừ khung mặt lấp khung). Tay chạm vật nào thì vật đó trong tầm tay (skill 3, bảng tầm tay): không tới thì dời chỗ đứng. Bảng đòi động tác bộ khuôn chưa có thì ghi vào con_yeu, không đặt đồ lơ lửng cạnh bàn tay cho xong. Khung của từng cụm từ lấy từ file mốc tiếng của chương, không ước.
+` : ''}${CAN_RA(n) ? '' : `KHÔNG CÓ AGENT RÀ SAU BẠN: Daniel xem thẳng ảnh của bạn. Dựng mỗi chỗ cắt một ảnh, MỞ TỪNG ẢNH ra xem, đo trên ảnh (đầu người chính cao bao nhiêu % khung, tâm người ở đâu, hai đầu lệch mấy lần) và ghi số đo thật cạnh số đo của mã khung trong báo cáo; lệch thì sửa rồi dựng lại, tối đa HAI vòng. Ghép các ảnh thành MỘT tấm lưới có ghi mã cảnh trên từng ô (${TAM(n)}/luoi-${n.ten}.jpg, rộng 2400 px) và ghi đường dẫn tấm đó ĐẦU TIÊN trong trường anh. Chấm chặt: đầu bị cắt, tay không chạm đồ, số đo ngoài khoảng đều ghi là LỆCH trong con_yeu; không tô hồng. Chạy thêm \`python3 tools/kiem_cam.py <file đã sửa>\`.
+`}Làm đúng thứ tự skill của vai. Trước khi báo xong: \`python3 tools/kiem_bong.py <file đã sửa>\` và \`python3 tools/kiem_canh.py <file đã sửa>\` không có LOI; tự chấm 8 mục bảng chấm trên ảnh của mình (đặt cạnh ảnh ĐẠT), sửa mục hỏng trong ngân sách dựng của skill 4. Ảnh tạm để ở ${TAM(n)}/. Viết báo cáo ${OUTD}/bao-cao-${n.ten}.md theo mẫu skill 4.`,
   { ...OPT, label: `dựng ${n.ten}`, phase: 'Dựng', schema: BAO_CAO }) }
 
 // ---------- Rà ----------
@@ -223,7 +233,7 @@ Còn lại: sửa ĐÚNG từng mục hỏng và từng khác biệt (không là
 
 const ket = await pipeline(NHOM,
   (n) => dung(n),
-  async (bc, n) => ({ bc, cham: bc && !(bc.cho_gen || []).length ? await ra(n, bc, 1) : null }),   // Codex hết hạn mức: bối cảnh chưa dựng, không tốn lượt rà
+  async (bc, n) => ({ bc, cham: bc && CAN_RA(n) && !(bc.cho_gen || []).length ? await ra(n, bc, 1) : null }),   // chỉ rà nhóm CAN_RA; Codex hết hạn mức: bối cảnh chưa dựng, không tốn lượt rà
   async ({ bc, cham }, n) => {
     if (!bc || !cham || cham.ket_luan === 'DAT' || !SUA) return { nhom: n.ten, bc, cham, sau_sua: null }
     return { nhom: n.ten, bc, cham, sau_sua: await sua(n, bc, cham) }

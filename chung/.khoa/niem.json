@@ -6,8 +6,8 @@
    "co": 2137
   },
   ".claude/workflows/dung-canh-3d.js": {
-   "bam": "5f863ac6efaa0bdc93c51cd4591ecb0dc5f6dc6796725236cecc2f63f3d25ae1",
-   "co": 52601
+   "bam": "d942e57d5ceaf91e1a7a5479c1c3df4f26c94207af2a8ab369ab1a95992a73e0",
+   "co": 56305
   },
   ".claude/workflows/video-script.js": {
    "bam": "c60d2aba968ca1ba49137daccc89188d864e38ee2929680d91067ffa12d0a662",
@@ -18,8 +18,8 @@
    "co": 11714
   },
   "CLAUDE.md": {
-   "bam": "b6ca6a5d124bb5950f7cde92acb1ce15cbd360da9b493688a9412916b7afe3dc",
-   "co": 8090
+   "bam": "2719ea89b044542e5e1db4e05be9e6bb0c52d71c4d7dd66bc4f376e33c283c06",
+   "co": 9144
   },
   "chung/compare.sh": {
    "bam": "93fdda1711eadadca8b5241612c7e13aab8565241f80f03395effec7e467a3d3",
@@ -78,8 +78,8 @@
    "co": 1075
   },
   "chung/skills/0-dao-dien.md": {
-   "bam": "acfe55fef98c55bcd09307de54046c3c570269b993c3cb57f2790fbcb7c4ce04",
-   "co": 38762
+   "bam": "08a23f4f20d7d0118a857853ec70f2ba1f47b99dc7ccb80aec85cac8eee39ba9",
+   "co": 43201
   },
   "chung/skills/1-dung-canh.md": {
    "bam": "50558af543d6e0767a672f54ea9f091e713dfe337721f55b07ca9045cf478739",
@@ -94,16 +94,16 @@
    "co": 42489
   },
   "chung/skills/4-quy-trinh.md": {
-   "bam": "562fd0d46ee76501d2b5d62b6e45b25d066710146306c84de6425a88369d965a",
-   "co": 23989
+   "bam": "766f92f9c0a0f9581f8fbd2bc3b9edfe2e2be416557eeb4d1475fea9c08c6669",
+   "co": 25788
   },
   "chung/skills/LUAT-RUT-GON.md": {
    "bam": "4a7da796445b69669eefc44e8b7252f39a90223ee09a33d9ad1f6e60fe87189b",
    "co": 14751
   },
   "chung/skills/THE-LUAT-CUNG.md": {
-   "bam": "80cea5b53169464eccb01762c1feedfa9321e8c81aba4ca59d4b0cb52497a60b",
-   "co": 7891
+   "bam": "3e1242e5e7d96d3cb2392991d0aa2940236bc05761e36bc122527fe2cc576591",
+   "co": 8152
   },
   "chung/skills/bang-cham/BANG-CHAM.md": {
    "bam": "e50eb323a4873c7537646a431f507b088c1968576d3495dbf83c38f89e5d182a",
@@ -1404,6 +1404,14 @@
   "chung/src/catalog/khoBuffett.tsx": {
    "bam": "e9f1178b039d47133e790fd47b9b002d5d69f87655706b4d8f77c976f3bcfbac",
    "co": 6632
+  },
+  "chung/skills/khung-may/KHUNG-MAY-MAU.md": {
+   "bam": "fbddb50fe8ff0b3f31642710a487bd265c6a62c16d779d267200542da5c829f6",
+   "co": 9530
+  },
+  "chung/skills/khung-may/khung-may-mau.json": {
+   "bam": "909679e92a4a78db12789fb1bfaea386a00f5c2e02fe2d9c6b773d4378ec4575",
+   "co": 19881
   }
  }
 }

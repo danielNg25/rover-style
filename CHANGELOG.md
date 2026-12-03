@@ -6,6 +6,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-03
 
+### Luật và workflow (Daniel 03/12: "ok dồng ý", phiếu P1203-04)
+
+- **Bảng đạo diễn theo cụm từ, bảng bối cảnh dùng lại, bảng khung máy mẫu; agent rà tắt mặc định.** Skill 0: danh sách cảnh viết thành bảng theo cụm từ của lời (khung lấy từ file mốc tiếng), thêm bảng bối cảnh của tập (dùng lại kèm ảnh, dựng mới kèm lý do) và mục Khung máy mẫu; Daniel duyệt bảng của mọi chương ở bước 4. Thư mục mới `chung/skills/khung-may/` (K01–K18 đo từ kênh gốc, hai tấm ảnh ví dụ, cách đặt máy). Workflow `dung-canh-3d`: cảnh quay và diễn mỗi chương một agent, tối đa 6 nhóm và 10 agent; agent rà và vòng sửa chỉ chạy cho bối cảnh mới hoặc khi `ra_soat: true`; người dựng tự kiểm, nộp lưới ảnh. Skill 4, thẻ luật điều 10, `CLAUDE.md` sửa theo; cổng bảng phân cảnh giữ, kiểm trên trang duyệt (chưa có trang: PDF). File chính: `.claude/workflows/dung-canh-3d.js`, `chung/skills/0-dao-dien.md`. Dựng lại thì hình KHÔNG đổi (chỉ luật và workflow).
+
 ### Kho chung (Daniel 02/12: "ok"; 03/12: "Cho ghi vào kho")
 
 - **Kho chung thêm 64 món đồ Codex của tập Warren Buffett (phiếu P1203-01).** Chỉ món đã lên hình trong tập lich-su/buffett, cỡ theo code tập: khối đùn và khối tiện (bàn làm việc, ghế xoay, tủ hồ sơ, bảng đen, cửa, đèn đứng, đèn banker, điện thoại quay số, thùng rác, máy tính tiền, chồng lon, két chai, lon đỏ, cuộn báo, cuộn vải, 6 máy dệt, cột xoay tiệm cắt tóc, máy pinball, sạp báo, máng nước), món phẳng (cây, bụi, khóm cỏ giấy cắt, 4 nhà gỗ Mỹ, đồng hồ, áp phích, đồng 5 xu, dây curoa…), 6 dải nền xa. Bỏ 13 món của danh sách gửi Daniel vì ảnh xem trước chưa đạt (khối phồng như gối, dải vẽ cả trời). Ảnh đã khử viền hồng và che dấu sao ở `chung/public/buffett-do/<id>.png`; ảnh xem trước trong file mới `chung/src/catalog/khoBuffett.tsx`, gộp vào PREVIEWS của `chung/src/catalog/Catalog.tsx`; 64 mục trong `chung/assets/catalog.json`. Chỉ thêm, không sửa hàm có sẵn: dựng lại thì hình không đổi.

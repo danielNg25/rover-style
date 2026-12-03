@@ -155,6 +155,28 @@ Danh sách cảnh phải ghi diễn cho MỌI người trong khung, không chỉ
 - Cuối file phải có bảng **"Cần làm mới"** ba phần: bối cảnh mới (tên nơi, dùng ở cảnh nào, chương nào khác trong kịch bản có thể dùng lại), thứ bộ khuôn còn thiếu (theo dòng "Chưa có" của skill 3), món kho còn thiếu. Và mục **"Để chủ kênh chọn"** nếu có chỗ phải quyết.
 - Nhân vật có trong phiếu ngoại hình thì theo phiếu; nhân vật đã có trong dàn nhân vật của kênh (`../kenh/<kênh>/cast/`) hoặc đã được danh sách chương trước đặt tên thì dùng đúng tên đó.
 
+## Bảng bối cảnh của tập (03/12/2026): nộp cùng danh sách cảnh, Daniel duyệt ở bước 4
+
+Trước các bảng đạo diễn, danh sách cảnh của tập (hoặc của lô) có MỘT bảng bối cảnh gồm hai phần, để Daniel quyết cái nào dùng lại, cái nào dựng mới:
+
+| Phần | Mỗi dòng ghi |
+|---|---|
+| **Dùng lại** | tên bối cảnh và tập gốc; ĐƯỜNG DẪN ẢNH của bối cảnh đó (ảnh đã duyệt); dùng cho các chỗ cắt nào, chương nào; đổi gì so với bản cũ (giờ, cờ, đồ thêm bớt) hay giữ nguyên |
+| **Dựng mới** | tên nơi chốn; dùng cho các chỗ cắt nào; vì sao không dùng lại được cái có sẵn (đã tra những bối cảnh nào); dòng mô tả để chọn cảnh mẫu (mục Cỡ cảnh đủ bậc) |
+
+- Tra bối cảnh đã có của MỌI tập trong kênh trước khi đề xuất dựng mới (thư mục `tap/*/dung-canh/` của kênh, và `ghi-chu.md` của kênh ghi bối cảnh nào Daniel đã cấm dùng lại).
+- Daniel gạch bối cảnh nào thì bối cảnh đó chuyển sang phần Dựng mới; không tự dùng lại thứ chưa được duyệt trong bảng này.
+- Trên trang duyệt (khi có), mỗi dòng "Dùng lại" hiện kèm ảnh để Daniel góp ý bên cạnh.
+
+## Khung máy mẫu (03/12/2026)
+
+Mỗi chỗ cắt của bảng đạo diễn ghi MỘT mã khung K01–K18 của `skills/khung-may/KHUNG-MAY-MAU.md` (bảng đo từ kênh gốc, kèm ảnh ví dụ `tam-khung-may-1.jpg`, `-2.jpg`). Đạo diễn mở hai tấm ảnh đó trước khi viết. Mã khung là tên gọi để đạo diễn và người dựng hiểu cùng một khung; số đo của mã là để nhắm, không để chấm hỏng.
+
+- **Hai người cùng khung đứng cùng độ sâu** (lệch không quá 0,3 m, hai đầu lệch tối đa 1,25 lần), trừ khi chỗ cắt ghi K09. Điều này hẹp hơn dải 2,5 m của sân khấu ngang: dải 2,5 m là cho cả bối cảnh, 0,3 m là cho hai người trong MỘT khung trung hoặc cận.
+- **Đầu người chính không bị mép khung cắt**, trừ K05.
+- Cận mặt (K04, K05) chỉ một người; cận đồ vật (K16) không người, không tay; cần người và đồ cùng lúc thì K18.
+- Việc ghi trong ô "Người và tay" phải làm được ở khung đó: tay chạm vật nào thì người đứng trong tầm tay của vật đó; "mép bàn cắt ngang" thì người đứng SAU bàn.
+
 ## Mẫu danh sách cảnh quay
 
 Mô tả phải chi tiết, **theo các lớp**, và nhân vật phải có **mặt và hành động**. Một dòng tóm tắt cho mỗi cảnh là không đủ để duyệt.
@@ -163,19 +185,26 @@ Viết theo thứ tự:
 
 1. **Nhân vật** của đoạn: ngoại hình, trang phục, thay đổi theo thời gian (vết sẹo, áo ám khói). Nhân vật có thật hoặc đã có hình ở nơi khác thì ngoại hình (dáng mặt, tóc, râu, dáng người, bộ đồ quen thuộc) phải lấy từ phiếu ngoại hình `../kenh/<kênh>/cast/<ma>-nhan-vat.md`, không tự đặt; thiếu phiếu thì yêu cầu người điều phối cung cấp trước khi viết.
 2. **Mỗi bối cảnh một lần, theo các lớp từ xa tới gần** (trời, rất xa, xa, mốc cảnh, tầm giữa, người ở xa, tiền cảnh; trong nhà: ngoài cửa sổ, vỏ phòng, trên tường, tầm giữa, vật chính, tiền cảnh), kèm ánh sáng và các biến thể (giờ trong ngày, trước và sau một biến cố).
-3. **Từng cảnh quay**, mỗi cảnh một khối:
+3. **Bảng đạo diễn theo cụm từ** (03/12/2026, thay cho kiểu "mỗi cảnh một khối"): mỗi chương MỘT bảng, mỗi dòng là một CỤM TỪ của lời đọc, theo đúng thứ tự lời. Hình bám từng cụm từ: tiếng nào nói tới món gì thì món đó hiện ra, máy đổi ở đúng tiếng đó.
 
 ```
-### số. "lời đọc" (số khung) cỡ cảnh, bối cảnh (giờ)
-- Khung: máy đứng ở đâu, cái gì nằm ở đâu trong khung, đường dẫn mắt.
-- Lớp: những gì thấy được ở cảnh quay này, từ xa tới gần (chỉ ghi phần lọt vào khung và phần khác với mô tả bối cảnh).
-- Nhân vật: ai, đứng đâu, cao bao nhiêu phần khung. Mặt: mày, mắt (nhìn đâu), miệng. Hành động: việc gì ở khung nào.
-- Máy quay: kiểu đi và bao nhiêu phần trăm. Hiệu ứng, hạt: cái gì, bắt đầu khung nào, diễn ra thế nào.
+| Cụm từ của lời | Mã khung | Máy | Người và tay | Đồ, chữ, hiệu ứng |
+|---|---|---|---|---|
+| **"Lần này Victor không đuổi Reed"** | K08, bối cảnh Lab (chạng vạng) | truot phải nhe | Victor đang chỉ tay, khựng lại rồi hạ tay. Reed đưa tờ giấy ra ngang ngực | bụi trong nắng chiều |
+| "ra khỏi phòng." | | | Victor nhìn sang tờ giấy, mày giãn ra | |
+| **"Tính tới dòng thứ ba"** | K16 tờ giấy | máy đứng | không người | ba dòng số hiện dần, mỗi dòng theo một nhịp của lời |
+| "vì Reed nói đúng." | | | | ở tiếng "đúng": con số cũ được khoanh vòng đỏ |
 ```
+
+   - Dòng có cụm từ **in đậm** là chỗ CẮT sang khung mới; các dòng dưới nó (ô Mã khung và Máy để trống) là việc diễn ra trong cùng khung đó. Chỗ cắt ghi đủ: mã khung (K01–K18, mục Khung máy mẫu dưới đây), bối cảnh và giờ, kiểu máy có tên.
+   - Cụm từ chép NGUYÊN VĂN từ lời đọc đã duyệt (để công cụ tìm được mốc tiếng). KHÔNG ghi số khung bằng tay: khung của từng cụm từ lấy từ file mốc tiếng của chương (`voice/ch-NN.timing.json`) lúc dựng, nên thu lại giọng không phải sửa bảng. Chưa có giọng thì vẫn viết bảng theo cụm từ.
+   - Ô "Người và tay": ai, làm gì bằng tay hay bằng đồ vật, nét mặt đổi thế nào. Chỉ dùng động tác bộ khuôn làm được (skill 3, mục Bộ khuôn chưa có; `skills/khung-may/KHUNG-MAY-MAU.md`, mục Bộ khuôn chưa làm được).
+   - Ô "Đồ, chữ, hiệu ứng": món nào hiện ra ở tiếng nào, chữ nhãn nào bật lên, hiệu ứng nào đúng chữ nào. Một danh sách trong lời (ba món, bốn cái tên) thì từng món hiện theo từng tiếng, không hiện cả loạt.
+   - Ô trống nghĩa là giữ như dòng trên.
 
 4. Cuối cùng: **những thứ khâu thực hiện chưa làm được**, và những chỗ danh sách đã phải tránh vì giới hạn của bộ khuôn.
 
-Bản mẫu đầy đủ: danh sách cảnh `doom-dai-hoc-danh-sach-canh.md` trong `tap/doom-1/` của kênh phim-tv.
+Bản mẫu phần nhân vật và bối cảnh theo lớp: danh sách cảnh `doom-dai-hoc-danh-sach-canh.md` trong `tap/doom-1/` của kênh phim-tv (phần từng cảnh của file đó viết theo kiểu cũ, mỗi cảnh một khối; từ 03/12/2026 viết thành bảng đạo diễn theo cụm từ như trên).
 
 ## Tự soát danh sách
 
@@ -245,6 +274,6 @@ Bóng của một người, dù chỉ là bóng, vẫn phải là NGƯỜI CỦA
 
 - Mỗi chương có đủ bậc: toàn (mở nơi chốn), trung (người cao từ 40 % khung, thấy tay và việc đang làm), cận (lấy cả cằm và một phần vai), và ít nhất một cảnh hai người cùng khung nhìn nhau. Không nhảy thẳng từ toàn sang cận mặt quá hai lần liền.
 - Mỗi cảnh ghi việc người làm bằng tay hay bằng đồ vật (cầm, chạm, quay sang, lùi lại), không chỉ "đứng nhìn".
-- Mỗi dòng của danh sách cảnh ghi kiểu máy có tên (`truot`, `day`, `keo`, `luon`, `theo`, `nang`/`ha`, `day-lia`, kèm hướng và `nhe`/`vua`; `chung/src/lib3/kieuMay.ts`). Chuỗi cảnh cùng nơi giữ một hướng máy, đổi ở nhịp truyện; `luon` và `theo` chỉ vài cảnh rộng mỗi chương. Chỗ cắt không phải cắt thẳng ghi tên kiểu chuyển cảnh (mục Chuyển cảnh và hiệu ứng).
+- Mỗi chỗ cắt của bảng đạo diễn ghi mã khung (mục Khung máy mẫu) và kiểu máy có tên (`truot`, `day`, `keo`, `luon`, `theo`, `nang`/`ha`, `day-lia`, kèm hướng và `nhe`/`vua`; `chung/src/lib3/kieuMay.ts`). Chuỗi cảnh cùng nơi giữ một hướng máy, đổi ở nhịp truyện; `luon` và `theo` chỉ vài cảnh rộng mỗi chương. Chỗ cắt không phải cắt thẳng ghi tên kiểu chuyển cảnh (mục Chuyển cảnh và hiệu ứng).
 - **Mô tả bối cảnh cho bước chọn cảnh mẫu:** mỗi bối cảnh trong danh sách cảnh có một dòng mô tả đủ để chọn ảnh mẫu và để dựng: nơi chốn là gì, văn hoá và thời đại, trong nhà hay ngoài trời, giờ trong ngày, các đồ vật của câu chuyện, không khí (nắng xiên, bụi, tuyết, lửa). Workflow dùng dòng này để chọn 8–12 khung của video gốc cho người dựng (skill 1, mục Cảnh mẫu của cảnh). Các bối cảnh liền nhau nên khác nhau về nơi chốn, giờ hoặc màu chủ; đừng để cả tập quanh một họ màu. Nhân vật chính nên có một màu nhận diện rõ ở áo; nhân vật mặc màu sẫm theo nguyên tác thì ghi điểm nhấn màu đi kèm (dải trời, đèn, đồ cầm tay).
 - Sơ đồ vị trí của bối cảnh vẽ theo sân khấu ngang (skill 1, mục Sân khấu ngang): người trên một dải ngang, vào ra ở mép.
