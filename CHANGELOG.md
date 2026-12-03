@@ -9,6 +9,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 ### Luật và workflow (Daniel 03/12: "ok dồng ý", phiếu P1203-04)
 
 - **Bảng đạo diễn theo cụm từ, bảng bối cảnh dùng lại, bảng khung máy mẫu; agent rà tắt mặc định.** Skill 0: danh sách cảnh viết thành bảng theo cụm từ của lời (khung lấy từ file mốc tiếng), thêm bảng bối cảnh của tập (dùng lại kèm ảnh, dựng mới kèm lý do) và mục Khung máy mẫu; Daniel duyệt bảng của mọi chương ở bước 4. Thư mục mới `chung/skills/khung-may/` (K01–K18 đo từ kênh gốc, hai tấm ảnh ví dụ, cách đặt máy). Workflow `dung-canh-3d`: cảnh quay và diễn mỗi chương một agent, tối đa 6 nhóm và 10 agent; agent rà và vòng sửa chỉ chạy cho bối cảnh mới hoặc khi `ra_soat: true`; người dựng tự kiểm, nộp lưới ảnh. Skill 4, thẻ luật điều 10, `CLAUDE.md` sửa theo; cổng bảng phân cảnh giữ, kiểm trên trang duyệt (chưa có trang: PDF). File chính: `.claude/workflows/dung-canh-3d.js`, `chung/skills/0-dao-dien.md`. Dựng lại thì hình KHÔNG đổi (chỉ luật và workflow).
+- **Hai tấm ảnh ví dụ của bảng khung máy mẫu (phiếu P1203-04).** `chung/skills/khung-may/tam-khung-may-1.jpg` (K01–K09), `tam-khung-may-2.jpg` (K10–K18), ghép từ khung của thư viện `skills/canh-mau/`. Dựng lại thì hình KHÔNG đổi.
 
 ### Kho chung (Daniel 02/12: "ok"; 03/12: "Cho ghi vào kho")
 
