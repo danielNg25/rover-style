@@ -6,6 +6,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-03
 
+### Bộ khuôn: lớp phụ bám đoạn tay, tấm vai người khổng lồ theo tay giơ (Daniel 03/12: "Duyệt P1203-08", phiếu P1203-08 thay P1203-07)
+
+- **Lớp phụ `arm`**: bộ khuôn gọi lớp phụ của kênh trong hệ toạ độ của từng đoạn tay (cánh tay trên, cẳng tay), sau khi đoạn tay vector vẽ xong; `opt` có thêm `doan` ('tren' | 'duoi'), `L`, `ben`. Để dán ảnh tay gen đi theo mọi dáng tay (tập kyhuyen-1: tay Hulk một màu dáng cơ bắp, add-on `kh-anh-hulk`). **Trường tuỳ chọn `rock.vaiTheoTay`**: tay giơ quá 60° thì bỏ tấm vai bên đó (tấm vai người khổng lồ đứng yên ở chỗ tay buông nên lộ ra như cái hộp). File: `chung/src/mould/draw.ts`. Dựng lại thì hình KHÔNG đổi (198 người doomCast, cap1Cast, kyhuyenCast so điểm ảnh 0 khác); chỉ người khai lớp phụ `arm` hoặc `vaiTheoTay` mới đổi.
+
 ### Bộ khuôn: lớp phụ trên ngực bộ áo doom (Daniel 03/12: "Đồng ý", phiếu P1203-06)
 
 - **Bộ áo `outfit: 'doom'` gọi lớp phụ `chest` của kênh** ngay sau hai khuy áo choàng (dáng đứng, ngồi, dáng đánh nhau), để kênh vẽ huy hiệu đè lên khuy (tập kyhuyen-1: búa và ngôi sao, add-on `kh-huy-hieu`). File: `chung/src/mould/draw.ts`. Dựng lại thì hình KHÔNG đổi (190 người doomCast, cap1Cast so điểm ảnh 0 khác); chỉ người khai `addOns` mới có thêm lớp vẽ.
