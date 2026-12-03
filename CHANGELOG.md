@@ -6,6 +6,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-03
 
+### Bộ khuôn: lớp phụ trên ngực bộ áo doom (Daniel 03/12: "Đồng ý", phiếu P1203-06)
+
+- **Bộ áo `outfit: 'doom'` gọi lớp phụ `chest` của kênh** ngay sau hai khuy áo choàng (dáng đứng, ngồi, dáng đánh nhau), để kênh vẽ huy hiệu đè lên khuy (tập kyhuyen-1: búa và ngôi sao, add-on `kh-huy-hieu`). File: `chung/src/mould/draw.ts`. Dựng lại thì hình KHÔNG đổi (190 người doomCast, cap1Cast so điểm ảnh 0 khác); chỉ người khai `addOns` mới có thêm lớp vẽ.
+
 ### Trang duyệt (Daniel 03/12: "ok, 1 thì nên cho lời đọc chạy dưới, 2 ok ko sao", phiếu P1203-05)
 
 - **Công cụ mới `chung/tools/trang-duyet/`** (`chay.py`, `xem_gop_y.py`, `index.html`, `app.js`, `app.css`, `DOC-TOI.md`): trang chạy trên máy (127.0.0.1:8791) để Daniel đọc bảng đạo diễn và bảng bối cảnh, xem ảnh phân cảnh và video, khoanh vùng, góp ý theo khung và cụm từ, ghi lời duyệt; góp ý lưu ở `<tập>/duyet/gop-y.jsonl`. `CLAUDE.md` (mục Gửi duyệt qua trang duyệt, bước 6), skill 4 (mục Trang duyệt), thẻ luật điều 10 sửa theo; PDF bảng phân cảnh chỉ làm khi Daniel bảo. Dựng lại thì hình KHÔNG đổi.

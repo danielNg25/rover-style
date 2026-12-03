@@ -1270,7 +1270,7 @@ const drawFigureBase = (c: C, s: Spec) => {
       c.save(); if (Pa.roll) { c.translate(Pa.rollX, rollDrop(Pa.roll, false) - (Pa.cardUp ?? 0)); c.translate(272, 960); c.rotate(Pa.roll * RAD); c.translate(-272, -960); }
       bodyA(() => capeWind(c, Pa, (s.capeT ?? 0) * 0.34 + (s.sway ?? 0) * 0.2, {main: K.cloak, dark: K.cloakDark, light: K.cloakLight, inner: K.cloakIn}));
       wide(() => doomLegsAct(c, s, ua, Pa)); bodyA(() => doomUpper(c, s)); armsA('all'); bodyA(() => doomMantle(c));
-      up(c, ua, () => headT(() => doomHead(c, s))); bodyA(() => doomClasps(c)); armsA('fore');
+      up(c, ua, () => headT(() => doomHead(c, s))); bodyA(() => doomClasps(c)); bodyA(() => runAddOns(c, s, 'chest')); armsA('fore');
       c.restore(); return;
     }
     body(() => doomCape(c, s));
@@ -1281,6 +1281,7 @@ const drawFigureBase = (c: C, s: Spec) => {
     body(() => doomMantle(c));
     up(c, us, () => headT(() => doomHead(c, s)));
     body(() => doomClasps(c));
+    body(() => runAddOns(c, s, 'chest'));   // (P1203-06) lớp phụ của kênh trên tấm phủ vai và khuy (huy hiệu thay khuy)
     if (folded) up(c, us, () => doomFolded(c, B));
     else arms(() => 'fore');
     const heat = s.mask === 'none' || s.mask === 'dark' ? 0 : s.mask === 'hot' ? 1 : Math.max(0, Math.min(1, s.heat ?? 0));
