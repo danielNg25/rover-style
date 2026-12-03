@@ -6230,5 +6230,645 @@
   "hop_voi": "lớp xa và tầm giữa của cảnh ngoài trời hoặc ngoài cửa sổ",
   "goi": "<LopXaAnh id=\"…\" d={…} from={e} lop={[{src: 'cap1-do/hang-cay-tan-tron-xanh-reu-thua-gan.png', day: …, cao: 169, rong: 1600}]} />  (mỗi dải một tấm riêng ở độ xa riêng)",
   "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "moc-chia-khoa-gia-go",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Móc chìa khoá trên thanh gỗ",
+  "mo_ta": "Móc chìa khoá trên thanh gỗ. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.16 m, cao ~0.10 m, dày 0.03 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/moc-chia-khoa-gia-go.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "sảnh nhà, bếp, phòng khách",
+  "goi": "<KhoiDun src=\"buffett-do/moc-chia-khoa-gia-go.png\" w={0.16} depth={0.03} bo={0.006} ar={161 / 270} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "den-dung-chao-kem-than-toi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn đứng chụp kem, thân tối",
+  "mo_ta": "Đèn đứng chụp kem, thân tối. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.46 m, cao ~1.47 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/den-dung-chao-kem-than-toi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phòng khách, văn phòng",
+  "goi": "<KhoiTien src=\"buffett-do/den-dung-chao-kem-than-toi.png\" w={0.46} ar={387 / 121} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "khung-anh-gia-dinh-doi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Hai khung ảnh gia đình (lớn + nhỏ)",
+  "mo_ta": "Hai khung ảnh gia đình (lớn + nhỏ). Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.22 m, cao ~0.19 m, dày 0.03 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khung-anh-gia-dinh-doi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "bàn, kệ, phòng khách",
+  "goi": "<KhoiDun src=\"buffett-do/khung-anh-gia-dinh-doi.png\" w={0.22} depth={0.03} bo={0.008} ar={208 / 247} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "khung-anh-nho-hai-nguoi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Khung ảnh nhỏ hai người",
+  "mo_ta": "Khung ảnh nhỏ hai người. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.22 m, cao ~0.29 m, dày 0.03 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khung-anh-nho-hai-nguoi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tường, kệ",
+  "goi": "<KhoiDun src=\"buffett-do/khung-anh-nho-hai-nguoi.png\" w={0.22} depth={0.03} bo={0.012} ar={163 / 125} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chong-bay-lon-sot",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chồng bảy lon đồ hộp nhãn kem trơn",
+  "mo_ta": "Chồng bảy lon đồ hộp nhãn kem trơn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.34 m, cao ~0.23 m, dày 0.25 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/chong-bay-lon-sot.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm tạp hoá, bếp, kho",
+  "goi": "<KhoiDun src=\"buffett-do/chong-bay-lon-sot.png\" w={0.34} depth={0.25} bo={0.012} ar={424 / 620} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-tinh-tien-co-dong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy tính tiền cơ đồng",
+  "mo_ta": "Máy tính tiền cơ đồng. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.45 m, cao ~0.38 m, dày 0.35 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-tinh-tien-co-dong.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm, quầy thu ngân, thời cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-tinh-tien-co-dong.png\" w={0.45} depth={0.35} bo={0.012} ar={440 / 517} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "gia-go-ba-chai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Giá gỗ có quai xách, ba chai",
+  "mo_ta": "Giá gỗ có quai xách, ba chai. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.3 m, cao ~0.26 m, dày 0.2 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/gia-go-ba-chai.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm, bếp, quán",
+  "goi": "<KhoiDun src=\"buffett-do/gia-go-ba-chai.png\" w={0.3} depth={0.2} bo={0.012} ar={428 / 499} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "chai-nuoc-nau-nhan-do-tron",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chai nước nâu nhãn đỏ tròn trơn",
+  "mo_ta": "Chai nước nâu nhãn đỏ tròn trơn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.1 m, cao ~0.27 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/chai-nuoc-nau-nhan-do-tron.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "quầy, bàn, tiệm",
+  "goi": "<Pic2D src=\"buffett-do/chai-nuoc-nau-nhan-do-tron.png\" w={0.1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bong-den-treo-day",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bóng đèn treo dây, sáng ấm",
+  "mo_ta": "Bóng đèn treo dây, sáng ấm. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.14 m, cao ~0.39 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bong-den-treo-day.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm, xưởng, phòng",
+  "goi": "<Pic2D src=\"buffett-do/bong-den-treo-day.png\" w={0.14} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-ho-tron-treo-tuong-vien-nau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đồng hồ tròn treo tường, viền nâu",
+  "mo_ta": "Đồng hồ tròn treo tường, viền nâu. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.42 m, cao ~0.42 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/dong-ho-tron-treo-tuong-vien-nau.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm, văn phòng, lớp học",
+  "goi": "<Pic2D src=\"buffett-do/dong-ho-tron-treo-tuong-vien-nau.png\" w={0.42} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ap-phich-chai-ruou-nen-kem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Áp phích tờ giấy dán, hình chai tối",
+  "mo_ta": "Áp phích tờ giấy dán, hình chai tối. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.62 m, cao ~0.86 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/ap-phich-chai-ruou-nen-kem.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tiệm, quán, tường",
+  "goi": "<Pic2D src=\"buffett-do/ap-phich-chai-ruou-nen-kem.png\" w={0.62} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-xu-bac-mat-nguoi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đồng xu bạc, mặt người",
+  "mo_ta": "Đồng xu bạc, mặt người. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.1 m, cao ~0.10 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/dong-xu-bac-mat-nguoi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "quầy, bàn, tiệm",
+  "goi": "<Pic2D src=\"buffett-do/dong-xu-bac-mat-nguoi.png\" w={0.1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thanh-keo-cao-su-giay-xanh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Thanh kẹo gói giấy xanh",
+  "mo_ta": "Thanh kẹo gói giấy xanh. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.13 m, cao ~0.10 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/thanh-keo-cao-su-giay-xanh.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "quầy, tiệm",
+  "goi": "<Pic2D src=\"buffett-do/thanh-keo-cao-su-giay-xanh.png\" w={0.13} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-pho-gach-do-mot-tang-mai-hien-soc",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy phố gạch đỏ một tầng, mái hiên sọc",
+  "mo_ta": "Dãy phố gạch đỏ một tầng, mái hiên sọc. Dải nền xa (một tấm Plate/LopXa): hình bóng nhìn thẳng, đặt ở độ xa riêng. 2D; rộng ~19 m, cao ~2.67 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-pho-gach-do-mot-tang-mai-hien-soc.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố nhỏ nước Mỹ, nhìn qua cửa tiệm",
+  "goi": "<Pic2D src=\"buffett-do/day-pho-gach-do-mot-tang-mai-hien-soc.png\" w={19} pos={[x, 0, z]} contact={false} />  (dải nền xa: đặt lùi sau, mỗi dải một tấm riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "cot-dien-go-don-gian",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột điện gỗ một xà (hình phẳng)",
+  "mo_ta": "Cột điện gỗ một xà (hình phẳng). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.9 m, cao ~2.02 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cot-dien-go-don-gian.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố, đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/cot-dien-go-don-gian.png\" w={0.9} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cot-xoay-tho-cat-toc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột xoay thợ cắt tóc, sọc đỏ trắng xanh",
+  "mo_ta": "Cột xoay thợ cắt tóc, sọc đỏ trắng xanh. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.34 m, cao ~1.09 m, dày 0.2 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cot-xoay-tho-cat-toc.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố, tiệm cắt tóc",
+  "goi": "<KhoiDun src=\"buffett-do/cot-xoay-tho-cat-toc.png\" w={0.34} depth={0.2} bo={0.012} ar={643 / 201} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-pinball-chan-xanh-tham",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Máy pinball chân xanh thẫm",
+  "mo_ta": "Máy pinball chân xanh thẫm. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.84 m, cao ~1.61 m, dày 0.6 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-pinball-chan-xanh-tham.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố, tiệm game, quán",
+  "goi": "<KhoiDun src=\"buffett-do/may-pinball-chan-xanh-tham.png\" w={0.84} depth={0.6} bo={0.012} ar={666 / 348} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "sap-bao-go-xanh-reu-mai-doc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Sạp báo gỗ xanh rêu, mái dốc",
+  "mo_ta": "Sạp báo gỗ xanh rêu, mái dốc. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~2.1 m, cao ~2.20 m, dày 0.9 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/sap-bao-go-xanh-reu-mai-doc.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố, góc đường",
+  "goi": "<KhoiDun src=\"buffett-do/sap-bao-go-xanh-reu-mai-doc.png\" w={2.1} depth={0.9} bo={0.012} ar={668 / 637} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "mang-nuoc-go-ngoai-troi",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Máng nước gỗ, thành nghiêng",
+  "mo_ta": "Máng nước gỗ, thành nghiêng. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~2 m, cao ~0.51 m, dày 0.5 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/mang-nuoc-go-ngoai-troi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "nông trại, đồng quê",
+  "goi": "<KhoiDun src=\"buffett-do/mang-nuoc-go-ngoai-troi.png\" w={2} depth={0.5} bo={0.012} ar={261 / 1021} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cay-tan-xoe-giay-cat-a",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Cây tán xoè lớn, giấy cắt (kiểu 1)",
+  "mo_ta": "Cây tán xoè lớn, giấy cắt (kiểu 1). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~3.6 m, cao ~4.46 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cay-tan-xoe-giay-cat-a.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, phố, công viên",
+  "goi": "<Pic2D src=\"buffett-do/cay-tan-xoe-giay-cat-a.png\" w={3.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-doc-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Cây tán dọc cao, giấy cắt",
+  "mo_ta": "Cây tán dọc cao, giấy cắt. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~3.2 m, cao ~7.58 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cay-tan-doc-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, phố, công viên",
+  "goi": "<Pic2D src=\"buffett-do/cay-tan-doc-giay-cat.png\" w={3.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-rong-than-to",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Cây tán rộng thân to",
+  "mo_ta": "Cây tán rộng thân to. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~4 m, cao ~3.58 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cay-tan-rong-than-to.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, phố, công viên",
+  "goi": "<Pic2D src=\"buffett-do/cay-tan-rong-than-to.png\" w={4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-tan-lech-phai",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Cây tán lệch phải",
+  "mo_ta": "Cây tán lệch phải. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~3.4 m, cao ~3.53 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cay-tan-lech-phai.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, phố, công viên",
+  "goi": "<Pic2D src=\"buffett-do/cay-tan-lech-phai.png\" w={3.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cay-nho-tan-tron-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Cây nhỏ tán tròn",
+  "mo_ta": "Cây nhỏ tán tròn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.8 m, cao ~2.65 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cay-nho-tan-tron-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, phố, công viên",
+  "goi": "<Pic2D src=\"buffett-do/cay-nho-tan-tron-giay-cat.png\" w={1.8} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-giay-cat-tron",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Bụi giấy cắt tròn",
+  "mo_ta": "Bụi giấy cắt tròn. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.3 m, cao ~1.00 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bui-giay-cat-tron.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/bui-giay-cat-tron.png\" w={1.3} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-giay-cat-co-hoa-kem",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Bụi giấy cắt có ba hoa kem",
+  "mo_ta": "Bụi giấy cắt có ba hoa kem. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.55 m, cao ~0.39 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bui-giay-cat-co-hoa-kem.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, chậu, vườn",
+  "goi": "<Pic2D src=\"buffett-do/bui-giay-cat-co-hoa-kem.png\" w={0.55} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-giay-cat-dai-thap",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Bụi giấy cắt dải thấp",
+  "mo_ta": "Bụi giấy cắt dải thấp. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.3 m, cao ~0.63 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bui-giay-cat-dai-thap.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/bui-giay-cat-dai-thap.png\" w={1.3} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-vang-cao-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Khóm cỏ vàng cao",
+  "mo_ta": "Khóm cỏ vàng cao. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.2 m, cao ~1.26 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khom-co-vang-cao-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, tiền cảnh thấp",
+  "goi": "<Pic2D src=\"buffett-do/khom-co-vang-cao-giay-cat.png\" w={1.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-xanh-cao-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Khóm cỏ xanh cao",
+  "mo_ta": "Khóm cỏ xanh cao. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.2 m, cao ~1.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khom-co-xanh-cao-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, tiền cảnh thấp",
+  "goi": "<Pic2D src=\"buffett-do/khom-co-xanh-cao-giay-cat.png\" w={1.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "khom-co-vang-ngua-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Khóm cỏ vàng ngả",
+  "mo_ta": "Khóm cỏ vàng ngả. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.2 m, cao ~0.82 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khom-co-vang-ngua-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, tiền cảnh thấp",
+  "goi": "<Pic2D src=\"buffett-do/khom-co-vang-ngua-giay-cat.png\" w={1.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "bui-co-ba-la-giay-cat",
+  "nhom": "cay",
+  "kenh": "chung",
+  "ten": "Dải cỏ ba lá thấp",
+  "mo_ta": "Dải cỏ ba lá thấp. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.2 m, cao ~0.53 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bui-co-ba-la-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, tiền cảnh thấp",
+  "goi": "<Pic2D src=\"buffett-do/bui-co-ba-la-giay-cat.png\" w={1.2} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-pho-xam-xanh-cay-tron-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy phố xám xanh có cây (rất xa)",
+  "mo_ta": "Dãy phố xám xanh có cây (rất xa). Dải nền xa (một tấm Plate/LopXa): hình bóng nhìn thẳng, đặt ở độ xa riêng. 2D; rộng ~77 m, cao ~12.46 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-pho-xam-xanh-cay-tron-xa.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố nhỏ, nhìn từ xa",
+  "goi": "<Pic2D src=\"buffett-do/day-pho-xam-xanh-cay-tron-xa.png\" w={77} pos={[x, 0, z]} contact={false} />  (dải nền xa: đặt lùi sau, mỗi dải một tấm riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "doi-xanh-vang-thoai-giay-cat",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Đồi xanh và đồi vàng thoải",
+  "mo_ta": "Đồi xanh và đồi vàng thoải. Dải nền xa (một tấm Plate/LopXa): hình bóng nhìn thẳng, đặt ở độ xa riêng. 2D; rộng ~90 m, cao ~9.36 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/doi-xanh-vang-thoai-giay-cat.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "đồng quê, nông trại",
+  "goi": "<Pic2D src=\"buffett-do/doi-xanh-vang-thoai-giay-cat.png\" w={90} pos={[x, 0, z]} contact={false} />  (dải nền xa: đặt lùi sau, mỗi dải một tấm riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "rang-cay-chuong-trai-do-silo",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Rặng cây xám, chuồng trại đỏ và silo",
+  "mo_ta": "Rặng cây xám, chuồng trại đỏ và silo. Dải nền xa (một tấm Plate/LopXa): hình bóng nhìn thẳng, đặt ở độ xa riêng. 2D; rộng ~70 m, cao ~7.52 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/rang-cay-chuong-trai-do-silo.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "nông trại Mỹ",
+  "goi": "<Pic2D src=\"buffett-do/rang-cay-chuong-trai-do-silo.png\" w={70} pos={[x, 0, z]} contact={false} />  (dải nền xa: đặt lùi sau, mỗi dải một tấm riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "nha-go-nau-mai-dau-hoi-ong-khoi-gach",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà gỗ nâu hiên nhỏ, ống khói gạch",
+  "mo_ta": "Nhà gỗ nâu hiên nhỏ, ống khói gạch. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.9 m, cao ~1.80 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/nha-go-nau-mai-dau-hoi-ong-khoi-gach.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố ngoại ô Mỹ, đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/nha-go-nau-mai-dau-hoi-ong-khoi-gach.png\" w={1.9} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "nha-ghep-kem-mai-xam-ong-khoi",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà ván kem hai khối, mái xám",
+  "mo_ta": "Nhà ván kem hai khối, mái xám. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~2.1 m, cao ~2.07 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/nha-ghep-kem-mai-xam-ong-khoi.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố ngoại ô Mỹ, đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/nha-ghep-kem-mai-xam-ong-khoi.png\" w={2.1} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "nha-go-xanh-reu-hien-cot-lan-can",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà gỗ xanh rêu, hiên dài lan can",
+  "mo_ta": "Nhà gỗ xanh rêu, hiên dài lan can. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~4.4 m, cao ~2.25 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/nha-go-xanh-reu-hien-cot-lan-can.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố ngoại ô Mỹ, đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/nha-go-xanh-reu-hien-cot-lan-can.png\" w={4.4} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "nha-nho-xam-mai-den",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà nhỏ xám, mái đen",
+  "mo_ta": "Nhà nhỏ xám, mái đen. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~1.6 m, cao ~1.57 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/nha-nho-xam-mai-den.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "phố ngoại ô Mỹ, đồng quê",
+  "goi": "<Pic2D src=\"buffett-do/nha-nho-xam-mai-den.png\" w={1.6} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-nha-pho-gach-cay-lon-gan",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy nhà phố gạch kem/đỏ có cây lớn",
+  "mo_ta": "Dãy nhà phố gạch kem/đỏ có cây lớn. Dải nền xa (một tấm Plate/LopXa): hình bóng nhìn thẳng, đặt ở độ xa riêng. 2D; rộng ~5.2 m, cao ~1.38 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-nha-pho-gach-cay-lon-gan.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "ngoài cửa sổ văn phòng",
+  "goi": "<Pic2D src=\"buffett-do/day-nha-pho-gach-cay-lon-gan.png\" w={5.2} pos={[x, 0, z]} contact={false} />  (dải nền xa: đặt lùi sau, mỗi dải một tấm riêng)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "ban-lam-viec-go-ngan-keo",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn làm việc gỗ hai dãy ngăn kéo",
+  "mo_ta": "Bàn làm việc gỗ hai dãy ngăn kéo. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.5 m, cao ~0.70 m, dày 0.7 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/ban-lam-viec-go-ngan-keo.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, thư phòng",
+  "goi": "<KhoiDun src=\"buffett-do/ban-lam-viec-go-ngan-keo.png\" w={1.5} depth={0.7} bo={0.012} ar={423 / 902} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ghe-xoay-go-co-tua-nan",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế xoay gỗ cổ, tay vịn, đế chân sao",
+  "mo_ta": "Ghế xoay gỗ cổ, tay vịn, đế chân sao. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.8 m, cao ~0.81 m, dày 0.3 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/ghe-xoay-go-co-tua-nan.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng",
+  "goi": "<KhoiDun src=\"buffett-do/ghe-xoay-go-co-tua-nan.png\" w={0.8} depth={0.3} bo={0.012} ar={423 / 417} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tu-ho-so-go-bon-ngan",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tủ hồ sơ gỗ bốn ngăn",
+  "mo_ta": "Tủ hồ sơ gỗ bốn ngăn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.5 m, cao ~1.30 m, dày 0.45 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/tu-ho-so-go-bon-ngan.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng",
+  "goi": "<KhoiDun src=\"buffett-do/tu-ho-so-go-bon-ngan.png\" w={0.5} depth={0.45} bo={0.012} ar={535 / 206} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "bang-den-go-chan-ba-giac",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng đen khung gỗ trên giá ba chân",
+  "mo_ta": "Bảng đen khung gỗ trên giá ba chân. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1 m, cao ~1.16 m, dày 0.06 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/bang-den-go-chan-ba-giac.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "lớp học, văn phòng",
+  "goi": "<KhoiDun src=\"buffett-do/bang-den-go-chan-ba-giac.png\" w={1} depth={0.06} bo={0.012} ar={461 / 399} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "cua-go-nau-kinh-mo-ho",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cửa gỗ nâu ô kính mờ, tay nắm tròn",
+  "mo_ta": "Cửa gỗ nâu ô kính mờ, tay nắm tròn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.95 m, cao ~1.93 m, dày 0.08 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cua-go-nau-kinh-mo-ho.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, hành lang",
+  "goi": "<KhoiDun src=\"buffett-do/cua-go-nau-kinh-mo-ho.png\" w={0.95} depth={0.08} bo={0.012} ar={733 / 360} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "khung-tranh-go-nau-ruot-kem-trong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Khung tranh gỗ nâu, ruột kem trống",
+  "mo_ta": "Khung tranh gỗ nâu, ruột kem trống. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.46 m, cao ~0.57 m, dày 0.03 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/khung-tranh-go-nau-ruot-kem-trong.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "tường, văn phòng",
+  "goi": "<KhoiDun src=\"buffett-do/khung-tranh-go-nau-ruot-kem-trong.png\" w={0.46} depth={0.03} bo={0.012} ar={344 / 276} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "gia-treo-mu-moc-dong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Giá treo mũ có móc đồng và mũ phớt",
+  "mo_ta": "Giá treo mũ có móc đồng và mũ phớt. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.72 m, cao ~0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/gia-treo-mu-moc-dong.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "sảnh, văn phòng",
+  "goi": "<Pic2D src=\"buffett-do/gia-treo-mu-moc-dong.png\" w={0.72} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "ghe-go-nan-dung-mat-ngoi-vang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế gỗ nan dựng, mặt ngồi cam",
+  "mo_ta": "Ghế gỗ nan dựng, mặt ngồi cam. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.6 m, cao ~0.91 m, dày 0.08 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/ghe-go-nan-dung-mat-ngoi-vang.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, quán",
+  "goi": "<KhoiDun src=\"buffett-do/ghe-go-nan-dung-mat-ngoi-vang.png\" w={0.6} depth={0.08} bo={0.012} ar={409 / 269} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "thung-rac-kim-loai-xam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Thùng rác kim loại xám",
+  "mo_ta": "Thùng rác kim loại xám. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.32 m, cao ~0.39 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/thung-rac-kim-loai-xam.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, phố",
+  "goi": "<KhoiTien src=\"buffett-do/thung-rac-kim-loai-xam.png\" w={0.32} ar={292 / 238} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "den-ban-nha-bang-xanh-la",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn banker chụp xanh lá, đế đồng",
+  "mo_ta": "Đèn banker chụp xanh lá, đế đồng. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.19 m, cao ~0.21 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/den-ban-nha-bang-xanh-la.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, thư viện",
+  "goi": "<KhoiTien src=\"buffett-do/den-ban-nha-bang-xanh-la.png\" w={0.19} ar={302 / 270} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "dien-thoai-ban-quay-so-den",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Điện thoại bàn quay số, đen",
+  "mo_ta": "Điện thoại bàn quay số, đen. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~0.2 m, cao ~0.15 m, dày 0.16 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/dien-thoai-ban-quay-so-den.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "văn phòng, thập niên 1930-60",
+  "goi": "<KhoiDun src=\"buffett-do/dien-thoai-ban-quay-so-den.png\" w={0.2} depth={0.16} bo={0.012} ar={269 / 352} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "ong-nghe-dien-thoai-day-xoan",
+  "nhom": "do-cam-tay",
+  "kenh": "chung",
+  "ten": "Ống nghe điện thoại, dây xoắn (cầm tay)",
+  "mo_ta": "Ống nghe điện thoại, dây xoắn (cầm tay). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.22 m, cao ~0.14 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/ong-nghe-dien-thoai-day-xoan.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "cảnh gọi điện",
+  "goi": "<Pic2D src=\"buffett-do/ong-nghe-dien-thoai-day-xoan.png\" w={0.22} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "lon-do-trang-khong-chu",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Lon đỏ sọc trắng không chữ",
+  "mo_ta": "Lon đỏ sọc trắng không chữ. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.065 m, cao ~0.11 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/lon-do-trang-khong-chu.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "bàn, văn phòng",
+  "goi": "<KhoiTien src=\"buffett-do/lon-do-trang-khong-chu.png\" w={0.065} ar={260 / 150} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "to-bao-chu-gia-vach-xam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tờ báo chữ giả (vạch xám)",
+  "mo_ta": "Tờ báo chữ giả (vạch xám). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.22 m, cao ~0.21 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/to-bao-chu-gia-vach-xam.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "bàn, quán",
+  "goi": "<Pic2D src=\"buffett-do/to-bao-chu-gia-vach-xam.png\" w={0.22} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-bao-buoc-day-gai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn báo buộc dây",
+  "mo_ta": "Cuộn báo buộc dây. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.26 m, cao ~0.18 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cuon-bao-buoc-day-gai.png (đã khử viền hồng, đã xoá dấu sao Gemini). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "bàn, cửa nhà",
+  "goi": "<KhoiTien src=\"buffett-do/cuon-bao-buoc-day-gai.png\" w={0.26} ngang ar={267 / 391} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-1",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt khung gỗ, trục vải lớn",
+  "mo_ta": "Máy dệt khung gỗ, trục vải lớn. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.8 m, cao ~1.50 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-1.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-1.png\" w={1.8} depth={0.32} bo={0.012} ar={645 / 773} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-2",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt khung thấp, bàn đạp giữa",
+  "mo_ta": "Máy dệt khung thấp, bàn đạp giữa. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.86 m, cao ~1.09 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-2.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-2.png\" w={1.86} depth={0.32} bo={0.012} ar={383 / 651} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-3",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt có bánh răng và dây đai bên phải",
+  "mo_ta": "Máy dệt có bánh răng và dây đai bên phải. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.86 m, cao ~1.51 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-3.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-3.png\" w={1.86} depth={0.32} bo={0.012} ar={592 / 729} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-4",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt dừng, không vải",
+  "mo_ta": "Máy dệt dừng, không vải. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.62 m, cao ~1.65 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-4.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-4.png\" w={1.62} depth={0.32} bo={0.012} ar={655 / 643} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-5",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt nhiều bàn đạp phía trước",
+  "mo_ta": "Máy dệt nhiều bàn đạp phía trước. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.56 m, cao ~1.76 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-5.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-5.png\" w={1.56} depth={0.32} bo={0.012} ar={665 / 589} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "may-det-khung-sat-6",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy dệt bánh răng lớn bên trái",
+  "mo_ta": "Máy dệt bánh răng lớn bên trái. Khối 3D đùn từ ảnh Codex (KhoiDun): mặt trước dán ảnh, thành bên lấy màu viền; có độ dày, đổ và nhận bóng. 3D; rộng ~1.8 m, cao ~1.38 m, dày 0.32 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/may-det-khung-sat-6.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, nhà máy cổ",
+  "goi": "<KhoiDun src=\"buffett-do/may-det-khung-sat-6.png\" w={1.8} depth={0.32} bo={0.012} ar={591 / 773} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "day-curoa-da-nho",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Dây curoa da (kiểu hẹp)",
+  "mo_ta": "Dây curoa da (kiểu hẹp). Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.3 m, cao ~1.72 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-curoa-da-nho.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng",
+  "goi": "<Pic2D src=\"buffett-do/day-curoa-da-nho.png\" w={0.3} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-curoa-da-vong-cong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Dây curoa da vòng cong",
+  "mo_ta": "Dây curoa da vòng cong. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.5 m, cao ~1.86 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-curoa-da-vong-cong.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng",
+  "goi": "<Pic2D src=\"buffett-do/day-curoa-da-vong-cong.png\" w={0.5} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-curoa-da-vong-dai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Dây curoa da vòng dài",
+  "mo_ta": "Dây curoa da vòng dài. Hình phẳng (Pic2D): món vốn phẳng hoặc mềm (cây cỏ, nhà nền, tranh treo, đồ nhỏ), dựng đúng như trong tập. 2D; rộng ~0.34 m, cao ~2.31 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/day-curoa-da-vong-dai.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng",
+  "goi": "<Pic2D src=\"buffett-do/day-curoa-da-vong-dai.png\" w={0.34} pos={[x, 0, z]} />",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "cuon-vai-nam-ngang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn vải nằm ngang, hai đầu trục",
+  "mo_ta": "Cuộn vải nằm ngang, hai đầu trục. Khối tiện tròn từ ảnh Codex (KhoiTien): xoay quanh trục theo bóng ảnh; đổ và nhận bóng. 3D; rộng ~0.95 m, cao ~0.33 m. Đã lên hình trong tập lich-su/buffett. Ảnh: public/buffett-do/cuon-vai-nam-ngang.png (đã khử viền hồng). Vào kho theo phiếu P1203-01 P1202-02 (Daniel 02/12/2026: \"ok\").",
+  "hop_voi": "xưởng dệt, kho",
+  "goi": "<KhoiTien src=\"buffett-do/cuon-vai-nam-ngang.png\" w={0.95} ngang ar={210 / 609} pos={[x, 0, z]} />",
+  "code": "src/lib3/khoiTuAnh.tsx"
  }
 ]

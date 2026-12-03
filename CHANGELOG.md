@@ -4,6 +4,12 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-03
+
+### Kho chung (Daniel 02/12: "ok"; 03/12: "Cho ghi vào kho")
+
+- **Kho chung thêm 64 món đồ Codex của tập Warren Buffett (phiếu P1203-01).** Chỉ món đã lên hình trong tập lich-su/buffett, cỡ theo code tập: khối đùn và khối tiện (bàn làm việc, ghế xoay, tủ hồ sơ, bảng đen, cửa, đèn đứng, đèn banker, điện thoại quay số, thùng rác, máy tính tiền, chồng lon, két chai, lon đỏ, cuộn báo, cuộn vải, 6 máy dệt, cột xoay tiệm cắt tóc, máy pinball, sạp báo, máng nước), món phẳng (cây, bụi, khóm cỏ giấy cắt, 4 nhà gỗ Mỹ, đồng hồ, áp phích, đồng 5 xu, dây curoa…), 6 dải nền xa. Bỏ 13 món của danh sách gửi Daniel vì ảnh xem trước chưa đạt (khối phồng như gối, dải vẽ cả trời). Ảnh đã khử viền hồng và che dấu sao ở `chung/public/buffett-do/<id>.png`; ảnh xem trước trong file mới `chung/src/catalog/khoBuffett.tsx`, gộp vào PREVIEWS của `chung/src/catalog/Catalog.tsx`; 64 mục trong `chung/assets/catalog.json`. Chỉ thêm, không sửa hàm có sẵn: dựng lại thì hình không đổi.
+
 ## 2026-12-02
 
 ### Kho chung (Daniel duyệt 02/12: "Duyệt P1202-01")

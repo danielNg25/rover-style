@@ -170,8 +170,8 @@
    "co": 10409
   },
   "chung/src/catalog/Catalog.tsx": {
-   "bam": "f847377ac3ba46500b103f49c199ae47d87fba8745aa86b7779985705d88940a",
-   "co": 92043
+   "bam": "ff1539c2d721bdd69f280eaaac6c25a7db2d66f18401877b2d1a2ef0599bf603",
+   "co": 97001
   },
   "chung/src/chars/_lib/_template-demo.ts": {
    "bam": "b1129aad5c547ce6de155171daafdcc23f5daa7bff9f00f7d492ed02ab4ec806",
@@ -1400,6 +1400,10 @@
   "chung/src/catalog/khoCap1.tsx": {
    "bam": "4f3dcef4b8e6265881d48039c245e24367dae5a915037cf702ff9172a9ab3dee",
    "co": 15963
+  },
+  "chung/src/catalog/khoBuffett.tsx": {
+   "bam": "e9f1178b039d47133e790fd47b9b002d5d69f87655706b4d8f77c976f3bcfbac",
+   "co": 6632
   }
  }
 }
