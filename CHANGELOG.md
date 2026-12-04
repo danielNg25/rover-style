@@ -17,6 +17,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 - **Skill 2 và `CLAUDE.md` bước 5**: món khối dựng lại bằng code, ảnh gen chỉ cho món phẳng mềm và tấm nền xa; bối cảnh mới đi ba lượt thiết kế → làm đồ → dựng.
 - **Lý do**: kyhuyen-1 bị loại cả 12 bối cảnh vì món cứng là ảnh gen đùn thành khối hoặc hộp trơn.
 - **Hình**: dựng lại thì không đổi; chỉ áp cho bối cảnh mới.
+- Lưu bổ sung phần giao diện của tab Đồ vật (`tools/trang-duyet/app.js`, `index.html`, `DOC-TOI.md`; không thuộc file niêm nên lần lưu đầu bỏ sót).
 
 ## 2026-12-03
 

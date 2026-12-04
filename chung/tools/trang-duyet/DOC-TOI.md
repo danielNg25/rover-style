@@ -5,7 +5,7 @@ Công cụ web cục bộ để Daniel đọc kế hoạch đạo diễn, xem �
 ## Chạy
     python3 chung/tools/trang-duyet/chay.py --kenh <kênh> --tap <tập> [--cong 8791] [--fps 24] [--anh <thư mục>]... [--video <thư mục>]...
     python3 chung/tools/trang-duyet/chay.py --thu-muc <thư mục bất kỳ trong cutout3d> ...
-Mở địa chỉ in ra. Mặc định ảnh ở `<tập>/duyet/anh/`, video ở `<tập>/duyet/video/`; mốc tiếng ở `<tập>/voice/ch-NN.timing.json`. Trang chỉ ghi vào `<tập>/duyet/`.
+Mở địa chỉ in ra. Mặc định ảnh ở `<tập>/duyet/anh/`, đồ vật (tab Đồ vật: tấm TRANH MẪU | MÓN DỰNG của lượt `lam_do`, phiếu P1204-02) ở `<tập>/duyet/do-vat/` (thêm thư mục bằng `--do`), video ở `<tập>/duyet/video/`; mốc tiếng ở `<tập>/voice/ch-NN.timing.json`. Trang chỉ ghi vào `<tập>/duyet/`.
 
 ## Phím tắt
 - Video: cách = phát/dừng; `,` `.` = lùi/tiến một khung; trái/phải = 1 giây. Kéo chuột trên hình = khoanh vùng (tự dừng).

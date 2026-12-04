@@ -9,11 +9,12 @@ async function api(path, opt) {
 }
 function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
 
-const S = {cfg: null, gopy: [], loc: 'tat-ca', tab: ['ke-hoach', 'anh', 'video'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'ke-hoach', sel: null, ui: {}, redraw: null, phim: null, resize: null};
+const S = {cfg: null, gopy: [], loc: 'tat-ca', tab: ['ke-hoach', 'anh', 'do', 'video'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'ke-hoach', sel: null, ui: {}, redraw: null, phim: null, resize: null};
 const TT = {mo: 'mở', 'da-sua': 'đã sửa', xong: 'xong'};
 const CHU_THICH = {
   'ke-hoach': 'Rê chuột vào dòng hoặc tiêu đề rồi bấm "+ góp ý". Bấm ảnh nhỏ để xem to. Ctrl/Cmd+Enter: lưu góp ý.',
   'anh': 'Cột trái: bấm để chọn ảnh. Trên ảnh: kéo chuột để khoanh vùng. Phím trái/phải hoặc lên/xuống: đổi ảnh.',
+  'do': 'Mỗi món một tấm: trái là tranh mẫu, phải là món dựng. Khoanh vùng để góp ý; món đạt thì ghi lời duyệt cổng do-vat kèm tên món.',
   'video': 'Phím cách: phát/dừng.  ,  .  : lùi/tiến 1 khung.  Trái/Phải: 1 giây.  Kéo chuột trên hình: khoanh vùng (tự dừng).'
 };
 
@@ -46,7 +47,7 @@ function xemTo(...ps) {
 async function hopDuyet() {
   const ds = await api('/api/duyet');
   const n = hop(`<h3 style="margin-top:0">Ghi lời duyệt cổng</h3>
-    <label>Cổng</label><select id="dc">${['danh-sach', 'boi-canh', 'bang-phan-canh', 'dien', 'ghep'].map(c => `<option>${c}</option>`).join('')}</select>
+    <label>Cổng</label><select id="dc">${['danh-sach', 'boi-canh', 'do-vat', 'bang-phan-canh', 'dien', 'ghep'].map(c => `<option>${c}</option>`).join('')}</select>
     <label>Lô (ví dụ c1-5, để trống nếu không có)</label><input id="dl">
     <label>Lời duyệt (nguyên văn)</label><textarea id="dn"></textarea>
     <p><button id="dluu">Ghi</button> <button id="dhuy">Đóng</button> <span class="mo">Trang chỉ ghi file, không tự chạy lệnh nào.</span></p>
@@ -115,7 +116,7 @@ function muc(g, ctx) {
   const c = el(`<div class="gy ${g.trang_thai || 'mo'} ${S.sel === g.id ? 'sang' : ''}" data-id="${g.id}">
     <div class="dau"><b>#${g._n}</b><span>${esc(ctx.nhan(g))}</span>${g.cum_tu ? `<span>"${esc(g.cum_tu)}"</span>` : ''}</div>
     <div class="loi">${esc(g.loi)}</div>
-    ${g.anh_sau ? `<div class="cmp"><div><b>TRƯỚC</b>${g.man === 'anh' ? `<img src="${furl(g.file)}">` : g.man === 'video' ? `<video src="${furl(g.file)}#t=${g.giay || 0}" preload="metadata" muted></video>` : '<br>(kế hoạch)'}</div><div><b>SAU</b><img src="${furl(g.anh_sau)}"></div></div>` : ''}
+    ${g.anh_sau ? `<div class="cmp"><div><b>TRƯỚC</b>${(g.man === 'anh' || g.man === 'do') ? `<img src="${furl(g.file)}">` : g.man === 'video' ? `<video src="${furl(g.file)}#t=${g.giay || 0}" preload="metadata" muted></video>` : '<br>(kế hoạch)'}</div><div><b>SAU</b><img src="${furl(g.anh_sau)}"></div></div>` : ''}
     <div class="ctl"><select class="tt">${Object.entries(TT).map(([k, v]) => `<option value="${k}" ${k === (g.trang_thai || 'mo') ? 'selected' : ''}>${v}</option>`).join('')}</select>
     <select class="pv"><option value="chi-canh-nay" ${g.pham_vi !== 'thanh-luat' ? 'selected' : ''}>chỉ cảnh này</option><option value="thanh-luat" ${g.pham_vi === 'thanh-luat' ? 'selected' : ''}>thành luật</option></select>
     <button class="sua">Sửa lời</button><button class="xoa">Xoá</button></div></div>`);
@@ -203,10 +204,12 @@ async function manKeHoach() {
 }
 
 // ---------- màn 2: ảnh ----------
-async function manAnh() {
-  const ds = (await api('/api/anh')).sort((a, b) => a.path.localeCompare(b.path, 'vi', {numeric: true})); const u = S.ui.anh = S.ui.anh || {i: 0};
+const manAnh = () => manTam('anh', '/api/anh', 'anh_dirs');
+const manDo = () => manTam('do', '/api/do', 'do_dirs');
+async function manTam(MAN, API, DIRS) {
+  const ds = (await api(API)).sort((a, b) => a.path.localeCompare(b.path, 'vi', {numeric: true})); const u = S.ui[MAN] = S.ui[MAN] || {i: 0};
   const main = $('#main'); S.resize = null; S.phim = null;
-  if (!ds.length) { main.innerHTML = `<div class="giua"><div class="mo" style="padding:12px">Chưa có ảnh trong ${esc(S.cfg.anh_dirs.join(', '))}.</div></div>`; S.redraw = manAnh; return; }
+  if (!ds.length) { main.innerHTML = `<div class="giua"><div class="mo" style="padding:12px">Chưa có ảnh trong ${esc(S.cfg[DIRS].join(', '))}.</div></div>`; S.redraw = () => manTam(MAN, API, DIRS); return; }
   if (u.i < 0 || u.i >= ds.length) u.i = 0;
   const d = ds[u.i];
   main.innerHTML = `<div class="trai dsanh"></div><div class="cot" style="flex:1;min-width:0"><div class="thanhtren"><button id="tr">&lt;</button><span>${u.i + 1}/${ds.length}</span><button id="sa">&gt;</button><span class="mo">${esc(d.path)}</span></div><div class="stage"><div class="khung"><img src="${furl(d.path)}"><div class="lop"></div></div></div></div><div class="phai"></div>`;
@@ -214,23 +217,23 @@ async function manAnh() {
   const veTrai = () => {
     trai.innerHTML = '';
     ds.forEach((x, i) => {
-      const n = S.gopy.filter(g => g.man === 'anh' && g.file === x.path && loc(g)).length;
+      const n = S.gopy.filter(g => g.man === MAN && g.file === x.path && loc(g)).length;
       const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(x.path)}"><span>${esc(x.name)}</span>${n ? `<i>${n}</i>` : ''}</div>`);
-      o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.moi = null; S.sel = null; manAnh(); }; trai.append(o);
+      o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); }; trai.append(o);
     });
   };
   veTrai(); if (u.cuon != null) trai.scrollTop = u.cuon;
   const dangChon = trai.querySelector('.on'); if (dangChon) dangChon.scrollIntoView({block: 'nearest'});
   const st = $('.stage'), kh = $('.khung'), im = $('img', kh), lop = $('.lop'), phai = $('.phai');
   const doKich = () => fit(st, kh, im.naturalWidth, im.naturalHeight); im.onload = doKich; if (im.complete) doKich(); S.resize = doKich;
-  const di = k => { const j = u.i + k; if (j >= 0 && j < ds.length) { u.cuon = trai.scrollTop; u.i = j; u.moi = null; S.sel = null; manAnh(); } };
+  const di = k => { const j = u.i + k; if (j >= 0 && j < ds.length) { u.cuon = trai.scrollTop; u.i = j; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); } };
   $('#tr').onclick = () => di(-1); $('#sa').onclick = () => di(1);
   S.phim = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') di(-1); else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') di(1); };
   const xoaMoi = () => lop.querySelectorAll('.vung.moi').forEach(v => v.remove());
   const ve = () => {
-    const list = S.gopy.filter(g => g.man === 'anh' && g.file === d.path).sort((a, b) => a.luc < b.luc ? -1 : 1); list.forEach((g, i) => g._n = i + 1);
+    const list = S.gopy.filter(g => g.man === MAN && g.file === d.path).sort((a, b) => a.luc < b.luc ? -1 : 1); list.forEach((g, i) => g._n = i + 1);
     veVung(lop, list.filter(loc), S.sel, id => { S.sel = id; ve(); });
-    cotGopy(phai, {man: 'anh', file: d.path, nhan: g => g.vung ? `vùng ${g.vung.x.toFixed(0)},${g.vung.y.toFixed(0)}` : 'cả ảnh', veLai: ve, moi: u.moi,
+    cotGopy(phai, {man: MAN, file: d.path, nhan: g => g.vung ? `vùng ${g.vung.x.toFixed(0)},${g.vung.y.toFixed(0)}` : 'cả ảnh', veLai: ve, moi: u.moi,
       huyMoi: () => { u.moi = null; xoaMoi(); ve(); }, daLuu: () => { u.moi = null; xoaMoi(); ve(); const c = trai.scrollTop; veTrai(); trai.scrollTop = c; }, onPick: ve});
   };
   khoanh(lop, box => { u.moi = {nhan: `vùng mới ${box.x.toFixed(0)},${box.y.toFixed(0)}`, du_lieu: {vung: box}}; ve(); });
@@ -320,7 +323,7 @@ async function vao() {
   S.phim = null; S.resize = null; S.redraw = null;
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === S.tab));
   $('#chuthich').textContent = CHU_THICH[S.tab];
-  await ({'ke-hoach': manKeHoach, anh: manAnh, video: manVideo})[S.tab]();
+  await ({'ke-hoach': manKeHoach, anh: manAnh, do: manDo, video: manVideo})[S.tab]();
 }
 async function khoiDong() {
   S.cfg = await api('/api/cfg'); $('#tieude').textContent = 'Trang duyệt · ' + S.cfg.tap;
