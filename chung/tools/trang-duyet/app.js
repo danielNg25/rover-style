@@ -7,6 +7,9 @@ async function api(path, opt) {
   if (!r.ok) throw new Error((await r.json().catch(() => ({}))).loi || r.status);
   return r.json();
 }
+// tấm mới sửa lên đầu (Daniel 04/12/2026: "cái nào mới thì đem lên đầu để mình còn biết"; phiếu P1204-03)
+const moiTruoc = (a, b) => (b.mtime || 0) - (a.mtime || 0) || a.path.localeCompare(b.path, 'vi', {numeric: true});
+const gio = t => { if (!t) return ''; const d = new Date(t * 1000), h = n => String(n).padStart(2, '0'); return `${h(d.getDate())}/${h(d.getMonth() + 1)} ${h(d.getHours())}:${h(d.getMinutes())}`; };
 function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
 
 const S = {cfg: null, gopy: [], loc: 'tat-ca', tab: ['ke-hoach', 'anh', 'do', 'video'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'ke-hoach', sel: null, ui: {}, redraw: null, phim: null, resize: null};
@@ -207,7 +210,7 @@ async function manKeHoach() {
 const manAnh = () => manTam('anh', '/api/anh', 'anh_dirs');
 const manDo = () => manTam('do', '/api/do', 'do_dirs');
 async function manTam(MAN, API, DIRS) {
-  const ds = (await api(API)).sort((a, b) => a.path.localeCompare(b.path, 'vi', {numeric: true})); const u = S.ui[MAN] = S.ui[MAN] || {i: 0};
+  const ds = (await api(API)).sort(moiTruoc); const u = S.ui[MAN] = S.ui[MAN] || {i: 0};
   const main = $('#main'); S.resize = null; S.phim = null;
   if (!ds.length) { main.innerHTML = `<div class="giua"><div class="mo" style="padding:12px">Chưa có ảnh trong ${esc(S.cfg[DIRS].join(', '))}.</div></div>`; S.redraw = () => manTam(MAN, API, DIRS); return; }
   if (u.i < 0 || u.i >= ds.length) u.i = 0;
@@ -218,7 +221,7 @@ async function manTam(MAN, API, DIRS) {
     trai.innerHTML = '';
     ds.forEach((x, i) => {
       const n = S.gopy.filter(g => g.man === MAN && g.file === x.path && loc(g)).length;
-      const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(x.path)}"><span>${esc(x.name)}</span>${n ? `<i>${n}</i>` : ''}</div>`);
+      const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(x.path)}"><span>${esc(x.name)}<br><small class="mo">${gio(x.mtime)}</small></span>${n ? `<i>${n}</i>` : ''}</div>`);
       o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); }; trai.append(o);
     });
   };
@@ -242,11 +245,11 @@ async function manTam(MAN, API, DIRS) {
 
 // ---------- màn 3: video ----------
 async function manVideo() {
-  const [ds, tm] = await Promise.all([api('/api/video'), api('/api/timing')]); const u = S.ui.video = S.ui.video || {f: null};
+  const [ds, tm] = await Promise.all([api('/api/video'), api('/api/timing')]); ds.sort(moiTruoc); const u = S.ui.video = S.ui.video || {f: null};
   if (!u.f || !ds.some(d => d.path === u.f)) u.f = ds.length ? ds[0].path : null;
   $('#main').innerHTML = `<div class="trai"></div><div class="cot" style="flex:1;min-width:0"></div><div class="phai"></div>`;
   const trai = $('.trai'); if (!ds.length) trai.innerHTML = `<div class="mo">Chưa có .mp4 trong ${esc(S.cfg.video_dirs.join(', '))}.</div>`;
-  ds.forEach(d => { const x = el(`<div class="${d.path === u.f ? 'on' : ''}" title="${esc(d.path)}">${esc(d.name)}</div>`); x.onclick = () => { u.f = d.path; u.moi = null; S.sel = null; u.timing = undefined; manVideo(); }; trai.append(x); });
+  ds.forEach(d => { const x = el(`<div class="${d.path === u.f ? 'on' : ''}" title="${esc(d.path)}">${esc(d.name)} <small class="mo">${gio(d.mtime)}</small></div>`); x.onclick = () => { u.f = d.path; u.moi = null; S.sel = null; u.timing = undefined; manVideo(); }; trai.append(x); });
   if (!u.f) return;
   const fps = S.cfg.fps, cot = $('.cot'), phai = $('.phai');
   if (u.timing === undefined) { const num = (u.f.split('/').pop().match(/(\d+)/) || [])[1]; const t = tm.find(x => num && (x.name.match(/(\d+)/) || [])[1] && +(x.name.match(/(\d+)/)[1]) === +num); u.timing = t ? t.path : ''; }

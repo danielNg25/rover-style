@@ -57,7 +57,7 @@ def list_ext(dirs, exts):
         for f in sorted(d.rglob("*")):
             if f.suffix.lower() in exts and f.is_file() and f not in seen and "ref" not in f.parts:
                 seen.add(f)
-                out.append({"path": rel(f), "name": f.name, "dir": rel(d), "size": f.stat().st_size})
+                out.append({"path": rel(f), "name": f.name, "dir": rel(d), "size": f.stat().st_size, "mtime": f.stat().st_mtime})
     return out
 
 

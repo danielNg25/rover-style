@@ -6,6 +6,8 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-04
 
+- **Trang duyệt: tấm mới lên đầu** (Daniel 04/12: "duyệt, và mình cũng đã góp ý rồi nhé", phiếu P1204-03): tab Ảnh phân cảnh, Đồ vật, Video sắp theo giờ sửa file, mới nhất lên đầu, dưới tên hiện ngày giờ sửa. File: `tools/trang-duyet/chay.py` (thêm `mtime`), `app.js`. Hình không đổi.
+
 ### Bối cảnh mới: lượt làm đồ riêng, tab Đồ vật, món cứng dựng lại bằng code (Daniel 04/12: "Duyệt P1204-02", phiếu P1204-02 thay P1204-01)
 
 - **Workflow `dung-canh-3d`**:
