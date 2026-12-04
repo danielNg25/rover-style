@@ -2,7 +2,8 @@
 """Trang duyệt cutout3d: máy chủ cục bộ (127.0.0.1), chỉ thư viện chuẩn.
 
 Chạy (đứng ở đâu cũng được):
-  python3 chung/tools/trang-duyet/chay.py --kenh <kênh> --tap <tập> [--anh <thư mục>]... [--video <thư mục>]...
+  python3 chung/tools/trang-duyet/chay.py --kenh <kênh> --tap <tập> [--anh <thư mục>]... [--do <thư mục>]... [--video <thư mục>]...
+Tab Đồ vật đọc ảnh ở kenh/<kênh>/tap/<tập>/duyet/do-vat/ (tấm TRANH MẪU | MÓN DỰNG của lượt lam_do, phiếu P1204-02).
 Góp ý ghi vào kenh/<kênh>/tap/<tập>/duyet/gop-y.jsonl; lời duyệt vào duyet/loi-duyet.jsonl.
 Phiên dựng đọc góp ý: python3 chung/tools/trang-duyet/xem_gop_y.py --kenh <kênh> --tap <tập>
 """
@@ -14,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]  # .../cutout3d
 LOCK = threading.Lock()
 CFG = {}
-MAN = {"ke-hoach", "anh", "video"}
+MAN = {"ke-hoach", "anh", "video", "do"}
 TRANG_THAI = {"mo", "da-sua", "xong"}
 CONG = {"danh-sach", "boi-canh", "bang-phan-canh", "dien", "ghep"}
 mimetypes.add_type("video/mp4", ".mp4")
@@ -229,12 +230,14 @@ class H(BaseHTTPRequestHandler):
         if path == "/api/cfg":
             return self.send_json({
                 "tap": rel(CFG["tap"]), "fps": CFG["fps"],
-                "anh_dirs": [rel(d) for d in CFG["anh"]], "video_dirs": [rel(d) for d in CFG["video"]],
+                "anh_dirs": [rel(d) for d in CFG["anh"]], "do_dirs": [rel(d) for d in CFG["do"]], "video_dirs": [rel(d) for d in CFG["video"]],
                 "kenh": CFG.get("kenh"), "tap_ten": CFG.get("tap_ten")})
         if path == "/api/md":
             return self.send_json(list_md(CFG["tap"]))
         if path == "/api/anh":
             return self.send_json(list_ext(CFG["anh"], {".jpg", ".jpeg", ".png"}))
+        if path == "/api/do":
+            return self.send_json(list_ext(CFG["do"], {".jpg", ".jpeg", ".png"}))
         if path == "/api/video":
             return self.send_json(list_ext(CFG["video"], {".mp4"}))
         if path == "/api/timing":
@@ -319,6 +322,7 @@ def main():
     ap.add_argument("--fps", type=float, default=24)
     ap.add_argument("--anh", action="append", default=[])
     ap.add_argument("--video", action="append", default=[])
+    ap.add_argument("--do", action="append", default=[], help="thêm thư mục ảnh đồ vật (mặc định <tập>/duyet/do-vat)")
     a = ap.parse_args()
     if a.thu_muc:
         tap = resolve_dir(a.thu_muc)
@@ -330,8 +334,9 @@ def main():
     if not tap.is_dir():
         sys.exit("Không thấy thư mục tập: %s" % tap)
     anh = [tap / "duyet" / "anh"] + [resolve_dir(s) for s in a.anh]
+    do = [tap / "duyet" / "do-vat"] + [resolve_dir(s) for s in a.do]
     video = [tap / "duyet" / "video"] + [resolve_dir(s) for s in a.video]
-    CFG.update(tap=tap, fps=a.fps, anh=anh, video=video, kenh=a.kenh, tap_ten=a.tap or tap.name,
+    CFG.update(tap=tap, fps=a.fps, anh=anh, do=do, video=video, kenh=a.kenh, tap_ten=a.tap or tap.name,
                gopy=tap / "duyet" / "gop-y.jsonl", duyet=tap / "duyet" / "loi-duyet.jsonl")
     try:
         srv = ThreadingHTTPServer(("127.0.0.1", a.cong), H)

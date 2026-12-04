@@ -6,8 +6,8 @@
    "co": 2137
   },
   ".claude/workflows/dung-canh-3d.js": {
-   "bam": "d942e57d5ceaf91e1a7a5479c1c3df4f26c94207af2a8ab369ab1a95992a73e0",
-   "co": 56305
+   "bam": "960ca02a5000c5c6419970de4d980851d14e5990ddc4f5c47671f99cf59e2689",
+   "co": 66226
   },
   ".claude/workflows/video-script.js": {
    "bam": "c60d2aba968ca1ba49137daccc89188d864e38ee2929680d91067ffa12d0a662",
@@ -18,8 +18,8 @@
    "co": 11714
   },
   "CLAUDE.md": {
-   "bam": "6e80a7c67cd4096d070f806722ffb41debc4e14b7945e8655c71492fcb60fddc",
-   "co": 10435
+   "bam": "e9c7c497922bf6abdc10619f378cd7407fb0dba71e6219c526973081ca5a50ce",
+   "co": 10927
   },
   "chung/compare.sh": {
    "bam": "93fdda1711eadadca8b5241612c7e13aab8565241f80f03395effec7e467a3d3",
@@ -86,8 +86,8 @@
    "co": 46707
   },
   "chung/skills/2-chuan-mon-do.md": {
-   "bam": "c572579384088698d5a39396a33bab315a827f00d8ad5ba681a2ee932edc1ed6",
-   "co": 22835
+   "bam": "4781e94ada53bbf8de1c68f585bb01728c57c3b205ce8c4aee1e262e8f0e480a",
+   "co": 23849
   },
   "chung/skills/3-nhan-vat-dien-xuat.md": {
    "bam": "5423642665e7bf1501577b416852f8c8224d8f7ee82bc051001428856a3c2502",
@@ -1414,12 +1414,16 @@
    "co": 19881
   },
   "chung/tools/trang-duyet/chay.py": {
-   "bam": "98c60c3b3eabfaa9ca640a14103eb238ea8b2fe02f018a14d07f8387f726e8a7",
-   "co": 13340
+   "bam": "195db7fc8ad3bf7a4583ab999f1fbc348828125ff9ad6c7d5b7726a08a0000b6",
+   "co": 13880
   },
   "chung/tools/trang-duyet/xem_gop_y.py": {
-   "bam": "cd053fd1a84aad5364d66a508b77437cdc44ae704acdf00cf6f9b216581ab310",
-   "co": 4667
+   "bam": "8d1a2c33088f056d0ac3feda5a7a52be559209091562d4dbc9a4d0ed9e9ec881",
+   "co": 4675
+  },
+  "chung/tools/doi_chieu_mon.py": {
+   "bam": "a5dce9be4a97e6be1e99c5c724eb797d4e0130e59823b945893dd62f50083f66",
+   "co": 5859
   }
  }
 }

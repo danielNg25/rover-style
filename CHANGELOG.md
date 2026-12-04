@@ -4,6 +4,20 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-04
+
+### Bối cảnh mới: lượt làm đồ riêng, tab Đồ vật, món cứng dựng lại bằng code (Daniel 04/12: "Duyệt P1204-02", phiếu P1204-02 thay P1204-01)
+
+- **Workflow `dung-canh-3d`**:
+  - Thêm lượt `lam_do: true`: mỗi agent làm riêng tối đa 3 món KHỐI của bảng thiết kế bằng code, nộp tấm TRANH MẪU | MÓN DỰNG vào `<tập>/duyet/do-vat/`, rồi dừng.
+  - Lượt dựng bối cảnh mới cần `duyet.do_vat` và chỉ import món đã duyệt; bước (1b) đối chiếu món.
+  - Agent rà bối cảnh mới chỉ nhìn ảnh, không chạy lại công cụ; chấm HỎNG món cứng đùn ảnh (KhoiDun, KhoiTien) hoặc khối trơn.
+- **Công cụ mới `tools/doi_chieu_mon.py`**: món phẳng và tấm nền phải có ảnh, món khối phải có component; code còn KhoiDun/KhoiTien là LOI `dan-anh`.
+- **Trang duyệt** (`chay.py`, `app.js`, `index.html`, `xem_gop_y.py`, `DOC-TOI.md`): tab Đồ vật đọc `<tập>/duyet/do-vat/`; góp ý `man: do`; cổng `do-vat`.
+- **Skill 2 và `CLAUDE.md` bước 5**: món khối dựng lại bằng code, ảnh gen chỉ cho món phẳng mềm và tấm nền xa; bối cảnh mới đi ba lượt thiết kế → làm đồ → dựng.
+- **Lý do**: kyhuyen-1 bị loại cả 12 bối cảnh vì món cứng là ảnh gen đùn thành khối hoặc hộp trơn.
+- **Hình**: dựng lại thì không đổi; chỉ áp cho bối cảnh mới.
+
 ## 2026-12-03
 
 ### Bộ khuôn: lớp phụ bám đoạn tay, tấm vai người khổng lồ theo tay giơ (Daniel 03/12: "Duyệt P1203-08", phiếu P1203-08 thay P1203-07)

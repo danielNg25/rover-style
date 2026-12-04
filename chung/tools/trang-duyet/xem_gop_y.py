@@ -76,7 +76,7 @@ def main():
             print("- [%s] %s%s | %s | phạm vi: %s" % (r["id"], r["man"], "" if r.get("trang_thai", "mo") == "mo" else " (" + r["trang_thai"] + ")", "; ".join(w) or "-", r.get("pham_vi", "chi-canh-nay")))
             print("    %s" % r["loi"].replace("\n", "\n    "))
             if r.get("anh_sau"): print("    ảnh SAU: %s" % r["anh_sau"])
-            if Image and v and r["man"] == "anh":
+            if Image and v and r["man"] in ("anh", "do"):
                 src = ROOT / r["file"]
                 if src.exists():
                     im = Image.open(src); W, H = im.size
