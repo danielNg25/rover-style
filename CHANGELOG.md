@@ -7,6 +7,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 ## 2026-12-05
 
 - **Trang duyệt: góp ý đã sửa thì số xanh, tấm hiện ảnh đã sửa** (Daniel 05/12: "Duyệt P1205-01", phiếu P1205-01): số góp ý ở cột trái và nhãn trên kế hoạch còn góp ý mở thì vàng, sửa hết thì xanh; tấm có góp ý đã sửa hết thì ô nhỏ và ảnh lớn hiện ẢNH SAU mới nhất, thanh trên ghi "đang hiện ảnh ĐÃ SỬA"; lúc ghi góp ý ảnh hay đồ vật, máy chép ảnh vào `<tập>/duyet/truoc/<id>` (trường `anh_truoc`) để ô TRƯỚC còn đúng ảnh cũ khi ảnh bị dựng đè. File: `tools/trang-duyet/app.js`, `chay.py`, `app.css`. Hình không đổi; góp ý cũ giữ nguyên.
+- `tools/trang-duyet/app.css` của P1205-01 (màu xanh `.sua`, `.dasua`) lưu ở commit riêng vì lệnh lưu chỉ lấy file đã niêm.
 
 ## 2026-12-04
 

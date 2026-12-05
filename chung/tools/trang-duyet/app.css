@@ -86,3 +86,5 @@ footer{padding:3px 12px;color:var(--mo);font-size:12px;background:var(--nen2);bo
 .dsanh img{width:86px;height:48px;object-fit:cover;background:#000;flex:none;border-radius:2px}
 .dsanh span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
 .dsanh i{background:var(--vang);color:#111;border-radius:8px;padding:0 6px;font-size:11px;font-style:normal;flex:none}
+.dsanh i.sua,.dem.sua{background:var(--xanh)}
+.dasua{color:var(--xanh);margin-left:8px;font-weight:bold}
