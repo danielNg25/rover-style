@@ -31,6 +31,12 @@ function demso() {
   $('#demso').querySelectorAll('button').forEach(b => b.onclick = () => { S.loc = b.dataset.loc; demso(); veLai(); });
 }
 const loc = g => S.loc === 'tat-ca' || (g.trang_thai || 'mo') === S.loc;
+// Daniel 05/12/2026: "đổi thành đã sửa thì màu xanh; ảnh thì phải hiện ảnh đã sửa chứ ko phải ảnh chưa sửa".
+// Tấm có góp ý mà không còn góp ý nào 'mở': số đếm xanh, ô nhỏ và ảnh lớn hiện ẢNH SAU mới nhất. TRƯỚC lấy bản chụp lúc góp ý (anh_truoc).
+const gyCua = (man, f) => S.gopy.filter(g => g.man === man && g.file === f);
+const conMo = ds => ds.some(g => (g.trang_thai || 'mo') === 'mo');
+const anhHien = (man, f) => { const ds = gyCua(man, f); const sau = ds.filter(g => g.anh_sau).sort((a, b) => a.luc < b.luc ? -1 : 1); return sau.length && !conMo(ds) ? sau[sau.length - 1].anh_sau : f; };
+const truoc = g => g.anh_truoc || g.file;
 async function luuGopy(d) { const r = await api('/api/gopy', {body: d}); S.gopy.push(r); demso(); return r; }
 async function suaGopy(id, d) { const r = await api('/api/gopy/' + id, {method: 'PUT', body: d}); Object.assign(S.gopy.find(g => g.id === id), r); demso(); }
 async function xoaGopy(id) { await api('/api/gopy/' + id, {method: 'DELETE'}); S.gopy = S.gopy.filter(g => g.id !== id); demso(); }
@@ -119,7 +125,7 @@ function muc(g, ctx) {
   const c = el(`<div class="gy ${g.trang_thai || 'mo'} ${S.sel === g.id ? 'sang' : ''}" data-id="${g.id}">
     <div class="dau"><b>#${g._n}</b><span>${esc(ctx.nhan(g))}</span>${g.cum_tu ? `<span>"${esc(g.cum_tu)}"</span>` : ''}</div>
     <div class="loi">${esc(g.loi)}</div>
-    ${g.anh_sau ? `<div class="cmp"><div><b>TRƯỚC</b>${(g.man === 'anh' || g.man === 'do') ? `<img src="${furl(g.file)}">` : g.man === 'video' ? `<video src="${furl(g.file)}#t=${g.giay || 0}" preload="metadata" muted></video>` : '<br>(kế hoạch)'}</div><div><b>SAU</b><img src="${furl(g.anh_sau)}"></div></div>` : ''}
+    ${g.anh_sau ? `<div class="cmp"><div><b>TRƯỚC</b>${(g.man === 'anh' || g.man === 'do') ? `<img src="${furl(truoc(g))}">` : g.man === 'video' ? `<video src="${furl(g.file)}#t=${g.giay || 0}" preload="metadata" muted></video>` : '<br>(kế hoạch)'}</div><div><b>SAU</b><img src="${furl(g.anh_sau)}"></div></div>` : ''}
     <div class="ctl"><select class="tt">${Object.entries(TT).map(([k, v]) => `<option value="${k}" ${k === (g.trang_thai || 'mo') ? 'selected' : ''}>${v}</option>`).join('')}</select>
     <select class="pv"><option value="chi-canh-nay" ${g.pham_vi !== 'thanh-luat' ? 'selected' : ''}>chỉ cảnh này</option><option value="thanh-luat" ${g.pham_vi === 'thanh-luat' ? 'selected' : ''}>thành luật</option></select>
     <button class="sua">Sửa lời</button><button class="xoa">Xoá</button></div></div>`);
@@ -132,7 +138,7 @@ function muc(g, ctx) {
     ta.onkeydown = e => { e.stopPropagation(); if (e.key === 'Escape') { ta.onblur = null; ctx.veLai(); } if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) ta.blur(); };
     ta.onblur = async () => { if (ta.value.trim() && ta.value !== g.loi) await suaGopy(g.id, {loi: ta.value.trim()}); ctx.veLai(); };
   };
-  c.querySelectorAll('.cmp img').forEach(i => i.onclick = () => xemTo(['TRƯỚC', g.file], ['SAU', g.anh_sau]));
+  c.querySelectorAll('.cmp img').forEach(i => i.onclick = () => xemTo(['TRƯỚC', truoc(g)], ['SAU', g.anh_sau]));
   return c;
 }
 
@@ -190,7 +196,7 @@ async function manKeHoach() {
   const badge = () => {
     md.querySelectorAll('.dem').forEach(x => x.remove());
     S.gopy.filter(g => g.man === 'ke-hoach' && g.file === u.file && loc(g)).forEach(g => {
-      const e = md.querySelector(`[data-d="${g.dong}"] .nut`); if (e) { const s = el(`<span class="dem">${(g.trang_thai || 'mo') === 'mo' ? 'góp ý' : TT[g.trang_thai]}</span>`); s.onclick = () => { S.sel = g.id; vePhai(); }; e.after(s); }
+      const e = md.querySelector(`[data-d="${g.dong}"] .nut`); if (e) { const s = el(`<span class="dem ${(g.trang_thai || 'mo') === 'mo' ? '' : 'sua'}">${(g.trang_thai || 'mo') === 'mo' ? 'góp ý' : TT[g.trang_thai]}</span>`); s.onclick = () => { S.sel = g.id; vePhai(); }; e.after(s); }
     });
   };
   const vePhai = () => {
@@ -215,13 +221,13 @@ async function manTam(MAN, API, DIRS) {
   if (!ds.length) { main.innerHTML = `<div class="giua"><div class="mo" style="padding:12px">Chưa có ảnh trong ${esc(S.cfg[DIRS].join(', '))}.</div></div>`; S.redraw = () => manTam(MAN, API, DIRS); return; }
   if (u.i < 0 || u.i >= ds.length) u.i = 0;
   const d = ds[u.i];
-  main.innerHTML = `<div class="trai dsanh"></div><div class="cot" style="flex:1;min-width:0"><div class="thanhtren"><button id="tr">&lt;</button><span>${u.i + 1}/${ds.length}</span><button id="sa">&gt;</button><span class="mo">${esc(d.path)}</span></div><div class="stage"><div class="khung"><img src="${furl(d.path)}"><div class="lop"></div></div></div></div><div class="phai"></div>`;
+  main.innerHTML = `<div class="trai dsanh"></div><div class="cot" style="flex:1;min-width:0"><div class="thanhtren"><button id="tr">&lt;</button><span>${u.i + 1}/${ds.length}</span><button id="sa">&gt;</button><span class="mo">${esc(d.path)}</span><span class="dasua"></span></div><div class="stage"><div class="khung"><img src="${furl(anhHien(MAN, d.path))}"><div class="lop"></div></div></div></div><div class="phai"></div>`;
   const trai = $('.trai');
   const veTrai = () => {
     trai.innerHTML = '';
     ds.forEach((x, i) => {
-      const n = S.gopy.filter(g => g.man === MAN && g.file === x.path && loc(g)).length;
-      const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(x.path)}"><span>${esc(x.name)}<br><small class="mo">${gio(x.mtime)}</small></span>${n ? `<i>${n}</i>` : ''}</div>`);
+      const tat = gyCua(MAN, x.path), n = tat.filter(loc).length;
+      const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(anhHien(MAN, x.path))}"><span>${esc(x.name)}<br><small class="mo">${gio(x.mtime)}</small></span>${n ? `<i class="${conMo(tat) ? '' : 'sua'}">${n}</i>` : ''}</div>`);
       o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); }; trai.append(o);
     });
   };
@@ -236,6 +242,9 @@ async function manTam(MAN, API, DIRS) {
   const ve = () => {
     const list = S.gopy.filter(g => g.man === MAN && g.file === d.path).sort((a, b) => a.luc < b.luc ? -1 : 1); list.forEach((g, i) => g._n = i + 1);
     veVung(lop, list.filter(loc), S.sel, id => { S.sel = id; ve(); });
+    const hien = anhHien(MAN, d.path); if (im.getAttribute('src') !== furl(hien)) im.src = furl(hien);
+    $('.dasua').textContent = hien !== d.path ? 'đang hiện ảnh ĐÃ SỬA' : '';
+    const c0 = trai.scrollTop; veTrai(); trai.scrollTop = c0;
     cotGopy(phai, {man: MAN, file: d.path, nhan: g => g.vung ? `vùng ${g.vung.x.toFixed(0)},${g.vung.y.toFixed(0)}` : 'cả ảnh', veLai: ve, moi: u.moi,
       huyMoi: () => { u.moi = null; xoaMoi(); ve(); }, daLuu: () => { u.moi = null; xoaMoi(); ve(); const c = trai.scrollTop; veTrai(); trai.scrollTop = c; }, onPick: ve});
   };

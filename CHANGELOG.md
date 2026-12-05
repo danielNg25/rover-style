@@ -4,6 +4,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-05
+
+- **Trang duyệt: góp ý đã sửa thì số xanh, tấm hiện ảnh đã sửa** (Daniel 05/12: "Duyệt P1205-01", phiếu P1205-01): số góp ý ở cột trái và nhãn trên kế hoạch còn góp ý mở thì vàng, sửa hết thì xanh; tấm có góp ý đã sửa hết thì ô nhỏ và ảnh lớn hiện ẢNH SAU mới nhất, thanh trên ghi "đang hiện ảnh ĐÃ SỬA"; lúc ghi góp ý ảnh hay đồ vật, máy chép ảnh vào `<tập>/duyet/truoc/<id>` (trường `anh_truoc`) để ô TRƯỚC còn đúng ảnh cũ khi ảnh bị dựng đè. File: `tools/trang-duyet/app.js`, `chay.py`, `app.css`. Hình không đổi; góp ý cũ giữ nguyên.
+
 ## 2026-12-04
 
 - **Trang duyệt: tấm mới lên đầu** (Daniel 04/12: "duyệt, và mình cũng đã góp ý rồi nhé", phiếu P1204-03): tab Ảnh phân cảnh, Đồ vật, Video sắp theo giờ sửa file, mới nhất lên đầu, dưới tên hiện ngày giờ sửa. File: `tools/trang-duyet/chay.py` (thêm `mtime`), `app.js`. Hình không đổi.

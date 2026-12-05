@@ -7,7 +7,7 @@ Tab Đồ vật đọc ảnh ở kenh/<kênh>/tap/<tập>/duyet/do-vat/ (tấm T
 Góp ý ghi vào kenh/<kênh>/tap/<tập>/duyet/gop-y.jsonl; lời duyệt vào duyet/loi-duyet.jsonl.
 Phiên dựng đọc góp ý: python3 chung/tools/trang-duyet/xem_gop_y.py --kenh <kênh> --tap <tập>
 """
-import argparse, json, mimetypes, os, re, sys, threading, time, urllib.parse, uuid
+import argparse, json, mimetypes, os, re, shutil, sys, threading, time, urllib.parse, uuid
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 
@@ -139,6 +139,19 @@ def make_gopy(d):
     return r
 
 
+def chup_truoc(r):
+    """Chụp lại ảnh đang bị góp ý (duyet/truoc/<id>.<đuôi>) để TRƯỚC còn nguyên khi ảnh bị dựng đè cùng tên (Daniel 05/12/2026)."""
+    if r.get("man") not in ("anh", "do"):
+        return
+    src = safe(r.get("file", ""))
+    if src is None or not src.is_file():
+        return
+    dst = CFG["tap"] / "duyet" / "truoc" / (r["id"] + src.suffix)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(src, dst)
+    r["anh_truoc"] = rel(dst)
+
+
 class H(BaseHTTPRequestHandler):
     server_version = "TrangDuyet/1"
 
@@ -257,6 +270,7 @@ class H(BaseHTTPRequestHandler):
             d = self.body()
             if path == "/api/gopy":
                 r = make_gopy(d)
+                chup_truoc(r)
                 with LOCK:
                     append_jsonl(CFG["gopy"], r)
                 return self.send_json(r, 201)
