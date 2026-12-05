@@ -9,6 +9,10 @@ async function api(path, opt) {
 }
 // tấm mới sửa lên đầu (Daniel 04/12/2026: "cái nào mới thì đem lên đầu để mình còn biết"; phiếu P1204-03)
 const moiTruoc = (a, b) => (b.mtime || 0) - (a.mtime || 0) || a.path.localeCompare(b.path, 'vi', {numeric: true});
+// chế độ sắp tấm (Daniel 05/12/2026: "xếp theo thứ tự mặc định theo thời gian trong video, hoặc theo thứ tự đã sửa lên trước")
+const theoVideo = (a, b) => a.path.localeCompare(b.path, 'vi', {numeric: true});
+const SAP = {video: 'Thứ tự trong video', moi: 'Mới sửa lên trước'};
+const sapHien = () => { try { return localStorage.getItem('trang-duyet-sap') === 'moi' ? 'moi' : 'video'; } catch (e) { return 'video'; } };
 const gio = t => { if (!t) return ''; const d = new Date(t * 1000), h = n => String(n).padStart(2, '0'); return `${h(d.getDate())}/${h(d.getMonth() + 1)} ${h(d.getHours())}:${h(d.getMinutes())}`; };
 function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
 
@@ -216,27 +220,29 @@ async function manKeHoach() {
 const manAnh = () => manTam('anh', '/api/anh', 'anh_dirs');
 const manDo = () => manTam('do', '/api/do', 'do_dirs');
 async function manTam(MAN, API, DIRS) {
-  const ds = (await api(API)).sort(moiTruoc); const u = S.ui[MAN] = S.ui[MAN] || {i: 0};
+  const sap = sapHien(); const ds = (await api(API)).sort(sap === 'moi' ? moiTruoc : theoVideo); const u = S.ui[MAN] = S.ui[MAN] || {i: 0};
   const main = $('#main'); S.resize = null; S.phim = null;
   if (!ds.length) { main.innerHTML = `<div class="giua"><div class="mo" style="padding:12px">Chưa có ảnh trong ${esc(S.cfg[DIRS].join(', '))}.</div></div>`; S.redraw = () => manTam(MAN, API, DIRS); return; }
+  if (u.path) { const j = ds.findIndex(x => x.path === u.path); if (j >= 0) u.i = j; }
   if (u.i < 0 || u.i >= ds.length) u.i = 0;
-  const d = ds[u.i];
-  main.innerHTML = `<div class="trai dsanh"></div><div class="cot" style="flex:1;min-width:0"><div class="thanhtren"><button id="tr">&lt;</button><span>${u.i + 1}/${ds.length}</span><button id="sa">&gt;</button><span class="mo">${esc(d.path)}</span><span class="dasua"></span></div><div class="stage"><div class="khung"><img src="${furl(anhHien(MAN, d.path))}"><div class="lop"></div></div></div></div><div class="phai"></div>`;
+  const d = ds[u.i]; u.path = d.path;
+  main.innerHTML = `<div class="trai dsanh"></div><div class="cot" style="flex:1;min-width:0"><div class="thanhtren"><button id="tr">&lt;</button><span>${u.i + 1}/${ds.length}</span><button id="sa">&gt;</button><select id="sap" title="Sắp tấm">${Object.entries(SAP).map(([k, t]) => `<option value="${k}"${k === sap ? ' selected' : ''}>${t}</option>`).join('')}</select><span class="mo">${esc(d.path)}</span><span class="dasua"></span></div><div class="stage"><div class="khung"><img src="${furl(anhHien(MAN, d.path))}"><div class="lop"></div></div></div></div><div class="phai"></div>`;
   const trai = $('.trai');
   const veTrai = () => {
     trai.innerHTML = '';
     ds.forEach((x, i) => {
       const tat = gyCua(MAN, x.path), n = tat.filter(loc).length;
       const o = el(`<div class="${i === u.i ? 'on' : ''}" title="${esc(x.path)}"><img loading="lazy" src="${furl(anhHien(MAN, x.path))}"><span>${esc(x.name)}<br><small class="mo">${gio(x.mtime)}</small></span>${n ? `<i class="${conMo(tat) ? '' : 'sua'}">${n}</i>` : ''}</div>`);
-      o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); }; trai.append(o);
+      o.onclick = () => { u.cuon = trai.scrollTop; u.i = i; u.path = x.path; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); }; trai.append(o);
     });
   };
   veTrai(); if (u.cuon != null) trai.scrollTop = u.cuon;
   const dangChon = trai.querySelector('.on'); if (dangChon) dangChon.scrollIntoView({block: 'nearest'});
   const st = $('.stage'), kh = $('.khung'), im = $('img', kh), lop = $('.lop'), phai = $('.phai');
   const doKich = () => fit(st, kh, im.naturalWidth, im.naturalHeight); im.onload = doKich; if (im.complete) doKich(); S.resize = doKich;
-  const di = k => { const j = u.i + k; if (j >= 0 && j < ds.length) { u.cuon = trai.scrollTop; u.i = j; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); } };
+  const di = k => { const j = u.i + k; if (j >= 0 && j < ds.length) { u.cuon = trai.scrollTop; u.i = j; u.path = ds[j].path; u.moi = null; S.sel = null; manTam(MAN, API, DIRS); } };
   $('#tr').onclick = () => di(-1); $('#sa').onclick = () => di(1);
+  $('#sap').onchange = e => { try { localStorage.setItem('trang-duyet-sap', e.target.value); } catch (x) {} u.cuon = null; manTam(MAN, API, DIRS); };
   S.phim = e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') di(-1); else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') di(1); };
   const xoaMoi = () => lop.querySelectorAll('.vung.moi').forEach(v => v.remove());
   const ve = () => {
