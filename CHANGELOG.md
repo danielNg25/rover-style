@@ -4,6 +4,12 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-06
+
+### Kho chung (Daniel 06/12: "cả A và B"; phiếu P1206-01: "Duyệt")
+
+- **Kho chung thêm 112 món của tập phim-tv/kyhuyen-1 (phiếu P1206-01).** Chỉ món đã lên hình trong tập: 95 khối dựng bằng code (B, FacetLathe, mỗi mảng một màu phẳng: đồ nội thất, phòng thí nghiệm, hầm, nhà Kolkata, phố đổ nát, đấu trường Sakaar, Hala, Wundagore, Westview, tàu Asgard, đồ dùng lại như Quinjet, Tesseract, Darkhold, gương khung đá), 11 món phẳng, 6 dải nền xa. Code ở 13 file mới `chung/src/lib3/kitKyhuyen<BốiCảnh>.tsx`; ảnh xem trước ở file mới `chung/src/catalog/khoKyhuyen1.tsx`, gộp vào PREVIEWS của `Catalog.tsx`; 112 mục trong `chung/assets/catalog.json`; ảnh món phẳng và dải xa ở `chung/public/kyhuyen-do/`. Món dính tường, trần (CuaSoRong3O, DenThaChupTron, BangTrangSoDo, CuaSoVuTru, DenDauSat) có tham số `tuong`/`troi`, mặc định tắt; NhaNgoiVaThapNhaTho tách thành NhaMaiNgoiVo và NhaThoVaThapNut; MaiTonCoTru đổi tên NhaMotTangMaiTon. Chỉ thêm, không sửa hàm có sẵn: dựng lại thì hình không đổi. Bản nháp và tấm xem trước: `kenh/phim-tv/tap/kyhuyen-1/kho-xin/`.
+
 ## 2026-12-05
 
 - **Trang duyệt: chọn cách sắp tấm** (Daniel 05/12: "Duyệt P1205-02", phiếu P1205-02): tab Ảnh phân cảnh và Đồ vật có ô chọn "Thứ tự trong video" (mặc định, theo lô, chương, số chỗ cắt) hoặc "Mới sửa lên trước"; trang nhớ lựa chọn, đổi cách sắp vẫn giữ tấm đang xem. File: `tools/trang-duyet/app.js`. Hình không đổi.

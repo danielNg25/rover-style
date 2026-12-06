@@ -6870,5 +6870,1125 @@
   "hop_voi": "xưởng dệt, kho",
   "goi": "<KhoiTien src=\"buffett-do/cuon-vai-nam-ngang.png\" w={0.95} ngang ar={210 / 609} pos={[x, 0, z]} />",
   "code": "src/lib3/khoiTuAnh.tsx"
+ },
+ {
+  "id": "tu-go-nau-hai-canh-nghieng-mot-canh-mo-ta-ao-tho-ra",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tủ quần áo gỗ nâu nghiêng",
+  "mo_ta": "Tủ quần áo gỗ nâu nghiêng, thân rỗng có một tầng giá và thanh treo áo, nóc nhô, bốn chân thấp; cánh trái đóng vênh, cánh phải bật mở, tà áo thò ra khe. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (căn hộ Sokovia (ch4)); component TuGoNghieng trong tập kyhuyen-1 (do-vat/can-ho-sokovia/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TuGoNghieng seed={11} />   (trong tập: CanHoSokovia.tsx: <group position={[-2.4, 0, -3.62]}><TuGoNghieng /></group>)",
+  "code": "src/lib3/kitKyhuyenCanHoSokovia.tsx"
+ },
+ {
+  "id": "ghe-go-gay-chan-lat-nghieng-vun-chan-tren-san",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế gỗ gãy lật nghiêng",
+  "mo_ta": "Ghế gỗ gãy lật nghiêng (mặt và tựa dính một khối, thấy mặt dưới), một chân gãy chĩa ngang, một chân rời nằm sàn, vài mảnh vụn. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (căn hộ Sokovia (ch4)); component GheGoDo trong tập kyhuyen-1 (do-vat/can-ho-sokovia/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GheGoDo seed={5} />   (trong tập: CanHoSokovia.tsx: <group position={[3.1, 0, -3.0]} scale={1.15}><GheGoDo /></group>)",
+  "code": "src/lib3/kitKyhuyenCanHoSokovia.tsx"
+ },
+ {
+  "id": "dong-gach-vua-vun-do-lan-giay-dan-tuong-soc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống gạch chữ nhật đổ xếp lộn xộn",
+  "mo_ta": "Đống gạch chữ nhật đổ xếp lộn xộn, mảng vữa nhọn, mặt trên sáng hơn mặt bên; tàn giấy dán tường sọc xanh hồng kẹt giữa. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (căn hộ Sokovia (ch4)); component DongGachVuaVun trong tập kyhuyen-1 (do-vat/can-ho-sokovia/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<DongGachVuaVun seed={7} />   (trong tập: CanHoSokovia.tsx: <group position={[-3.9, 0, -1.6]} scale={1.5}><DongGachVuaVun seed={7} /></group>)",
+  "code": "src/lib3/kitKyhuyenCanHoSokovia.tsx"
+ },
+ {
+  "id": "dong-van-go-cu-gay-gac-len-cuc-vua",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống ba tấm ván gỗ cũ gãy gác chéo lên cục vữa",
+  "mo_ta": "Đống ba tấm ván gỗ cũ gãy gác chéo lên cục vữa, một cục vữa và mảnh gạch vỡ, cây đinh gỉ nhô ở đầu ván. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (căn hộ Sokovia (ch4)); component VanRoi trong tập kyhuyen-1 (do-vat/can-ho-sokovia/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<VanRoi pos={[x, 0, z]} rotY={0.5} s={1} seed={7} />   (trong tập: CanHoSokovia.tsx: <VanRoi pos={[-1.4, 0, -2.6]} rotY={0.12} s={1.1} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenCanHoSokovia.tsx"
+ },
+ {
+  "id": "giuong-sat-chan-cao-tro-khung-dem-tran",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Giường sắt chân cao, đệm trần, tấm chăn xám phủ rủ xuống một bên",
+  "mo_ta": "Giường sắt chân cao, đệm trần, tấm chăn xám phủ rủ xuống một bên. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (căn hộ Sokovia (ch4)); component GiuongSatTroKhung trong tập kyhuyen-1 (do-vat/can-ho-sokovia/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GiuongSatTroKhung pos={[x, 0, z]} rotY={0} />   (trong tập: CanHoSokovia.tsx: <group position={[G[0], 0, G[2]]} scale={[1.45, 1.15, 1.3]}><GiuongSatTroKhung /></group>)",
+  "code": "src/lib3/kitKyhuyenCanHoSokovia.tsx"
+ },
+ {
+  "id": "cong-vom-trong-khoi-tuong-thep-xam-hai-canh-song-sat-ri",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cổng vòm trong khối tường thép xám",
+  "mo_ta": "Cổng vòm trong khối tường thép xám: hai cánh song sắt rỉ đinh tán, then ngang, bậc dốc cam trước cổng; tham số ang (độ mở), xich, so. Ảnh chụp hai cổng cạnh nhau. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component CongSatRi trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CongSatRi pos={[x, 0, z]} rotY={0} ang={0} seed={1} xich={true} so={'7'} />   (trong tập: DauTruongSakaar.tsx: {[0.42, -0.42].map((th, i) => { const {p, ry} = dv(th, RV - 0.12); return <group key={i} position={p} rotation={[0, ry, 0]} scale={0.5}><CongSatRi pos)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "rao-sat-thap-tam-chan-dinh-tan-giua-cot-vuong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Rào sắt thấp bốn tấm chắn đinh tán giữa cột vuông có mũ",
+  "mo_ta": "Rào sắt thấp bốn tấm chắn đinh tán giữa cột vuông có mũ, hai thanh ngang, một tấm vá rỉ, một tấm nghiêng, mảnh vải tím buộc. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component SkRaoChan trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<SkRaoChan pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: DauTruongSakaar.tsx: <SkRaoChan pos={[-7.5, 0, -9.5]} rotY={0.9} seed={5} />)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "dong-phe-lieu-tam-sat-gap-lop-banh-rang-ri",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống phế liệu",
+  "mo_ta": "Đống phế liệu: tấm sắt gập, hai tấm nhọn tím và rỉ, tấm xám đinh tán, hai lốp, bánh răng rỉ, thanh sắt cong, cọc gỗ gãy. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component SkDongPheLieu trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<SkDongPheLieu pos={[x, 0, z]} rotY={0} seed={8} />   (trong tập: DauTruongSakaar.tsx: <group scale={1.2}><SkDongPheLieu pos={[-5.6 / 1.2, 0, -2.4 / 1.2]} rotY={0.5} seed={8} /></group>)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "hai-thung-dau-sat-dung-sat-nhau-cam-ri-vang-nghe",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Hai thùng dầu sắt đứng sát nhau",
+  "mo_ta": "Hai thùng dầu sắt đứng sát nhau, một cam rỉ, một vàng nghệ có giọt dầu đen, vành gân ba đai, nắp có nút, giẻ tím vắt trên nắp. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component SkThungDau trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<SkThungDau pos={[x, 0, z]} rotY={0} />   (trong tập: DauTruongSakaar.tsx: <SkThungDau pos={[5.3, 0, -1.6]} rotY={-0.4} />)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "mep-san-da-nau-hong-chong-tam-sat-lop-banh-rang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Một mép sàn",
+  "mo_ta": "Một mép sàn: hai cụm đá nâu hồng, chồng tấm sắt dựa nhau, lốp đen nghiêng, bánh răng rỉ, ống rỉ dài, búi cỏ khô, sỏi rải. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component DaVunPheLieu trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<DaVunPheLieu pos={[x, 0, z]} rotY={0.5} seed={4} />   (trong tập: DauTruongSakaar.tsx: <DaVunPheLieu pos={[-7.0, 0, -6.4]} rotY={0.5} seed={4} />)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "cau-vom-phang-mot-hai-nhip-mat-cau-phang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cầu vòm phẳng một hoặc hai nhịp nối các tháp",
+  "mo_ta": "Cầu vòm phẳng một hoặc hai nhịp nối các tháp, mặt cầu phẳng; tham số span, arches, c (màu). Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component CauVom trong tập kyhuyen-1 (do-vat/hala/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<CauVom pos={[x, 0, z]} rotY={0} span={5} seed={3} arches={1} c={'#2c6e96'} />   (trong tập: Hala.tsx: return <group position={[A.x, y, A.z]} rotation={[0, Math.atan2(-dz, dx), 0]} scale={[k, k, k]}><CauVom span={nhip / k} seed={seed} arches={arches} c=)",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "tuong-da-thap-mat-tren-vat-doc-vach-luc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tường đá thấp cao khoảng 1,4 m",
+  "mo_ta": "Tường đá thấp cao khoảng 1,4 m, mặt trên vát dốc, mũ tường nhạt nhô ra, vạch lục dọc mũ, hai tấm ốp lệch, vệt ố; tham số L (dài). Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component HalaTuongThap trong tập kyhuyen-1 (do-vat/hala/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<HalaTuongThap pos={[x, 0, z]} rotY={0} L={4.2} seed={3} />   (trong tập: Hala.tsx: <HalaTuongThap pos={[-8.4, 0, -3.3]} L={4.2} seed={3} /><HalaTuongThap pos={[-12.7, 0, -3.3]} L={4.0} seed={7} /><HalaTuongThap pos={[-17.1, 0, -3.3]})",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "cot-den-tron-vien-tuong-dau-den-tron-trang-nga",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột đèn viễn tưởng",
+  "mo_ta": "Cột đèn viễn tưởng: đế tiện hai bậc, thân mảnh tối, một đai ngọc, cổ loe, đầu đèn tròn trắng ngà có vành ôm; tham số h. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component HalaCotDen trong tập kyhuyen-1 (do-vat/hala/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<HalaCotDen pos={[x, 0, z]} rotY={0} h={1.25} seed={2} />   (trong tập: Hala.tsx: {[[-7.7, 1.25, 2], [-7.0, 1.18, 4], [-6.3, 1.3, 6]].map(([x, h, s], i) => <HalaCotDen key={`l${i}`} pos={[x, 0, -1.7]} h={h} seed={s} />)})",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "cua-thep-tron-kieu-ket-sat-tay-quay-dinh-tan",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cửa thép tròn kiểu két sắt",
+  "mo_ta": "Cửa thép tròn kiểu két sắt: khung tường, cánh tròn dày đinh tán, tay quay, bản lề. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component CuaThepTron trong tập kyhuyen-1 (do-vat/ham-banner/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CuaThepTron pos={[x, 0, z]} rotY={0} />   (trong tập: HamBanner.tsx: {!vo ? <group position={[cx, 0, cz]} scale={0.8}><CuaThepTron /></group> : <>)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "ban-lam-viec-kim-loai-xam-phang-hien-dai",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn làm việc kim loại xám phẳng kiểu hiện đại, mặt bàn và hai chân hộp",
+  "mo_ta": "Bàn làm việc kim loại xám phẳng kiểu hiện đại, mặt bàn và hai chân hộp. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component BanLamViecKimLoai trong tập kyhuyen-1 (do-vat/ham-banner/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BanLamViecKimLoai pos={[x, 0, z]} rotY={0} />   (trong tập: HamBanner.tsx: <BanLamViecKimLoai pos={[bx, 0, bz]} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "man-hinh-theo-doi-nhip-tim-tren-chan-dung",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Màn hình theo dõi nhịp tim trên chân đứng, đường nhịp xanh trên nền tối",
+  "mo_ta": "Màn hình theo dõi nhịp tim trên chân đứng, đường nhịp xanh trên nền tối. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component ManHinhNhipTim trong tập kyhuyen-1 (do-vat/ham-banner/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<ManHinhNhipTim pos={[x, 0, z]} rotY={0} />   (trong tập: HamBanner.tsx: <group position={[bx - 0.55, bc, bz - 0.12]} rotation={[0, 0.28, 0]} scale={0.52}><ManHinhNhipTim /></group>)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "tu-sat-cao-hai-canh-khe-thoang-nhan-vang-dan-lech",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tủ sắt cao hai cánh xanh xám",
+  "mo_ta": "Tủ sắt cao hai cánh xanh xám: chân đế tối, hai cánh lõm khung gờ, năm khe thoáng mỗi cánh, tay nắm, ổ khoá, nhãn vàng dán lệch. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component HbTuKim trong tập kyhuyen-1 (do-vat/ham-banner/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<HbTuKim pos={[x, 0, z]} rotY={0} seed={4} />   (trong tập: HamBanner.tsx: <HbTuKim pos={[2.95, 0, -3.65]} rotY={-0.1} seed={4} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "hai-thung-xam-lon-chong-lech-hop-bia-cuon-bang-dinh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Hai thùng xám lớn chồng lệch",
+  "mo_ta": "Hai thùng xám lớn chồng lệch, một hộp bìa nhỏ trên cùng, cuộn băng dính vàng rơi cạnh chân. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component HbChongThung trong tập kyhuyen-1 (do-vat/ham-banner/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<HbChongThung pos={[x, 0, z]} rotY={0} />   (trong tập: HamBanner.tsx: <HbChongThung pos={[3.0, 0, -1.4]} rotY={0.2} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "ghe-dau-sat-mat-tron-dem-mong-bon-chan-vong-giang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế đẩu sắt mặt tròn đệm mỏng",
+  "mo_ta": "Ghế đẩu sắt mặt tròn đệm mỏng, bốn chân ống doãng, vòng giằng giữa, mũ cao su ở chân, mặt tróc sơn. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component HbGheDau trong tập kyhuyen-1 (do-vat/ham-banner/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<HbGheDau pos={[x, 0, z]} rotY={0} seed={6} />   (trong tập: HamBanner.tsx: <HbGheDau pos={[-2.0, 0, -2.5]} rotY={0.3} seed={6} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "may-quay-cu-tren-chan-ba-chan-tay-xoay",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Máy quay phim cũ trên chân ba chân, cần tay xoay",
+  "mo_ta": "Máy quay phim cũ trên chân ba chân, cần tay xoay. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component MayQuayChanBa trong tập kyhuyen-1 (do-vat/ham-banner/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<MayQuayChanBa pos={[x, 0, z]} rotY={0.5} s={1} seed={3} />   (trong tập: HamBanner.tsx: <MayQuayChanBa pos={[-2.75, 0, -2.1]} rotY={0.5} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "cuon-day-cap-dien-tren-khung-tang-quan-hai-ma",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn dây cáp điện trên khung",
+  "mo_ta": "Cuộn dây cáp điện trên khung: tang quấn dây (khối tiện), hai má, quai xách, đầu dây buông ra sàn. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (hầm của Banner (ch3)); component CuonDayCap trong tập kyhuyen-1 (do-vat/ham-banner/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<CuonDayCap pos={[x, 0, z]} rotY={0.5} s={1} seed={5} />   (trong tập: HamBanner.tsx: <CuonDayCap pos={[2.4, 0, -0.1]} rotY={-0.5} s={0.85} />)",
+  "code": "src/lib3/kitKyhuyenHamBanner.tsx"
+ },
+ {
+  "id": "nha-hai-tang-voi-bong-vang-va-xanh-ngoc-lo-gach",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà hai tầng vôi bong lộ gạch",
+  "mo_ta": "Nhà hai tầng vôi bong lộ gạch (hai nhà: vàng, xanh ngọc), cửa gỗ, cửa sổ chấn song, mái tôn chìa. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu nhà Kolkata (ch3)); component NhaVoiBong trong tập kyhuyen-1 (do-vat/kolkata/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaVoiBong pos={[x, 0, z]} rotY={0} />   (trong tập: Kolkata.tsx: <Xa p={[-17, 0, -28]} r={0.12} k={1.7}><NhaVoiBong /></Xa>)",
+  "code": "src/lib3/kitKyhuyenKolkata.tsx"
+ },
+ {
+  "id": "nha-mot-tang-vua-xanh-ngoc-bong-mai-ton-gi-hai-mai",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà một tầng tường vữa xanh ngọc bong lộ gạch bốn phía",
+  "mo_ta": "Nhà một tầng tường vữa xanh ngọc bong lộ gạch bốn phía, cửa gỗ, cửa sổ chấn song, mái tôn gỉ dốc hai mái chìa ra. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu nhà Kolkata (ch3)); component NhaMotTangMaiTon (tên cũ trong tập: MaiTonCoTru) trong tập kyhuyen-1 (do-vat/kolkata/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaMotTangMaiTon pos={[x, 0, z]} rotY={0} />   (trong tập: Kolkata.tsx: <Xa p={[-3, 0, -30]} r={-0.1} k={1.8}><NhaMotTangMaiTon /></Xa>)",
+  "code": "src/lib3/kitKyhuyenKolkata.tsx"
+ },
+ {
+  "id": "ghe-dau-go-mat-vuong-hai-van",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế đẩu gỗ mặt vuông hai ván",
+  "mo_ta": "Ghế đẩu gỗ mặt vuông hai ván. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu nhà Kolkata (ch3)); component KolGheDau trong tập kyhuyen-1 (do-vat/kolkata/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<KolGheDau pos={[x, 0, z]} rotY={0} seed={3} />   (trong tập: Kolkata.tsx: <KolGheDau pos={[gheX, 0, -1.0]} rotY={0.2} />)",
+  "code": "src/lib3/kitKyhuyenKolkata.tsx"
+ },
+ {
+  "id": "cum-chum-dat-nung-ba-co-xo-binh-nuoc-coc-thiec",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cụm đồ chân tường",
+  "mo_ta": "Cụm đồ chân tường: hai cốc thiếc, ba chum đất nung ba cỡ, xô, bình nước, cọng rơm; trải dọc theo x. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu nhà Kolkata (ch3)); component KolChumXoBinh trong tập kyhuyen-1 (do-vat/kolkata/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<KolChumXoBinh pos={[x, 0, z]} rotY={0} />   (trong tập: Kolkata.tsx: <KolChumXoBinh pos={[-7.4, 0, -2.6]} rotY={0.15} />)",
+  "code": "src/lib3/kitKyhuyenKolkata.tsx"
+ },
+ {
+  "id": "xe-dap-tho-cu-nhin-ngang-khung-nau-olive-bong-son",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Xe đạp thồ cũ nhìn ngang",
+  "mo_ta": "Xe đạp thồ cũ nhìn ngang: hai bánh dẹt có nan, khung nâu ô-liu bong sơn, ghi đông cong, yên đen, giá sau bọc vải, đèn, chân chống. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu nhà Kolkata (ch3)); component KolXeDap trong tập kyhuyen-1 (do-vat/kolkata/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<KolXeDap pos={[x, 0, z]} rotY={0} />   (trong tập: Kolkata.tsx: <KolXeDap pos={[7.4, 0, -2.4]} rotY={0.25} />)",
+  "code": "src/lib3/kitKyhuyenKolkata.tsx"
+ },
+ {
+  "id": "nha-be-tong-nhieu-tang-vo-mang-lo-gay-cua-so-deu",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà bê tông nhiều tầng vỡ mảng",
+  "mo_ta": "Nhà bê tông nhiều tầng vỡ mảng, hai mảng mái gãy lệch cao, lớp cửa sổ đều có vài ô mất, lỗ gãy là mảng tối phẳng. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phố đổ nát (ch3, ch4)); component NhaBeTongNhieuTang trong tập kyhuyen-1 (do-vat/pho-do-nat/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaBeTongNhieuTang pos={[x, 0, z]} rotY={-0.5} />   (trong tập: PhoDoNat.tsx: {trang === 'sokovia' && n.k === 'n' ? <NhaNgoiVaThapNhaTho rotY={n.r} /> : <NhaBeTongNhieuTang rotY={n.r} />})",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "nha-hai-tang-mai-ngoi-co-vo-mang-mai-va-tuong",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà ở hai tầng mái ngói cổ, mái và tường vỡ",
+  "mo_ta": "Nhà ở hai tầng mái ngói cổ, mái và tường vỡ từng mảng, cửa sổ ván bít hoặc rèm rách, ống khói gạch, đống vụn trước nhà. Khối dựng hoàn toàn bằng code (B, Da, mỗi mảng một màu phẳng, không ảnh gen). Tách từ NhaNgoiVaThapNhaTho (phố đổ nát, tập phim-tv/kyhuyen-1, ch3 ch4), cùng hình cùng màu; component NhaMaiNgoiVo. Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaMaiNgoiVo pos={[x, 0, z]} rotY={-0.45} />   (trong tập: NhaNgoiVaThapNhaTho là hai món này đứng cạnh nhau; PhoDoNat.tsx dựng <NhaNgoiVaThapNhaTho pos rotY={-0.45} />)",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "nha-tho-mai-ngoi-cua-vom-nhon-kem-thap-chuong-gay-chop",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà thờ mái ngói cửa vòm nhọn kèm tháp chuông gãy chóp",
+  "mo_ta": "Gian nhà thờ mái ngói (cửa chính vòm nhọn, hai cửa sổ vòm, một vỡ gần hết, ô tròn dưới hồi) kèm tháp chuông cao bên trái, chóp gạch gãy đỉnh, thanh sắt thò ra, mảng tường bong. Khối dựng hoàn toàn bằng code (B, Da, mỗi mảng một màu phẳng, không ảnh gen). Tách từ NhaNgoiVaThapNhaTho (phố đổ nát, tập phim-tv/kyhuyen-1, ch3 ch4), cùng hình cùng màu; component NhaThoVaThapNut. Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaThoVaThapNut pos={[x, 0, z]} rotY={-0.45} />   (trong tập: PhoDoNat.tsx dựng <NhaNgoiVaThapNhaTho pos rotY={-0.45} />, nhà ở nằm cách 7,6 m về bên trái)",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "mang-tuong-gay-can-sat-chia-bien-treo-mot-day-cot-den-cong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Khối nhà gãy nhiều mảng nhọn",
+  "mo_ta": "Khối nhà gãy nhiều mảng nhọn, cửa và ô cửa tối, cần sắt chìa ra treo biển gỗ HOTEL một dây (nghiêng), gạch vụn dưới chân, cột đèn cong bên cạnh. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phố đổ nát (ch3, ch4)); component BienHieuNghieng trong tập kyhuyen-1 (do-vat/pho-do-nat/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<BienHieuNghieng pos={[x, 0, z]} rotY={-0.62} />   (trong tập: PhoDoNat.tsx: <group position={[-5.6, 0, -12]} scale={0.8}><BienHieuNghieng rotY={-0.55} /></group>)",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "xe-con-lat-ngua-chay-xem-banh-chia-len",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Xe con lật ngửa, cháy xém, bánh chĩa lên",
+  "mo_ta": "Xe con lật ngửa, cháy xém, bánh chĩa lên. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phố đổ nát (ch3, ch4)); component XeLatChay2 trong tập kyhuyen-1 (do-vat/pho-do-nat/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<XeLatChay2 pos={[x, 0, z]} rotY={-0.5} s={1} />   (trong tập: PhoDoNat.tsx: <XeLatChay2 pos={PDN_MARKS.xe} rotY={-0.5} s={0.7} />)",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "dong-be-tong-gay-lan-coc-sat-nhon",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống bê tông gãy lẫn cọc sắt nhọn chĩa ra",
+  "mo_ta": "Đống bê tông gãy lẫn cọc sắt nhọn chĩa ra. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phố đổ nát (ch3, ch4)); component DongBeTongCocSat trong tập kyhuyen-1 (do-vat/pho-do-nat/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<DongBeTongCocSat pos={[x, 0, z]} rotY={-0.5} s={1} />   (trong tập: PhoDoNat.tsx: <DongBeTongCocSat pos={[-4.2, 0, -17]} rotY={0.4} s={0.55} />)",
+  "code": "src/lib3/kitKyhuyenPhoDoNat.tsx"
+ },
+ {
+  "id": "cua-so-rat-rong-chia-ba-o-khung-go-manh",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cửa sổ rất rộng chia ba ô không đều",
+  "mo_ta": "Cửa sổ rất rộng chia ba ô không đều, khung gỗ mảnh, bậu nhô, thanh ngang hai ô bên; cốc và sách trên bậu. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component CuaSoRong3O trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Mặc định chỉ còn cửa sổ (khung gỗ, kính ba ô, bậu, cốc và sách trên bậu); `tuong` bật mảng tường dày quanh lỗ, len chân và gờ trần, `troi` bật ô trời và mây sau kính.",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CuaSoRong3O pos={[x, 0, z]} rotY={0} seed={3} />   (tham số: tuong={true} bật phần tường, troi={true} bật ô trời và mây; mặc định tắt)   (trong tập: PhongKhachF4.tsx: <AnPhu idx={[6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}><CuaSoRong3O pos={[0, 0, WALL_Z]} seed={3} /></AnPhu>)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "ke-sach-thap-dung-san-hai-ngan-lech-sach-day-mau",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Kệ sách thấp đứng sàn",
+  "mo_ta": "Kệ sách thấp đứng sàn, chân đế lùi, hai ngăn chia lệch, một tầng giữa, sách nhiều màu đổ nghiêng, bát và khối gỗ trên mặt. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component KeSachThap trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<KeSachThap pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: PhongKhachF4.tsx: <KeSachThap pos={[-2.9, 0, WALL_Z + 0.4]} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "den-tha-chup-giay-tron-trang-quan-day-giay",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn thả chụp giấy tròn trắng quấn dải giấy",
+  "mo_ta": "Đèn thả chụp giấy tròn trắng quấn dải giấy, cổ nhỏ, thanh treo, đế trần. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component DenThaChupTron trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Mặc định chỉ còn đèn (đế gắn trần, thanh treo, chụp giấy, sao giấy); `tuong` bật tường sau và mảng trần để bám. Đèn cao 3,6 m tính từ sàn tới trần.",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<DenThaChupTron pos={[x, 0, z]} rotY={0} seed={5} />   (tham số: tuong={true} bật phần tường; mặc định tắt)   (trong tập: PhongKhachF4.tsx: <AnPhu idx={[0, 1, 2, 3]}><DenThaChupTron pos={[-0.15, 0.4, WALL_Z + 0.55]} seed={5} /></AnPhu>)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "ghe-banh-boc-nem-xanh-ngoc-chan-go-loe-goi-vang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế bành xanh ngọc chân mảnh",
+  "mo_ta": "Ghế bành xanh ngọc chân mảnh: thân vuông, hai tay ghế loe, lưng ngả sau, nệm rời, chân gỗ loe, gối vàng lệch. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component GheBanhXanhNgoc trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GheBanhXanhNgoc seed={3} />   (trong tập: PhongKhachF4.tsx: <group position={PKF4_MARKS.sue}><GheBanhXanhNgoc seed={3} /></group>)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "sofa-thap-ba-cho-xanh-ngoc-chan-go-loe-goi-gach-chan-gap",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Sofa thấp ba chỗ xanh ngọc",
+  "mo_ta": "Sofa thấp ba chỗ xanh ngọc: ba nệm ngồi, ba nệm lưng, hai tay ghế thấp, sáu chân gỗ loe, gối gạch, chăn gấp. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component SofaThapXanhNgoc trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<SofaThapXanhNgoc seed={5} />   (trong tập: PhongKhachF4.tsx: <group position={[1.9, 0, -1.4]}><SofaThapXanhNgoc seed={5} /></group>)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "ghe-cao-tre-em-go-nhat-tua-ba-thanh-khay-coc-do",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế cao trẻ em gỗ nhạt",
+  "mo_ta": "Ghế cao trẻ em gỗ nhạt: bốn chân loe, đệm kem, tựa ba thanh ngang, tay vịn, khay, thanh gác chân, cốc đỏ trên khay. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component GheCaoTreEm trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GheCaoTreEm seed={7} />   (trong tập: PhongKhachF4.tsx: <group position={PKF4_MARKS.franklin}><GheCaoTreEm seed={7} /></group>)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "ban-tron-nho-mat-tron-chan-mang-cao-0-56",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn tròn nhỏ cao 0,56 m, mặt bán kính 0,30 m",
+  "mo_ta": "Bàn tròn nhỏ cao 0,56 m, mặt bán kính 0,30 m. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component BanTronNho trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BanTronNho pos={[x, 0, z]} rotY={0} seed={3} />   (trong tập: PhongKhachF4.tsx: <BanTronNho pos={[3.5, 0, -1.7]} seed={3} />)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "den-dung-chup-giay-tron-de-tron-cao-1-84",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn đứng chụp giấy tròn bán kính 0,24 m ở y 1,6, đế tròn, cao 1,84 m",
+  "mo_ta": "Đèn đứng chụp giấy tròn bán kính 0,24 m ở y 1,6, đế tròn, cao 1,84 m. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng khách F4 (ch2)); component DenDungChupTron trong tập kyhuyen-1 (do-vat/phong-khach-f4/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<DenDungChupTron pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: PhongKhachF4.tsx: <DenDungChupTron pos={[3.9, 0, -2.3]} seed={5} />)",
+  "code": "src/lib3/kitKyhuyenPhongKhachF4.tsx"
+ },
+ {
+  "id": "bang-trang-khung-nhom-so-do-nguyen-tu-do-thi",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bảng trắng khung nhôm xám",
+  "mo_ta": "Bảng trắng khung nhôm xám, khay bút ba cây và cục lau, sơ đồ nguyên tử và đồ thị bằng mực. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component BangTrangSoDo trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Mặc định chỉ còn bảng treo (khung nhôm, mặt bảng, chữ, khay bút); `tuong` bật mảng tường dày, ổ điện và thùng các tông dựa chân tường. Bảng treo ở y 1,15 so với sàn.",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BangTrangSoDo pos={[x, 0, z]} rotY={0} seed={4} />   (tham số: tuong={true} bật phần tường; mặc định tắt)   (trong tập: PhongThiNghiem.tsx: <BangTrangSoDo pos={[2.3, 0, Z0 + 0.12]} seed={4} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "day-bon-tu-kim-loai-trang-khe-thong-gio-tu-he-canh",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bốn tủ kim loại trắng đứng sát nhau",
+  "mo_ta": "Bốn tủ kim loại trắng đứng sát nhau, đế xám, ba khe thông gió trên và dưới mỗi cánh, tay nắm cao thấp lệch; tủ thứ ba hé cánh thấy vạt áo blouse; nóc có thùng các tông. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component DayTuDoTrang trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<DayTuDoTrang pos={[x, 0, z]} rotY={0} seed={9} />   (trong tập: PhongThiNghiem.tsx: <DayTuDoTrang pos={[-3.25, 0, Z0 + 0.3]} seed={9} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "gia-may-do-xam-bon-chan-man-hinh-dao-dong-thanh-truot",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Tủ giá cao xám trên bốn chân",
+  "mo_ta": "Tủ giá cao xám trên bốn chân: lưới thông gió, màn hình xanh lá có chữ, đồng hồ tròn, màn dao động sóng xanh, hàng núm, ba thanh trượt. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component GiaMayDoXam trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GiaMayDoXam pos={[x, 0, z]} rotY={0} seed={6} />   (trong tập: PhongThiNghiem.tsx: <GiaMayDoXam pos={[4.0, 0, Z0 + 0.4]} seed={6} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "ban-kim-loai-lon-dai-2-1-chan-vuong-mat-xam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn kim loại lớn dài 2,1, sâu 0,8, cao 0,925 m",
+  "mo_ta": "Bàn kim loại lớn dài 2,1, sâu 0,8, cao 0,925 m. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component BanKimLoai trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BanKimLoai pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: PhongThiNghiem.tsx: <BanKimLoai pos={[bx, 0, bz]} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "kinh-lup-co-den-tay-don-de-tron-tren-ban",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Kính lúp có đèn",
+  "mo_ta": "Kính lúp có đèn: đế tròn, tay đòn hướng +x, mặt kính quay +z, cao 0,72 m. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component KinhLupCoDen trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<KinhLupCoDen pos={[x, 0, z]} rotY={0} seed={11} />   (trong tập: PhongThiNghiem.tsx: <KinhLupCoDen pos={[bx - 0.6, top, bz - 0.12]} seed={11} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "khay-linh-kien-dien-tu-va-binh-thuy-tinh-tren-ban",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Khay rộng 1,0 sâu 0,5 có linh kiện điện tử và bình thuỷ tinh",
+  "mo_ta": "Khay rộng 1,0 sâu 0,5 có linh kiện điện tử và bình thuỷ tinh. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component LinhKienBinh trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<LinhKienBinh pos={[x, 0, z]} rotY={0} seed={13} />   (trong tập: PhongThiNghiem.tsx: <LinhKienBinh pos={[bx + 0.45, top, bz + 0.02]} seed={13} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "ban-mo-tren-tru-va-den-mo-treo-tran-dai-1-9",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn mổ dài 1,9 cao 0,95 trên trụ",
+  "mo_ta": "Bàn mổ dài 1,9 cao 0,95 trên trụ; đèn mổ treo từ tấm trần y 2,5, đầu đèn cao 1,76. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component BanMo trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BanMo pos={[x, 0, z]} rotY={0} seed={9} />   (trong tập: PhongThiNghiem.tsx: <BanMo pos={PTN_MARKS.banMo} seed={9} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "ghe-dau-kim-loai-dem-tron-cao-0-63",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế đẩu kim loại đệm tròn bán kính 0,195 cao 0,63",
+  "mo_ta": "Ghế đẩu kim loại đệm tròn bán kính 0,195 cao 0,63. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component GheDauKimLoai trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo4.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GheDauKimLoai pos={[x, 0, z]} rotY={0} seed={4} />   (trong tập: PhongThiNghiem.tsx: <GheDauKimLoai pos={[1.9, 0, -0.9]} rotY={0.3} seed={4} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "xe-day-dung-cu-hai-tang-tay-day-dai-0-86",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Xe đẩy dụng cụ hai tầng, dài 0,86, sâu 0,46, tay đẩy cao 1,0",
+  "mo_ta": "Xe đẩy dụng cụ hai tầng, dài 0,86, sâu 0,46, tay đẩy cao 1,0. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component XeDayDungCu trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo4.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<XeDayDungCu pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: PhongThiNghiem.tsx: {xe ? <XeDayDungCu pos={[-2.9, 0, -0.9]} seed={7} /> : null})",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "thung-cac-tong-mo-nap-kem-cuon-day-den",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Thùng các tông mở nắp 0,62 x 0,44 cao 0,34, cuộn dây đen bên phải",
+  "mo_ta": "Thùng các tông mở nắp 0,62 x 0,44 cao 0,34, cuộn dây đen bên phải. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component ThungCatTong trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo4.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<ThungCatTong pos={[x, 0, z]} rotY={0} seed={9} />   (trong tập: PhongThiNghiem.tsx: <ThungCatTong pos={[2.5, 0, -0.55]} seed={9} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "cuon-cap-tren-ban-phong-thi-nghiem",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cuộn cáp dùng trong phòng thí nghiệm",
+  "mo_ta": "Cuộn cáp dùng trong phòng thí nghiệm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component PtnCuonCap trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo5.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<PtnCuonCap pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: PhongThiNghiem.tsx: <PtnCuonCap pos={[3.5, 0, -0.35]} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "cua-so-vom-nhon-khung-vang-dong-nhin-ra-vu-tru",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cửa sổ vòm nhọn khung vàng đồng khắc hoa văn",
+  "mo_ta": "Cửa sổ vòm nhọn khung vàng đồng khắc hoa văn, sau kính là vũ trụ đen xanh có sao và cạnh hành tinh. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component CuaSoVuTru trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Mặc định chỉ còn ô cửa (vũ trụ, hành tinh, sao, khung vàng đồng hai lớp, nan, bậu); `tuong` bật mảng tường thép khoét lỗ, tấm thép chồng, vá hàn, vết cháy, chân tường.",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CuaSoVuTru pos={[x, 0, z]} rotY={0.5} />   (tham số: tuong={true} bật phần tường; mặc định tắt)   (trong tập: TauAsgard.tsx: <group position={[0, DAIS, WALL_Z + 0.18]} scale={1.04}><CuaSoVuTru pos={[0, 0, 0]} rotY={0} /><Troi /></group>)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "manh-tuong-thep-sap-lo-vo-lo-hai-dam-i-xoan",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Mảng tường thép dày đinh tán",
+  "mo_ta": "Mảng tường thép dày đinh tán, đỉnh gãy bậc, lỗ vỡ giữa mép nhọn lộ tường sau tối và hai dầm chữ I xoắn, vành cháy sẫm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component TaTuongSap trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TaTuongSap pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: TauAsgard.tsx: <group position={[-4.75, DAIS, WALL_Z + 0.5]} scale={0.8}><TaTuongSap pos={[0, 0, 0]} rotY={0} seed={7} /></group>)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "ban-dieu-khien-mat-nghieng-vo-nua-man-hinh-den-ho-phach",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bàn điều khiển mặt nghiêng",
+  "mo_ta": "Bàn điều khiển mặt nghiêng: nửa phải vỡ lộ ruột và dây, nửa trái còn màn tối chữ hổ phách, màn xanh nứt, hàng nút, núm, công tắc, đèn hổ phách. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component TaBanDieuKhien trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TaBanDieuKhien pos={[x, 0, z]} rotY={0} seed={11} />   (trong tập: TauAsgard.tsx: <group position={[4.6, 0, WALL_Z + 0.9]} scale={0.85}><TaBanDieuKhien pos={[0, 0, 0]} rotY={0} seed={11} /></group>)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "thung-kim-loai-do-nam-nghieng-nap-van-ong-roi-ra",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Thùng kim loại nằm nghiêng mặt mở ra trước",
+  "mo_ta": "Thùng kim loại nằm nghiêng mặt mở ra trước, khung đồng bốn góc, nẹp chéo, quai đồng, một góc móp; nắp văng, ba ống rơi, gói vuông. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component TaThungDo trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TaThungDo pos={[x, 0, z]} rotY={0} seed={13} />   (trong tập: TauAsgard.tsx: <group position={[5.7, 0, WALL_Z + 1.5]} scale={0.8}><TaThungDo pos={[0, 0, 0]} rotY={-0.08} seed={13} /></group>)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "manh-san-vo-mep-nhon-hai-dam-dong-gap-khuc-dinh-tan-roi",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Ba mảnh sàn mép vỡ nhọn (một mảnh tựa lên mảnh kia)",
+  "mo_ta": "Ba mảnh sàn mép vỡ nhọn (một mảnh tựa lên mảnh kia), hai dầm đồng gấp khúc vắt qua, vệt cháy, đinh tán rơi. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component SanVoDamXoan trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<SanVoDamXoan pos={[x, 0, z]} rotY={0.5} s={1} seed={7} />   (trong tập: TauAsgard.tsx: <SanVoDamXoan pos={[-3.4, 0, 2.7]} rotY={0.1} s={1.0} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "guong-lon-khung-dong-tren-be-da-co-thanh-chong-sau-lung",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Gương lớn khung đồng đứng trên bệ đá, thanh chống sau lưng",
+  "mo_ta": "Gương lớn khung đồng đứng trên bệ đá, thanh chống sau lưng; tham số vo=true: kính vỡ ba mảnh lộ nền tối, mảnh rơi dưới chân. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component GuongDong trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GuongDong pos={[x, 0, z]} rotY={0} vo={false} />   (trong tập: ThanDienNewYork.tsx: <group position={[0, 0, gz]} scale={GS}><GuongDong vo={vo} /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "cot-da-tron-to-chan-vat-hai-bac-ba-dai-dong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cột đá tròn to",
+  "mo_ta": "Cột đá tròn to: chân vát hai bậc, thân ba đoạn đá ghép, ba đai đồng, đầu cột loe có phiến vuông. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component CotDaDai trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<CotDaDai pos={[x, 0, z]} rotY={0} />   (trong tập: ThanDienNewYork.tsx: {[-4.5, -2.25, 2.25, 4.5].map((x, i) => <group key={x} position={[x, 0, i === 0 ? -3.5 : -3.3]} scale={0.85}><CotDaDai rotY={i * 0.7} /></group>)})",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "den-dau-sat-chau-loe-gan-tuong-ngon-lua-vang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn dầu chấu sắt loe gắn tường, ngọn lửa vàng",
+  "mo_ta": "Đèn dầu đầu sắt gắn tường: giá sắt đen, các chấu loe ôm ngọn lửa vàng có quầng sáng nhỏ. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York, ch1) trên một đoạn tường đá hầm; component DenDauSat trong kitKyhuyenThanDien.tsx. Mặc định chỉ còn đèn (đèn ở y 1,2 so với sàn, treo vào tường bất kỳ); tham số `tuong={true}` dựng thêm đoạn tường đá hầm ba hàng đá khối và đá vụn chân tường. Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "hầm đá, hành lang tối, thánh điện, mọi bức tường cần một ngọn đèn dầu",
+  "goi": "<DenDauSat pos={[x, 0, z]} rotY={0} />   (tham số: tuong={true} bật phần tường; mặc định tắt)   (trong tập: ThanDienNewYork.tsx: <group position={[x, 0.1, WALL_Z + 0.4]} scale={1.2}><DenDauSat /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "cau-thang-da-xay-sau-bac-mon-lom-reu-chan-nen-chay-do",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Sáu bậc đá xây",
+  "mo_ta": "Sáu bậc đá xây, bậc lên về phía -x; mạch ngang đứng lệch, bậc mòn lõm, góc mẻ, rêu chân, mẩu nến cháy dở trên bậc ba, đá vụn. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component TdCauThangDa trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<TdCauThangDa pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: ThanDienNewYork.tsx: <group position={[-3.0, 0, -2.2]} scale={1.45}><TdCauThangDa /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "ghe-dai-go-thap-hai-chan-tam-van-khoet-chu-u",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Ghế dài thấp",
+  "mo_ta": "Ghế dài thấp: mặt ván dày hai tấm ghép, hai chân tấm ván khoét chữ U, thanh giằng dọc, mép sờn, mảnh vải gấp vắt trên mặt. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component TdGheDaiGo trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TdGheDaiGo pos={[x, 0, z]} rotY={0} seed={8} />   (trong tập: ThanDienNewYork.tsx: <group position={[2.9, 0, -2.2]} scale={1.3}><TdGheDaiGo /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "hai-thung-go-khung-neo-cheo-chong-lech-nap-ho-mot-van",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Hai thùng gỗ khung nẹp chéo chồng lệch (thùng trên nhỏ xoay lệch)",
+  "mo_ta": "Hai thùng gỗ khung nẹp chéo chồng lệch (thùng trên nhỏ xoay lệch), thùng dưới có chữ sơn tối, nắp hở một ván, ván long, rơm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component TdThungGo trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TdThungGo pos={[x, 0, z]} rotY={0} />   (trong tập: ThanDienNewYork.tsx: <group position={[4.4, 0, -2.7]} scale={1.15}><TdThungGo /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "chong-sach-da-bia-da-nhieu-quyen-nghieng-nam",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Chồng sách bìa da nhiều quyển đổ nghiêng, nằm",
+  "mo_ta": "Chồng sách bìa da nhiều quyển đổ nghiêng, nằm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component ChongSachDa trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<ChongSachDa pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: ThanDienNewYork.tsx: <Gan x={-4.2} z={-0.9} zMoi={2.6} ry={0.25}><ChongSachDa seed={9} /></Gan>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "den-long-sat-xach-tay-dat-nen-kinh-sang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Đèn lồng sắt xách tay đặt nền, kính sáng",
+  "mo_ta": "Đèn lồng sắt xách tay đặt nền, kính sáng. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component DenLongSat trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<DenLongSat pos={[x, 0, z]} rotY={0} seed={3} />   (trong tập: ThanDienNewYork.tsx: {denDat ? <Gan x={-2.7} z={0.5} zMoi={3.4} s={1.2}><DenLongSat /></Gan> : null})",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "cau-thang-lon-hai-nhanh-chieu-nghi-sat-tuong-lan-can",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cầu thang lớn",
+  "mo_ta": "Cầu thang lớn: nhánh giữa chín bậc lên chiếu nghỉ sát tường, hai nhánh bên đi ra hai phía lên lan can tầng trên. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component CauThangHaiNhanh trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo4.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<CauThangHaiNhanh pos={[x, 0, z]} rotY={-0.5} s={1} seed={7} />   (trong tập: ThanDienNewYork.tsx: <group position={[0, 0, -2.21]}><CauThangHaiNhanh s={0.65} rotY={0} /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "nha-go-hai-tang-son-mau-phan-mai-doc-ong-khoi-gach",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Nhà gỗ hai tầng sơn màu nhạt",
+  "mo_ta": "Nhà gỗ hai tầng sơn màu nhạt, mái dốc, ống khói gạch; tham số v chọn màu (vang, ...), seed. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thị trấn Westview (ch4)); component NhaGoHaiTang trong tập kyhuyen-1 (do-vat/westview/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<NhaGoHaiTang pos={[x, 0, z]} rotY={0} v={'vang'} seed={5} />   (trong tập: Westview.tsx: <group position={[-15.5, 0, -26]} scale={0.8}><NhaGoHaiTang v=\"kem\" seed={7} rotY={0.1} /></group>)",
+  "code": "src/lib3/kitKyhuyenWestview.tsx"
+ },
+ {
+  "id": "hang-rao-trang-coc-nhon-thang-ngoai-o",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Hàng rào trắng thấp, cọc nhọn, thẳng, kiểu ngoại ô",
+  "mo_ta": "Hàng rào trắng thấp, cọc nhọn, thẳng, kiểu ngoại ô. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thị trấn Westview (ch4)); component HangRaoTrang trong tập kyhuyen-1 (do-vat/westview/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<HangRaoTrang pos={[x, 0, z]} rotY={0} seed={3} />   (trong tập: Westview.tsx: <HangRaoTrang pos={[-9.6, 0, -2.85]} seed={5} /><HangRaoTrang pos={[5.2, 0, -3.1]} rotY={-0.12} seed={8} />)",
+  "code": "src/lib3/kitKyhuyenWestview.tsx"
+ },
+ {
+  "id": "hop-thu-nap-cong-do-gach-tren-cot-go-kem-la-thu-co",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Hộp thư nắp cong đỏ gạch trên cột gỗ vuông kem",
+  "mo_ta": "Hộp thư nắp cong đỏ gạch trên cột gỗ vuông kem, hơi nghiêng, cánh cờ đỏ dựng, lá thư thò ra, bảng số trắng, bậu đá, búi cỏ chân; tham số co. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thị trấn Westview (ch4)); component WvHopThu trong tập kyhuyen-1 (do-vat/westview/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<WvHopThu pos={[x, 0, z]} rotY={0} seed={4} co={true} />   (trong tập: Westview.tsx: <group position={[-6.2, 0, -1.9]} scale={1.3}><WvHopThu rotY={0.15} seed={4} /></group>)",
+  "code": "src/lib3/kitKyhuyenWestview.tsx"
+ },
+ {
+  "id": "cua-den-khoet-vao-chan-nui-hai-tru-vuong-xa-chu-o-toi",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cửa đền khoét vào núi",
+  "mo_ta": "Cửa đền khoét vào núi: hai trụ vuông, xà chạm băng, ô cửa tối lồng hai lớp khung. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component CuaDenKhoetNui trong tập kyhuyen-1 (do-vat/wundagore/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CuaDenKhoetNui pos={[x, 0, z]} rotY={0} seed={4} />   (trong tập: Wundagore.tsx: <group position={[0, TOP, -9.4]} scale={0.55}><CuaDenKhoetNui seed={4} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "day-bac-da-rong-hai-thanh-bac-9-bac",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Dãy bậc đá rộng 4,8 m chín bậc có hai thành bậc",
+  "mo_ta": "Dãy bậc đá rộng 4,8 m chín bậc có hai thành bậc; tham số n (số bậc), W (rộng). Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component DayBacDa trong tập kyhuyen-1 (do-vat/wundagore/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<DayBacDa pos={[x, 0, z]} rotY={0} seed={6} n={9} W={4.8} />   (trong tập: Wundagore.tsx: <group position={[0, 0, -6.1]} scale={BAC_S}><DayBacDa seed={6} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "tuong-da-nguoi-trum-mu-chong-kiem-tren-be-vuong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tượng đá người trùm mũ chống kiếm trên bệ vuông",
+  "mo_ta": "Tượng đá người trùm mũ chống kiếm trên bệ vuông; tham số s. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component TuongDaTrumMu trong tập kyhuyen-1 (do-vat/wundagore/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<TuongDaTrumMu pos={[x, 0, z]} rotY={0} seed={8} s={1} />   (trong tập: Wundagore.tsx: <group position={[2.5, TOP, -8.5]}><TuongDaTrumMu seed={12} s={0.72} rotY={-0.12} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "day-cot-da-tron-nhieu-dot-co-xa-ngang-de-vuong",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Dãy cột đá tròn nhiều đốt có xà ngang, đầu cột và đế",
+  "mo_ta": "Dãy cột đá tròn nhiều đốt có xà ngang, đầu cột và đế. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component WdgDayCot trong tập kyhuyen-1 (do-vat/wundagore/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<WdgDayCot pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: Wundagore.tsx: <group position={[-7.6, TOP, -9.9]} scale={1.1}><WdgDayCot seed={7} rotY={0.04} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "hai-vom-cuon-da-do-mot-vom-con-mot-vom-sap",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Hai vòm cuốn đá đổ",
+  "mo_ta": "Hai vòm cuốn đá đổ. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component WdgHaiVomDo trong tập kyhuyen-1 (do-vat/wundagore/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<WdgHaiVomDo pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: Wundagore.tsx: <group position={[-3.7, TOP, -11.0]} scale={0.8}><WdgHaiVomDo seed={5} rotY={0.1} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "khoi-da-vuong-chay-bang-rang-cua-cam-ben-trai",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Khối đá vuông có dải chạm băng răng cưa",
+  "mo_ta": "Khối đá vuông có dải chạm băng răng cưa. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component WdgKhoiDaBangRang trong tập kyhuyen-1 (do-vat/wundagore/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<WdgKhoiDaBangRang pos={[x, 0, z]} rotY={0} seed={3} />   (trong tập: Wundagore.tsx: const CanTrai: React.FC = () => <group position={[-4.5, 0, 1.2]} scale={1.5}><WdgKhoiDaBangRang seed={3} rotY={0.25} /></group>;)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "dong-nam-khoi-da-tua-nhau-xam-tim-mot-mang-toi-phang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Năm khối đá tựa nhau",
+  "mo_ta": "Năm khối đá tựa nhau (hai nằm đáy, một tảng cao nghiêng, một gối lên, một thấp phía trước) xám tím, mỗi khối đa giác 4–6 cạnh. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component DongDaDo trong tập kyhuyen-1 (do-vat/wundagore/kitDoDa1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<DongDaDo pos={[x, 0, z]} rotY={0} seed={11} />   (trong tập: Wundagore.tsx: <group position={[-5.6, 0, -6.6]} scale={0.22}><DongDaDo rotY={0.7} seed={3} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "tang-da-tron-bo-chan-rong-vai-phinh-dinh-cat-doc",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Một khối tiện bo tròn",
+  "mo_ta": "Một khối tiện bo tròn, chân rộng, vai phình, đỉnh cắt dốc, ba dải tông tối vừa sáng; một tảng nhỏ bong ra nằm cạnh. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component TangDaTron trong tập kyhuyen-1 (do-vat/wundagore/kitDoDa1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<TangDaTron pos={[x, 0, z]} rotY={0} s={1} />   (trong tập: Wundagore.tsx: <group position={[1.4, 4.0, -6.0]}><TangDaTron rotY={0.7} s={0.55} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "mom-da-vai-vuong-mat-tren-phang-rong-bac-thap-chan-trai",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Mỏm đá thân vuông đáy rộng",
+  "mo_ta": "Mỏm đá thân vuông đáy rộng, mặt trên phẳng rộng cho người đứng, vai bo, bậc thấp chân trái, đoạn cột nằm dưới chân. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component MomDaVaiVuong trong tập kyhuyen-1 (do-vat/wundagore/kitDoDa1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<MomDaVaiVuong pos={[x, 0, z]} rotY={0} />   (trong tập: Wundagore.tsx: {trang === 'doom' ? <group position={[WDG_MARKS.doom[0], 0, WDG_MARKS.doom[2]]} scale={MOM_S}><MomDaVaiVuong rotY={-0.3} /></group> : null})",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "cot-da-co-gay-ngoai-troi-dung-va-nam",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cột đá cổ gãy",
+  "mo_ta": "Cột đá cổ gãy: một cột đứng cụt, đoạn nằm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (khu đền Wundagore (ch4, ch7)); component WdgCotDaGay trong tập kyhuyen-1 (do-vat/wundagore/kitDoDa2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<WdgCotDaGay pos={[x, 0, z]} rotY={0} seed={4} />   (trong tập: Wundagore.tsx: <group position={[-5.55, TOP, -9.0]} scale={1.3}><WdgCotDaGay seed={4} rotY={0.3} /></group>)",
+  "code": "src/lib3/kitKyhuyenWundagore.tsx"
+ },
+ {
+  "id": "may-bay-phan-luc-thu-nghiem-nhin-ngang-buong-lai-ho",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Phản lực cơ thử nghiệm kiểu Không quân Mỹ nhìn ngang",
+  "mo_ta": "Phản lực cơ thử nghiệm kiểu Không quân Mỹ nhìn ngang, mũi +x, thân FacetLathe dài 6,8 m, buồng lái hở. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component MayBayThu trong tập kyhuyen-1 (do-vat/dung-lai/DoC6.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<MayBayThu p={[x, 0, z]} s={1} />   (trong tập: C6BangPhanCanh.tsx: <MayBayThu p={[0, 0, 0]} />)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "trang-vanh-kem-co-hanh-tinh-vanh-lon-hai-ho-sau",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Hành tinh/mặt trăng kem to có vành nghiêng và các hố sâu, giấy cắt",
+  "mo_ta": "Hành tinh/mặt trăng kem to có vành nghiêng và các hố sâu, giấy cắt. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtd-1.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/trang-vanh-kem-co-hanh-tinh-vanh-lon-hai-ho-sau.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar (ch3), trời, w=19 ở z -100",
+  "goi": "<Pic2D src=\"kyhuyen-do/trang-vanh-kem-co-hanh-tinh-vanh-lon-hai-ho-sau.png\" w={19} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "trang-tron-kem-nhieu-ho-nho-vua",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Mặt trăng tròn kem cỡ vừa, vài hố tròn nhỏ",
+  "mo_ta": "Mặt trăng tròn kem cỡ vừa, vài hố tròn nhỏ. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtd-2.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/trang-tron-kem-nhieu-ho-nho-vua.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar (ch3), w=7 ở z -96",
+  "goi": "<Pic2D src=\"kyhuyen-do/trang-tron-kem-nhieu-ho-nho-vua.png\" w={7} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "trang-tron-kem-nho-nhieu-ho-li-ti",
+  "nhom": "thien-nhien",
+  "kenh": "chung",
+  "ten": "Mặt trăng tròn kem nhỏ, nhiều hố li ti",
+  "mo_ta": "Mặt trăng tròn kem nhỏ, nhiều hố li ti. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtd-3.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/trang-tron-kem-nho-nhieu-ho-li-ti.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar (ch3), w=4,4 ở z -92",
+  "goi": "<Pic2D src=\"kyhuyen-do/trang-tron-kem-nho-nhieu-ho-li-ti.png\" w={4.4} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thap-phe-lieu-cao-thung-dau-banh-rang-tam-sat-mau-sac-so-1",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp rác kim loại cao xếp từ tấm sắt xanh vàng tím",
+  "mo_ta": "Tháp rác kim loại cao xếp từ tấm sắt xanh vàng tím, thùng dầu trên đỉnh, bánh răng. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-2.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/thap-phe-lieu-cao-thung-dau-banh-rang-tam-sat-mau-sac-so-1.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=8 ở (-14,5; -36)",
+  "goi": "<Pic2D src=\"kyhuyen-do/thap-phe-lieu-cao-thung-dau-banh-rang-tam-sat-mau-sac-so-1.png\" w={8} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thap-phe-lieu-thap-xanh-cam-thung-vang-banh-rang-tim",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp rác nhỏ hơn",
+  "mo_ta": "Tháp rác nhỏ hơn: tấm xanh, cam, thùng cam trên đỉnh, thùng vàng dưới. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-3.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/thap-phe-lieu-thap-xanh-cam-thung-vang-banh-rang-tim.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=6,6 ở (-7; -44)",
+  "goi": "<Pic2D src=\"kyhuyen-do/thap-phe-lieu-thap-xanh-cam-thung-vang-banh-rang-tim.png\" w={6.6} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thap-phe-lieu-thap-xanh-vang-thung-tim-tren-dinh",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp rác tấm xanh vàng tím chồng chéo, thùng tím trên đỉnh, bánh răng cam",
+  "mo_ta": "Tháp rác tấm xanh vàng tím chồng chéo, thùng tím trên đỉnh, bánh răng cam. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-4.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/thap-phe-lieu-thap-xanh-vang-thung-tim-tren-dinh.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=8,6 ở (-1; -56)",
+  "goi": "<Pic2D src=\"kyhuyen-do/thap-phe-lieu-thap-xanh-vang-thung-tim-tren-dinh.png\" w={8.6} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-phe-lieu-co-can-cau-gi-thung-xanh-banh-rang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống phế liệu có cần cẩu rỉ vươn lên, thùng xanh, bánh răng tím, tấm vàng",
+  "mo_ta": "Đống phế liệu có cần cẩu rỉ vươn lên, thùng xanh, bánh răng tím, tấm vàng. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-5.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/dong-phe-lieu-co-can-cau-gi-thung-xanh-banh-rang.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=10,5 ở (7; -50)",
+  "goi": "<Pic2D src=\"kyhuyen-do/dong-phe-lieu-co-can-cau-gi-thung-xanh-banh-rang.png\" w={10.5} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dong-phe-lieu-thap-co-xanh-tam-sat-vang-tim",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Đống phế liệu thấp có cọc cờ xanh nhạt, thùng tím, tấm cam",
+  "mo_ta": "Đống phế liệu thấp có cọc cờ xanh nhạt, thùng tím, tấm cam. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-6.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/dong-phe-lieu-thap-co-xanh-tam-sat-vang-tim.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=8,2 ở (12,5; -40)",
+  "goi": "<Pic2D src=\"kyhuyen-do/dong-phe-lieu-thap-co-xanh-tam-sat-vang-tim.png\" w={8.2} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "thap-phe-lieu-thung-xanh-banh-rang-cam-tam-vang-tim",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tháp rác thùng xanh, bánh răng, tấm vàng xanh tím chồng",
+  "mo_ta": "Tháp rác thùng xanh, bánh răng, tấm vàng xanh tím chồng. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-7.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/thap-phe-lieu-thung-xanh-banh-rang-cam-tam-vang-tim.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar, w=7,8 ở (18; -34)",
+  "goi": "<Pic2D src=\"kyhuyen-do/thap-phe-lieu-thung-xanh-banh-rang-cam-tam-vang-tim.png\" w={7.8} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "co-do-sam-rach-doi-vien-vang-cot-go-nam-sau-nghieng",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Cờ đỏ sậm viền vàng rách làm đôi ở giữa, cột gỗ ở mép trái",
+  "mo_ta": "Cờ đỏ sậm viền vàng rách làm đôi ở giữa, cột gỗ ở mép trái. Hình phẳng cắt từ tranh gen Flow (kyhuyen/tau-asgard/ta-12.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/co-do-sam-rach-doi-vien-vang-cot-go-nam-sau-nghieng.png (đã khử viền hồng).",
+  "hop_voi": "tàu Asgard (ch3), nằm nghiêng trên sàn, w=1,9 chinh tint đỏ 0,38",
+  "goi": "<Pic2D src=\"kyhuyen-do/co-do-sam-rach-doi-vien-vang-cot-go-nam-sau-nghieng.png\" w={1.9} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "dai-phe-lieu-xa-tim-bui-rang-cua-banh-rang-ong-khoi",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải đống phế liệu xa tím bụi nằm ngang",
+  "mo_ta": "Dải đống phế liệu xa tím bụi nằm ngang: mảng sắt gãy, bánh răng, ống khói, thanh chéo; một sắc tím nhạt. Dải nền xa cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-1.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/dai-phe-lieu-xa-tim-bui-rang-cua-banh-rang-ong-khoi.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar (ch3), w=80 ở z -82",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/dai-phe-lieu-xa-tim-bui-rang-cua-banh-rang-ong-khoi.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: đấu trường Sakaar (ch3), w=80 ở z -82)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-nha-mai-bang-vang-cat-nhieu-tang-co-bon-nuoc-xa",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dãy nhà mái bằng vàng cát hai ba tầng liền nhau",
+  "mo_ta": "Dãy nhà mái bằng vàng cát hai ba tầng liền nhau, cửa sổ vuông tối, có bồn nước tròn và tháp thang trên mái. Dải nền xa cắt từ tranh gen Flow (kyhuyen-1-kolkata/kolkata-do-7.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/day-nha-mai-bang-vang-cat-nhieu-tang-co-bon-nuoc-xa.png (đã khử viền hồng).",
+  "hop_voi": "Kolkata (ch3), Pic2D w=44 và 38 (lật), chinh sat 0,8",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/day-nha-mai-bang-vang-cat-nhieu-tang-co-bon-nuoc-xa.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Kolkata (ch3), Pic2D w=44 và 38 (lật), chinh sat 0,8)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "nui-lon-xam-tim-dinh-gay-mot-suon-toi",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Một ngọn núi lớn xám tím",
+  "mo_ta": "Một ngọn núi lớn xám tím, đỉnh gãy, một sườn tối hơn; trong tập thêm vết lở bằng code. Dải nền xa cắt từ tranh gen Flow (kyhuyen-1-wundagore/wundagore-do-6.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/nui-lon-xam-tim-dinh-gay-mot-suon-toi.png (đã khử viền hồng).",
+  "hop_voi": "Wundagore (ch4, ch7), LopXaAnh d… day 170, cao 520, rộng 1560",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/nui-lon-xam-tim-dinh-gay-mot-suon-toi.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Wundagore (ch4, ch7), LopXaAnh d… day 170, cao 520, rộng 1560)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "tuong-vong-khan-dai-thep-ba-bac-ghe-tuong-lung",
+  "nhom": "bo-canh",
+  "kenh": "chung",
+  "ten": "Tường vòng đấu trường",
+  "mo_ta": "Tường vòng đấu trường: tường thép, ba bậc khán đài, tường lưng; ba vòng cung nối nhau quanh tâm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component TuongVongKhanDai trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh phép thuật",
+  "goi": "<TuongVongKhanDai pos={[x, 0, z]} rotY={0.5} />   (trong tập: DauTruongSakaar.tsx: <TuongVongKhanDai pos={[0, 0, -RV]} rotY={0} />)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "khoang-ghe-cao-mai-vang-man-tim-tren-khan-dai",
+  "nhom": "bo-canh",
+  "kenh": "chung",
+  "ten": "Khoang ghế cao mái vàng lượn sóng",
+  "mo_ta": "Khoang ghế cao mái vàng lượn sóng, rèm tím, ghế tối giữa, bệ gỗ; đặt trên khán đài. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (đấu trường Sakaar (ch3)); component KhoangGrandmaster trong tập kyhuyen-1 (do-vat/dau-truong-sakaar/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh phép thuật",
+  "goi": "<KhoangGrandmaster pos={[x, 0, z]} rotY={0.5} />   (trong tập: DauTruongSakaar.tsx: <group position={[0, 4.6, -(RV + 3.9)]} scale={0.46}><KhoangGrandmaster pos={[0, 0, 0]} rotY={0} /></group>)",
+  "code": "src/lib3/kitKyhuyenDauTruongSakaar.tsx"
+ },
+ {
+  "id": "thap-nhon-xanh-luc-cua-so-tron-nhieu-tang",
+  "nhom": "bo-canh",
+  "kenh": "chung",
+  "ten": "Tháp nhọn lớn xanh lục và xanh dương",
+  "mo_ta": "Tháp nhọn lớn xanh lục và xanh dương, thân loe, cửa sổ tròn, cờ trên đỉnh; tham số h, w0, c, cs, co, flag. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component HalaThap trong tập kyhuyen-1 (do-vat/hala/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh phép thuật",
+  "goi": "<HalaThap pos={[x, 0, z]} rotY={0} seed={1} h={8} w0={1} c={'#1c6b4b'} cs={'#134d38'} flag={false} />   (trong tập: Hala.tsx: <HalaThap key={i} pos={[t.x, 0, t.z]} rotY={t.r} seed={t.seed} h={t.h * (i < LON.length ? 0.86 : 0.8)} w0={t.w * (i < LON.length ? 0.66 : 0.6)} c={M[t)",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "co-may-nhieu-tang-loi-sang-tren-be-tron",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cỗ máy nhiều tầng xếp chồng có lõi sáng ở giữa, bệ tròn",
+  "mo_ta": "Cỗ máy nhiều tầng xếp chồng có lõi sáng ở giữa, bệ tròn. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component TriTueToiCao trong tập kyhuyen-1 (do-vat/hala/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<TriTueToiCao pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: Hala.tsx: const May: React.FC<{x: number}> = ({x}) => <group position={[x, 0, -4.4]} scale={[0.72, 0.72, 0.72]}><TriTueToiCao rotY={-0.28} seed={5} /></group>;)",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "chau-tinh-the-ngoc-lam-ba-cum-cao-thap",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Chậu đất xanh thẫm",
+  "mo_ta": "Chậu đất xanh thẫm, khung viền ngọc, ba cụm tinh thể cao thấp, một cụm gãy ngọn, mảnh vụn, chân bậc. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (Hala (ch6)); component HalaChauPhaLe trong tập kyhuyen-1 (do-vat/hala/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<HalaChauPhaLe pos={[x, 0, z]} rotY={0} seed={5} />   (trong tập: Hala.tsx: <HalaChauPhaLe pos={[-9.6, 0, -2.0]} rotY={0.08} seed={5} />)",
+  "code": "src/lib3/kitKyhuyenHala.tsx"
+ },
+ {
+  "id": "be-tron-vong-cong-dung-vach-vang-ban-kinh-1-5",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bệ tròn bán kính 1,5 cao 0,26 m",
+  "mo_ta": "Bệ tròn bán kính 1,5 cao 0,26 m, vòng cổng đứng bán kính 1,2 tâm y 1,55 m, vạch vàng. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component BeThoiGian trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<BeThoiGian pos={[x, 0, z]} rotY={0} seed={7} />   (trong tập: PhongThiNghiem.tsx: <BeThoiGian pos={PTN_MARKS.beMay} seed={7} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "quyen-truong-nam-ngang-tren-gia-hai-chan-ngoc-xanh-la",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Quyền trượng toả sáng ngọc xanh lá",
+  "mo_ta": "Quyền trượng toả sáng ngọc xanh lá, nằm ngang trên giá gỗ hai chân dài 1,5 cao 0,9; đầu vuốt bên trái. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (phòng thí nghiệm (ch2)); component QuyenTruong trong tập kyhuyen-1 (do-vat/phong-thi-nghiem/kitDo3.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<QuyenTruong pos={[x, 0, z]} rotY={0} seed={11} />   (trong tập: PhongThiNghiem.tsx: <QuyenTruong pos={PTN_MARKS.quyenTruong} seed={11} />)",
+  "code": "src/lib3/kitKyhuyenPhongThiNghiem.tsx"
+ },
+ {
+  "id": "cot-vuong-vang-dong-khac-cheo-chu-v-dau-vuong",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Cột vàng đồng khắc hoa văn chữ V xếp chồng, đế và đầu vuông",
+  "mo_ta": "Cột vàng đồng khắc hoa văn chữ V xếp chồng, đế và đầu vuông. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (tàu Asgard cháy (ch3)); component CotVangDong trong tập kyhuyen-1 (do-vat/tau-asgard/kitDo1.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<CotVangDong pos={[x, 0, z]} rotY={0.5} />   (trong tập: TauAsgard.tsx: <group position={[0, DAIS, 0]}><CotVangDong pos={[-3.0, 0, WALL_Z + 1.0]} rotY={Math.PI + 0.02} /><CotVangDong pos={[3.0, 0, WALL_Z + 1.0]} rotY={Math)",
+  "code": "src/lib3/kitKyhuyenTauAsgard.tsx"
+ },
+ {
+  "id": "cua-so-tron-khung-go-nan-hoa-van-banh-xe",
+  "nhom": "nha-cua",
+  "kenh": "chung",
+  "ten": "Cửa sổ tròn khung gỗ nan hoa kiểu bánh xe pháp, hai vòng đồng tâm",
+  "mo_ta": "Cửa sổ tròn khung gỗ nan hoa kiểu bánh xe pháp, hai vòng đồng tâm. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thánh điện New York (ch1)); component CuaSoTronHoaVan trong tập kyhuyen-1 (do-vat/than-dien-new-york/kitDo4.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "phố, làng, khu nhà",
+  "goi": "<CuaSoTronHoaVan pos={[x, 0, z]} rotY={0.5} s={1} seed={5} />   (trong tập: ThanDienNewYork.tsx: <group position={[0, 0.35, -3.7]}><CuaSoTronHoaVan s={0.5} rotY={0} /></group>)",
+  "code": "src/lib3/kitKyhuyenThanDien.tsx"
+ },
+ {
+  "id": "vom-nua-cau-do-trong-suot-gom-kinh-tuyen",
+  "nhom": "bo-canh",
+  "kenh": "chung",
+  "ten": "Nửa cầu đỏ trong suốt úp lên đất",
+  "mo_ta": "Nửa cầu đỏ trong suốt úp lên đất, gờ khung kinh tuyến, phản chiếu phẳng, vết rạn; tham số R. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (thị trấn Westview (ch4)); component WvVom trong tập kyhuyen-1 (do-vat/westview/kitDo2.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh phép thuật",
+  "goi": "<WvVom pos={[x, 0, z]} R={3} seed={6} />   (trong tập: Westview.tsx: {trangThai === 'vom' ? <group rotation={[0, 2.0, 0]} position={[0, 0, -9]}><WvVom R={27} seed={6} /></group> : null})",
+  "code": "src/lib3/kitKyhuyenWestview.tsx"
+ },
+ {
+  "id": "chien-ham-kree-nhon-ba-tang-giap-dong-co-phat-sang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Chiến hạm Kree dài ~6,5 m",
+  "mo_ta": "Chiến hạm Kree dài ~6,5 m, mũi nhọn, ba tầng giáp, vây xuôi sau, động cơ phát sáng. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component ChienHamKree trong tập kyhuyen-1 (do-vat/dung-lai/DoC6.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<ChienHamKree p={[x, 0, z]} s={1} yaw={0} />   (trong tập: C6BangPhanCanh.tsx: <ChienHamKree p={[1.6, 0.05, -3.2]} s={0.6} yaw={YAW_K} />)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "chien-ham-lon-nhieu-tang-day-phao-cua-so-cam-xam-den",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Chiến hạm lớn Sanctuary II của Thanos",
+  "mo_ta": "Chiến hạm lớn Sanctuary II của Thanos, dài ~13,6 m, nhiều tầng, dãy pháo, cửa sổ cam. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component ChienHamLon trong tập kyhuyen-1 (do-vat/dung-lai/DoC6.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<ChienHamLon p={[x, 0, z]} s={1} yaw={0} />   (trong tập: C6BangPhanCanh.tsx: </>, <ChienHamLon p={[5.5, 10.5, -42]} s={3.4} yaw={0.1} />);)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "khoi-lap-phuong-xanh-duong-tam-goc-kim-loai-o-sang",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Khối Tesseract đứng",
+  "mo_ta": "Khối Tesseract đứng: lập phương xanh dương, tám góc kim loại, bốn thanh khung, ô sáng và lõi Đá. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component Tesseract trong tập kyhuyen-1 (do-vat/dung-lai/DoC6.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<Tesseract p={[x, 0, z]} a={0.5} yaw={0.6} pitch={0.32} />   (trong tập: C6BangPhanCanh.tsx: <Tesseract p={TP} a={0.5} />)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "phi-co-than-det-xam-bac-hai-canh-chieu-hai-duoi-dung",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Quinjet nhìn nghiêng",
+  "mo_ta": "Quinjet nhìn nghiêng: thân dẹt xám bạc, mũi vát, buồng lái kính, hai cánh chéo, hai đuôi đứng, hai động cơ dưới cánh, vạch đỏ; dài ~4,6 m. Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component Quinjet trong tập kyhuyen-1 (do-vat/dung-lai/Quinjet.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh ngoài trời, phố, khu đổ nát",
+  "goi": "<Quinjet p={[x, 0, z]} s={1} yaw={0.5} />   (trong tập: C3BangPhanCanh.tsx: add(skr('bai-rac'), [0, 1.7, 11], <Quinjet p={[2.5, 7.6, -22]} s={1.7} yaw={0.45} />);   // 20: K17 Quinjet làm lại bay ngang trời Sakaar (góp ý g9cc9)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "cuon-sach-bia-da-den-khung-kim-loai-gai-nhon",
+  "nhom": "do-cam-tay",
+  "kenh": "chung",
+  "ten": "Cuốn Darkhold",
+  "mo_ta": "Cuốn Darkhold: bìa đá đen xám, khung kim loại gai ở góc và gáy, dấu phù khắc nổi, mép giấy nâu; bản đóng và bản mở (mo). Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component Darkhold trong tập kyhuyen-1 (do-vat/dung-lai/Darkhold.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "nhiều loại cảnh",
+  "goi": "<Darkhold p={[x, 0, z]} s={1} rot={[0, 0, 0]} mo={false} />   (trong tập: C5BangPhanCanh.tsx: const S29 = hop(camVat(0, 1.0, -1.5, 0.6, 0.5), null, <><B p={[0, 0.45, -1.5]} s={[1.0, 0.9, 0.8]} c=\"#7a7468\" r={[0, 0.2, 0]} /><Darkhold pos={[0, 0.)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "guong-lon-khung-da-hai-tru-vuong-mat-sang-xanh-la",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Gương lớn khung đá",
+  "mo_ta": "Gương lớn khung đá: hai trụ đá vuông, xà đá, bệ thấp, mặt gương tự sáng xanh lá (ba mức sang). Khối dựng hoàn toàn bằng code (B, FacetLathe, mỗi mảng một màu phẳng, không ảnh gen). Đã lên hình trong tập phim-tv/kyhuyen-1 (món dùng nhiều chương); component GuongKhungDa trong tập kyhuyen-1 (do-vat/dung-lai/GuongKhungDa.tsx). Vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\").",
+  "hop_voi": "cảnh trong nhà, phòng làm việc, phòng thí nghiệm",
+  "goi": "<GuongKhungDa pos={[x, 0, z]} rotY={0} sang={0.6} />   (trong tập: C1BangPhanCanh.tsx: <GuongKhungDa pos={[gx, 0, gz]} sang={o.sang ?? 0.7} />{o.extra}{inside}</HamMayDoom>} />;)",
+  "code": "src/lib3/kitKyhuyenDungLai.tsx"
+ },
+ {
+  "id": "dam-dong-khan-gia-phang-ba-bac-ghe-da-kem",
+  "nhom": "nhan-vat",
+  "kenh": "chung",
+  "ten": "Khoảng 50 khán giả phẳng nhiều màu ngồi/đứng trên ba bậc ghế đá kem",
+  "mo_ta": "Khoảng 50 khán giả phẳng nhiều màu ngồi/đứng trên ba bậc ghế đá kem; có hai lối bậc thang. Hình phẳng cắt từ tranh gen Flow (kyhuyen/dau-truong-sakaar/dtx-8.png, nền hồng đã khử) của tập phim-tv/kyhuyen-1; vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/dam-dong-khan-gia-phang-ba-bac-ghe-da-kem.png (đã khử viền hồng).",
+  "hop_voi": "đấu trường Sakaar (ch3), đặt dọc vòng tường",
+  "goi": "<Pic2D src=\"kyhuyen-do/dam-dong-khan-gia-phang-ba-bac-ghe-da-kem.png\" w={9} pos={[x, 0, z]} />  (cỡ theo tập)",
+  "code": "src/lib3/flat.tsx"
+ },
+ {
+  "id": "day-thap-nhon-xanh-nhat-ba-dai-cau-day-xa-1",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải sáu tháp nhọn cao thấp màu xanh nhạt",
+  "mo_ta": "Dải sáu tháp nhọn cao thấp màu xanh nhạt, hai tháp cao hai bên, dây cầu võng nối; chân dải phẳng. Dải nền xa cắt từ tranh gen Flow (kyhuyen-1-hala/hala-xa-1.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/day-thap-nhon-xanh-nhat-ba-dai-cau-day-xa-1.png (đã khử viền hồng).",
+  "hop_voi": "Hala (ch6), LopXaAnh d 210: cao 600, rộng 2580, alpha 0,6",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/day-thap-nhon-xanh-nhat-ba-dai-cau-day-xa-1.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Hala (ch6), LopXaAnh d 210: cao 600, rộng 2580, alpha 0,6)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-thap-nhon-xanh-lo-bay-tru-dau-day-cau-xa-2",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải bảy tháp nhọn xanh lam vừa, dây cầu võng, chân dải phẳng",
+  "mo_ta": "Dải bảy tháp nhọn xanh lam vừa, dây cầu võng, chân dải phẳng. Dải nền xa cắt từ tranh gen Flow (kyhuyen-1-hala/hala-xa-2.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/day-thap-nhon-xanh-lo-bay-tru-dau-day-cau-xa-2.png (đã khử viền hồng).",
+  "hop_voi": "Hala (ch6), LopXaAnh d 150: cao 540, rộng 2320",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/day-thap-nhon-xanh-lo-bay-tru-dau-day-cau-xa-2.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Hala (ch6), LopXaAnh d 150: cao 540, rộng 2320)",
+  "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3",
+  "nhom": "nen-xa",
+  "kenh": "chung",
+  "ten": "Dải năm tháp nhọn xanh thép đậm, trụ giữa cao nhất, dây cầu võng",
+  "mo_ta": "Dải năm tháp nhọn xanh thép đậm, trụ giữa cao nhất, dây cầu võng. Dải nền xa cắt từ tranh gen Flow (kyhuyen-1-hala/hala-xa-3.png); vào kho chung theo phiếu kho kyhuyen-1 (Daniel 06/12/2026: \"cả A và B\"). Ảnh: public/kyhuyen-do/day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3.png (đã khử viền hồng).",
+  "hop_voi": "Hala (ch6), LopXaAnh d 105: cao 470, rộng 2020",
+  "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Hala (ch6), LopXaAnh d 105: cao 470, rộng 2020)",
+  "code": "src/lib3/lopXaAnh.tsx"
  }
 ]
