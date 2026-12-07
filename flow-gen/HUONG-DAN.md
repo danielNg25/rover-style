@@ -2,7 +2,7 @@
 
 Bảng bên cạnh trang gen, đọc hàng chờ `cho-gen/` của MỘT HAY NHIỀU thư mục gen (mỗi dự án một thư mục, ví dụ `cutout3d/chung/gen`). Ảnh tải về được lưu vào đúng thư mục gen chứa việc đó. Extension KHÔNG đọc và KHÔNG sửa trang web nào: Flow chặn lượt tạo khi extension tự điền ("hoạt động bất thường", 26/11/2026), nên mọi thao tác trên trang do tay bạn làm.
 
-Thư mục này nằm riêng ở gốc repo, không thuộc phần chung bị khoá.
+Thư mục này nằm riêng ở gốc repo, không thuộc phần chung bị khoá. **Phiên Claude đọc `CHO-PHIEN.md`** (cách xếp việc, báo Daniel, đọc ảnh; dự án khác dùng `xep_viec.py`).
 
 ## Cài (một lần mỗi máy)
 1. Chrome → `chrome://extensions` → bật **Developer mode** → **Load unpacked** → chọn thư mục `cutout3d/flow-gen`.
