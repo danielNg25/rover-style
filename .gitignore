@@ -10,6 +10,8 @@
 !/CHANGELOG.md
 !/BAT-DAU-O-DAY.md
 !/chung/
+# Bộ viết kịch bản (Daniel 07/12/2026): folder riêng, không thuộc phần chung bị khoá.
+!/kich-ban/
 !/.claude/
 /.claude/*
 !/.claude/settings.json
