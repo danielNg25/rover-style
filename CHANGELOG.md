@@ -6,6 +6,9 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 ## 2026-12-07
 
+- **Extension hàng chờ gen 0.11.0: tách ra `flow-gen/` ở gốc repo, đọc nhiều thư mục gen** (Daniel 07/12: "đọc folder gen thay vì đọc từ cutout3d, hỗ trợ multiple folder gen… lưu đúng folder", "tách luôn extension ra folder riêng"). Chuyển `chung/tien-ich/flow-gen/` sang `flow-gen/` (không thuộc phần chung). Nút "Thêm thư mục gen": chọn thẳng thư mục gen của từng dự án, thêm bao nhiêu cũng được; hàng chờ hiện theo từng thư mục; ảnh thả vào lưu vào đúng thư mục gen của việc. Cầu nối mở Finder đọc danh sách thư mục gen ở `flow-gen/may/cac-gen.txt` (riêng từng máy, `cai-may.sh <mã> <thư mục gen…>` ghi). File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`, `cai-may.sh`, `may/mo_thu_muc.py`. Hình không đổi.
+  Sau khi lấy về: `chrome://extensions` gỡ bản cũ, Load unpacked thư mục `cutout3d/flow-gen`, bấm "Thêm thư mục gen"; mã extension đổi nên chạy lại `bash flow-gen/cai-may.sh <mã mới> <thư mục gen…>`.
+
 - **Bộ viết kịch bản: thêm các kiểu câu dịch từ tiếng Anh vào lời dặn tiếng Việt** (Daniel 07/12: "update lại lỗi này vào workflow script cả bản agent và cả api"; file đã niêm `.claude/workflows/video-script.js` bị ghi trước khi có phiếu, Daniel: "Giữ bản mới"). Mục CÁCH VIẾT LỜI TIẾNG VIỆT thêm bảy kiểu lỗi kèm ví dụ (từ cụt một tiếng, mở câu kiểu phân từ, thiếu chữ nối lý do, câu không có người làm, dịch sát thành ngữ, tả vòng thứ đã có tên, mốc thời gian ngầm); phần soát hành văn soát từng câu theo bảy kiểu đó. Người viết, người soát và Fable đều đọc. File: `kich-ban/kich_ban_api.py`, `kich-ban/video-script.js`, `.claude/workflows/video-script.js`. Hình không đổi.
   Sau khi lấy về: chép lại theo `kich-ban/README.md` (`kich_ban_api.py` vào `shorts-claude/tools/`, `video-script.js` vào `~/.claude/video-script-kit/.claude/workflows/` và `shorts-claude/.claude/workflows/`).
 

@@ -25,12 +25,13 @@
   .xong { color: var(--xong); } .loi { color: var(--loi); }
   #bao { margin: 8px 0; min-height: 1.4em; white-space: pre-wrap; overflow-wrap: anywhere; }
   select { font: inherit; padding: 4px; background: var(--nen); color: var(--chu); border: 1px solid var(--vien); border-radius: 6px; }
+  .goc { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 14px 0 2px; padding-top: 8px; border-top: 2px solid var(--vien); }
   pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 130px; overflow: auto; border: 1px solid var(--vien); border-radius: 6px; padding: 6px; font-size: 12px; margin: 6px 0 0; }
 </style></head>
 <body>
-  <h1>Hàng chờ gen ảnh (cutout3d)</h1>
-  <div class="hang"><button id="chon" class="chinh">Chọn thư mục cutout3d</button><button id="tai" disabled>Đọc lại</button></div>
-  <div class="mo" id="dau" style="margin-top:6px">Chọn thư mục <b>cutout3d</b> của dự án (chọn <b>chung</b> hay <b>gen</b> cũng được). Chỉ phải chọn một lần.</div>
+  <h1>Hàng chờ gen ảnh</h1>
+  <div class="hang"><button id="chon" class="chinh">Thêm thư mục gen</button><button id="tai">Đọc lại</button></div>
+  <div class="mo" id="dau" style="margin-top:6px">Chọn thẳng thư mục <b>gen</b> (nơi có <b>cho-gen</b>) của từng dự án; thêm bao nhiêu thư mục cũng được. Ảnh tải về lưu vào đúng thư mục gen của việc đó.</div>
   <div style="margin-top:8px" class="mo">Extension không đụng vào trang gen: chép lời tả rồi dán (Cmd+V); bấm từng hình mẫu để chép rồi dán; tải ảnh về rồi <b>kéo ảnh từ danh sách tải về của Chrome thả vào ô của việc</b> (hoặc bấm "Lưu ảnh đã tải về").</div>
   <div id="bao"></div>
   <div id="ds"></div>
