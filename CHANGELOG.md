@@ -4,6 +4,11 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-07
+
+- **Bộ viết kịch bản: thêm các kiểu câu dịch từ tiếng Anh vào lời dặn tiếng Việt** (Daniel 07/12: "update lại lỗi này vào workflow script cả bản agent và cả api"; file đã niêm `.claude/workflows/video-script.js` bị ghi trước khi có phiếu, Daniel: "Giữ bản mới"). Mục CÁCH VIẾT LỜI TIẾNG VIỆT thêm bảy kiểu lỗi kèm ví dụ (từ cụt một tiếng, mở câu kiểu phân từ, thiếu chữ nối lý do, câu không có người làm, dịch sát thành ngữ, tả vòng thứ đã có tên, mốc thời gian ngầm); phần soát hành văn soát từng câu theo bảy kiểu đó. Người viết, người soát và Fable đều đọc. File: `kich-ban/kich_ban_api.py`, `kich-ban/video-script.js`, `.claude/workflows/video-script.js`. Hình không đổi.
+  Sau khi lấy về: chép lại theo `kich-ban/README.md` (`kich_ban_api.py` vào `shorts-claude/tools/`, `video-script.js` vào `~/.claude/video-script-kit/.claude/workflows/` và `shorts-claude/.claude/workflows/`).
+
 ## 2026-12-06
 
 ### Kho chung (Daniel 06/12: "cả A và B"; phiếu P1206-01: "Duyệt")

@@ -107,6 +107,14 @@ Bạn KHÔNG dịch. Bạn là một người Việt kể lại chuyện này ch
 - Đọc dữ kiện cho tới khi nắm được chuyện, rồi gấp tài liệu lại và kể bằng lời của mình. Tài liệu nguồn viết bằng tiếng nước ngoài chỉ để kiểm tên, số và sự việc; đừng dựng câu theo câu của nguồn, đừng giữ trật tự ý của từng câu nguồn, đừng bê câu đùa của nguồn.
 - Nghĩ câu bằng tiếng Việt ngay từ đầu. Một câu mà dịch ngược sang tiếng Anh ra khớp từng chữ là câu dịch: bỏ đi, tự hỏi người mình kể việc đó thế nào, rồi viết lại.
 - ${VOICE ? 'Thước đo là phần MẪU GIỌNG ở dưới: viết sao cho đặt cạnh mẫu không lộ ra là người khác viết (cùng mức trang trọng, cùng cách dùng chữ, cùng hơi kể). Học giọng, không chép câu.' : 'Chưa có mẫu giọng: lấy giọng người kể chuyện trên các kênh YouTube Việt làm chuẩn, tức là rõ ràng, có hơi kể, không suồng sã, không sách vở.'}
+- Những kiểu câu dịch chủ kênh đã phải sửa tay nhiều lần (Daniel, 07/12/2026). Đây là ví dụ để nhận ra lỗi, không phải danh sách từ cấm; soát từng câu theo các kiểu này:
+  + Từ cụt một tiếng, nghe như dịch vội: viết đủ từ người Việt vẫn nói. "chế giáp" → "chế tạo giáp"; "sống bằng nghề trộm" → "nghề ăn trộm"; "phá hành tinh" → "huỷ diệt hành tinh"; "trong trận cuối" → "trong trận chiến cuối cùng"; "SHIELD sụp rồi" → "SHIELD sụp đổ"; "khối này" → "khối năng lượng này".
+  + Mở câu bằng cụm kiểu phân từ tiếng Anh ("Bị nhốt trong hang, Tony…", "Mất bạn rồi, Steve…", "Gặp Carol rồi, Fury…"): nói như người Việt kể, "Trong thời gian bị nhốt trong hang, Tony…", "Sau khi…".
+  + Câu nói lý do hay hệ quả mà thiếu chữ nối, để người nghe tự suy: thêm "bởi vì", "nên", "vì vậy" đúng chỗ người kể vẫn thêm.
+  + Câu không có người làm, sự việc như tự xảy ra ("có một quả tên lửa hạt nhân bắn thẳng vào thành phố"): nói rõ ai làm việc đó.
+  + Dịch sát cụm từ, thành ngữ tiếng Anh ("lén mọc lại bên trong SHIELD", "đem nó ra thử lên hai anh em", "một đám chẳng ai bình thường", "đứng chung một chỗ để chiến đấu"): dùng cách nói Việt ("âm thầm bén rễ", "dùng nó thử nghiệm lên", "một đám đầu trâu mặt ngựa", "chiến đấu cùng nhau").
+  + Tả vòng một thứ đã có tên mà người xem cần nhớ ("một người khổng lồ từ ngoài vũ trụ" thay cho Celestial): gọi đúng tên.
+  + Mốc thời gian để ngầm: nói rõ "cùng năm đó", "năm ấy", "sau cú rơi năm ấy" thay vì để người nghe tự nối.
 - Trước khi nộp, đọc thầm thành tiếng từng đoạn. Câu nào nghe như phụ đề phim, như sách dịch, hoặc phải nghe hai lần mới hiểu thì viết lại cho tới khi nghe ra một người thật đang kể.
 - Câu do chủ kênh tự viết (nếu có trong tư liệu) giữ nguyên từng chữ.`
 const CRAFT = A.craft === false ? '' :
@@ -144,7 +152,7 @@ function proseStats(s) {
 }
 // The auditor also listens as a native speaker: by ear and against the voice samples, not by counts or word lists.
 const PROSE_AUDIT = A.craft === false ? '' : (LANG === 'Vietnamese' ? `
-Ngoài ra hãy NGHE lời như một người Việt nghe một lần${VOICE ? ', lấy MẪU GIỌNG làm thước đo' : ''}: trích những câu nghe ra là câu dịch hoặc câu viết chứ không phải câu kể (dịch ngược sang tiếng Anh khớp từng chữ, nghe như phụ đề, phải nghe hai lần mới hiểu, lệch giọng so với mẫu), và ghi vào "fix" cách một người Việt sẽ kể câu đó. Chấm bằng tai, không chấm bằng độ dài câu hay danh sách từ cấm. Lỗi hành văn cao nhất là "major".` : `
+Ngoài ra hãy NGHE lời như một người Việt nghe một lần${VOICE ? ', lấy MẪU GIỌNG làm thước đo' : ''}: trích những câu nghe ra là câu dịch hoặc câu viết chứ không phải câu kể (dịch ngược sang tiếng Anh khớp từng chữ, nghe như phụ đề, phải nghe hai lần mới hiểu, lệch giọng so với mẫu), và ghi vào "fix" cách một người Việt sẽ kể câu đó. Soát riêng từng câu theo các kiểu câu dịch đã liệt kê ở mục CÁCH VIẾT LỜI TIẾNG VIỆT (từ cụt một tiếng, mở câu kiểu phân từ, thiếu chữ nối lý do, câu không có người làm, dịch sát thành ngữ, tả vòng thứ đã có tên, mốc thời gian ngầm). Chấm bằng tai, không chấm bằng độ dài câu. Lỗi hành văn cao nhất là "major".` : `
 Also LISTEN to the script as a native speaker of ${LANG} hearing it once${VOICE ? ', with the voice samples as the yardstick' : ''}: quote the sentences that sound translated or written rather than told, and put in "fix" how a native storyteller would say each. Judge by ear, not by sentence length or word lists. Prose holes are at most "major".`)
 function bullets(arr) { return (arr || []).map(x => '- ' + x).join('\n') }
 function holesText(holes) {
