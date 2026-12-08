@@ -25,7 +25,14 @@
   .xong { color: var(--xong); } .loi { color: var(--loi); }
   #bao { margin: 8px 0; min-height: 1.4em; white-space: pre-wrap; overflow-wrap: anywhere; }
   select { font: inherit; padding: 4px; background: var(--nen); color: var(--chu); border: 1px solid var(--vien); border-radius: 6px; }
-  .goc { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 14px 0 2px; padding-top: 8px; border-top: 2px solid var(--vien); }
+  .goc { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 10px 0 2px; }
+  #tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; border-bottom: 2px solid var(--vien); }
+  #tabs:empty { display: none; }
+  .tab { display: flex; align-items: center; gap: 6px; border: 1px solid var(--vien); border-bottom: none; border-radius: 8px 8px 0 0; margin-bottom: -2px; padding: 6px 11px; color: var(--mo); background: color-mix(in srgb, var(--vien) 35%, var(--nen)); }
+  .tab:hover { color: var(--chu); }
+  .tab.dang { color: var(--chu); font-weight: 700; background: var(--nen); border-color: var(--nhan); border-top-width: 3px; border-bottom: 2px solid var(--nen); }
+  .tab .so { font-size: 11.5px; font-weight: 700; min-width: 18px; padding: 0 6px; border-radius: 9px; text-align: center; color: var(--nen); background: var(--mo); }
+  .tab .so.cho { background: var(--loi); } .tab .so.het { background: var(--xong); } .tab .so:empty { display: none; }
   pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 130px; overflow: auto; border: 1px solid var(--vien); border-radius: 6px; padding: 6px; font-size: 12px; margin: 6px 0 0; }
 </style></head>
 <body>
@@ -34,6 +41,7 @@
   <div class="mo" id="dau" style="margin-top:6px">Chọn thẳng thư mục <b>gen</b> (nơi có <b>cho-gen</b>) của từng dự án; thêm bao nhiêu thư mục cũng được. Ảnh tải về lưu vào đúng thư mục gen của việc đó.</div>
   <div style="margin-top:8px" class="mo">Extension không đụng vào trang gen: chép lời tả rồi dán (Cmd+V); bấm từng hình mẫu để chép rồi dán; tải ảnh về rồi <b>kéo ảnh từ danh sách tải về của Chrome thả vào ô của việc</b> (hoặc bấm "Lưu ảnh đã tải về").</div>
   <div id="bao"></div>
+  <div id="tabs" role="tablist"></div>
   <div id="ds"></div>
   <script src="bang.js"></script>
 </body></html>

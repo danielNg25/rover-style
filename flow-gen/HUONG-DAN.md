@@ -1,4 +1,4 @@
-# Extension hàng chờ gen ảnh (bản 0.11, nhiều thư mục gen)
+# Extension hàng chờ gen ảnh (bản 0.12, nhiều thư mục gen, mỗi thư mục một tab)
 
 Bảng bên cạnh trang gen, đọc hàng chờ `cho-gen/` của MỘT HAY NHIỀU thư mục gen (mỗi dự án một thư mục, ví dụ `cutout3d/chung/gen`). Ảnh tải về được lưu vào đúng thư mục gen chứa việc đó. Extension KHÔNG đọc và KHÔNG sửa trang web nào: Flow chặn lượt tạo khi extension tự điền ("hoạt động bất thường", 26/11/2026), nên mọi thao tác trên trang do tay bạn làm.
 
@@ -10,7 +10,7 @@ Thư mục này nằm riêng ở gốc repo, không thuộc phần chung bị kh
 3. Bấm **Thêm thư mục gen**, chọn thư mục `gen` của dự án (nơi có `cho-gen`), cho quyền sửa, đặt tên (thường là tên dự án). Dự án khác thì bấm thêm lần nữa. Chọn thư mục dự án (`cutout3d`) cũng được: extension tự tìm `chung/gen` hoặc `gen` bên trong.
 4. Cầu nối mở Finder (tuỳ chọn): `bash flow-gen/cai-may.sh <mã extension> <thư mục gen 1> [<thư mục gen 2> …]`. Thêm dự án mới thì chạy lại kèm đường dẫn mới (danh sách cũ giữ nguyên, ở `may/cac-gen.txt`).
 
-Sau khi tải lại extension, Chrome có thể thu quyền thư mục: bấm **Đọc lại** hoặc **Cho phép** ở đầu nhóm.
+Sau khi tải lại extension, Chrome có thể thu quyền thư mục: bấm **Đọc lại** hoặc **Cho phép** trong tab của thư mục đó. Mỗi thư mục gen là một tab ngang; số đỏ trên tab là số việc chờ gen, dấu ✓ là đã đủ ảnh; extension nhớ tab đang mở.
 
 ## Dùng
 1. **Chép lời tả**, sang trang gen bấm Cmd+V.

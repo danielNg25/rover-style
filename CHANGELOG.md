@@ -4,6 +4,11 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-08
+
+- **Extension hàng chờ gen 0.12.0: mỗi thư mục gen một tab ngang** (Daniel 08/12: "thay vì hiện folder trên dưới thì các folder hiện theo tab ngang nhau để switch qua lại dễ hơn"). Hàng tab ở trên danh sách việc, bấm tab nào chỉ hiện việc của thư mục đó; số đỏ trên tab là số việc chờ gen, ✓ là đủ ảnh, ! là chưa có quyền; nhớ tab đang mở; mũi tên trái phải chuyển tab. Cách gen, chép, kéo thả, lưu ảnh không đổi. File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`. Hình không đổi.
+  Sau khi lấy về: `chrome://extensions` bấm Reload ở extension "Hàng chờ gen ảnh".
+
 ## 2026-12-07
 
 - **Extension hàng chờ gen 0.11.0: tách ra `flow-gen/` ở gốc repo, đọc nhiều thư mục gen** (Daniel 07/12: "đọc folder gen thay vì đọc từ cutout3d, hỗ trợ multiple folder gen… lưu đúng folder", "tách luôn extension ra folder riêng"). Chuyển `chung/tien-ich/flow-gen/` sang `flow-gen/` (không thuộc phần chung). Nút "Thêm thư mục gen": chọn thẳng thư mục gen của từng dự án, thêm bao nhiêu cũng được; hàng chờ hiện theo từng thư mục; ảnh thả vào lưu vào đúng thư mục gen của việc. Cầu nối mở Finder đọc danh sách thư mục gen ở `flow-gen/may/cac-gen.txt` (riêng từng máy, `cai-may.sh <mã> <thư mục gen…>` ghi). File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`, `cai-may.sh`, `may/mo_thu_muc.py`. Hình không đổi.

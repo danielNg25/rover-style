@@ -37,18 +37,40 @@ async function docMotGoc(g) {
   return viec.sort((a, b) => (a.xong - b.xong) || a.v.ten.localeCompare(b.v.ten));
 }
 
+// Mỗi thư mục gen là một TAB ngang; chỉ hiện việc của tab đang chọn. Tab đang chọn nhớ theo tên thư mục (localStorage).
+let tabDang = localStorage.getItem('flowgen_tab') || '';
+function chonTab(ten) {
+  tabDang = ten; localStorage.setItem('flowgen_tab', ten);
+  for (const t of $('tabs').children) { const on = t.dataset.ten === ten; t.classList.toggle('dang', on); t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; }
+  for (const p of $('ds').children) p.hidden = p.dataset.ten !== ten;
+}
+$('tabs').addEventListener('keydown', (e) => {   // mũi tên trái phải chuyển tab
+  const ds = [...$('tabs').children], i = ds.findIndex((t) => t.dataset.ten === tabDang), buoc = {ArrowLeft: -1, ArrowRight: 1}[e.key];
+  if (!buoc || i < 0) return; e.preventDefault(); const t = ds[(i + buoc + ds.length) % ds.length]; chonTab(t.dataset.ten); t.focus();
+});
+
 async function docHangCho() {
-  $('ds').textContent = '';
+  $('ds').textContent = ''; $('tabs').textContent = '';
   if (!cacGoc.length) { bao('Chưa có thư mục gen nào: bấm "Thêm thư mục gen".'); return; }
+  if (!cacGoc.some((g) => g.ten === tabDang)) tabDang = cacGoc[0].ten;
+  // Dựng đủ hàng tab trước, rồi mới đọc từng thư mục (số việc chờ điền vào tab khi đọc xong).
+  const cacNgan = cacGoc.map((g) => {
+    const tab = document.createElement('button'); tab.className = 'tab'; tab.dataset.ten = g.ten; tab.setAttribute('role', 'tab'); tab.title = 'Thư mục gen ' + g.ten;
+    const ten = document.createElement('span'); ten.textContent = g.ten;
+    const so = document.createElement('span'); so.className = 'so';
+    tab.append(ten, so); tab.onclick = () => chonTab(g.ten); $('tabs').append(tab);
+    const ngan = document.createElement('div'); ngan.dataset.ten = g.ten; ngan.setAttribute('role', 'tabpanel'); $('ds').append(ngan);
+    return {g, so, ngan};
+  });
+  chonTab(tabDang);
   let tongCho = 0, tongCo = 0, tongBo = 0;
-  for (const g of cacGoc) {
-    const dau = document.createElement('div'); dau.className = 'goc'; $('ds').append(dau);
-    const ten = document.createElement('b'); ten.textContent = g.ten; dau.append(ten);
+  for (const {g, so, ngan} of cacNgan) {
+    const dau = document.createElement('div'); dau.className = 'goc'; ngan.append(dau);
     const dem = document.createElement('span'); dem.className = 'mo'; dau.append(dem);
     const go = document.createElement('button'); go.textContent = 'Bỏ thư mục'; go.title = 'Chỉ bỏ khỏi danh sách của extension, không xoá gì trên máy';
     go.onclick = async () => { if (!confirm(`Bỏ thư mục "${g.ten}" khỏi danh sách? (Không xoá file nào.)`)) return; cacGoc = cacGoc.filter((x) => x !== g); await nho(); await docHangCho(); };
     if (!(await coQuyenSan(g))) {
-      dem.textContent = ' · chưa có quyền';
+      dem.textContent = 'Chưa có quyền đọc thư mục này.'; so.textContent = '!'; so.title = 'Chưa có quyền';
       const xin = document.createElement('button'); xin.className = 'chinh'; xin.textContent = 'Cho phép';
       xin.onclick = async () => { if (await xinQuyen(g)) await docHangCho(); else bao(`Chưa được quyền với "${g.ten}": bấm "Cho phép" khi Chrome hỏi.`, 'loi'); };
       dau.append(xin, go); continue;
@@ -58,8 +80,9 @@ async function docHangCho() {
     const con = viec.filter((x) => !x.bo), daBo = viec.filter((x) => x.bo);
     const cho = con.filter((x) => !x.xong).length, co = con.length - cho;
     tongCho += cho; tongCo += co; tongBo += daBo.length;
-    dem.textContent = viec.length ? ` · ${cho} chờ gen, ${co} đã có ảnh` + (daBo.length ? `, ${daBo.length} đã bỏ` : '') : ' · hàng chờ trống';
-    const nhom = document.createElement('div'); $('ds').append(nhom);
+    dem.textContent = viec.length ? `${cho} chờ gen, ${co} đã có ảnh` + (daBo.length ? `, ${daBo.length} đã bỏ` : '') : 'Hàng chờ trống';
+    so.textContent = cho ? String(cho) : con.length ? '✓' : ''; so.className = 'so ' + (cho ? 'cho' : 'het'); so.title = cho ? `${cho} việc chờ gen` : 'Không còn việc chờ gen';
+    const nhom = document.createElement('div'); ngan.append(nhom);
     for (const x of con) veViec(x, nhom);
     if (daBo.length) { const n = document.createElement('button'); n.textContent = `Hiện ${daBo.length} việc đã bỏ`; n.style.marginTop = '6px'; n.onclick = () => { n.remove(); for (const x of daBo) veViec(x, nhom); }; nhom.append(n); }
   }
@@ -130,7 +153,7 @@ function nhanTha(o, g, v, xong) {
       const tep = [...e.dataTransfer.files].filter(laAnh);
       if (!tep.length) { bao('Thứ vừa thả không phải file ảnh. Kéo ảnh từ danh sách tải về của Chrome (hoặc từ Finder), không kéo thẳng từ trang gen.', 'loi'); return; }
       if (tep.length > 1) { bao('Mỗi việc chỉ nhận một ảnh: thả từng ảnh lên đúng ô của việc đó.', 'loi'); return; }
-      if (!(await coQuyenSan(g))) { bao(`Chưa có quyền ghi vào "${g.ten}": bấm "Cho phép" ở đầu nhóm, rồi thả lại ảnh.`, 'loi'); return; }
+      if (!(await coQuyenSan(g))) { bao(`Chưa có quyền ghi vào "${g.ten}": bấm "Cho phép" trong tab của thư mục, rồi thả lại ảnh.`, 'loi'); return; }
       if (xong && !confirm(`Việc "${v.ten}" đã có ảnh. Thay bằng ${tep[0].name}?`)) return;
       await ghiAnh(g, v, tep[0]);
     } catch (err) { bao('Lỗi khi lưu ảnh thả vào: ' + (err.message || err), 'loi'); }
