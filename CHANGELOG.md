@@ -8,6 +8,7 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 - **Extension hàng chờ gen 0.12.0: mỗi thư mục gen một tab ngang** (Daniel 08/12: "thay vì hiện folder trên dưới thì các folder hiện theo tab ngang nhau để switch qua lại dễ hơn"). Hàng tab ở trên danh sách việc, bấm tab nào chỉ hiện việc của thư mục đó; số đỏ trên tab là số việc chờ gen, ✓ là đủ ảnh, ! là chưa có quyền; nhớ tab đang mở; mũi tên trái phải chuyển tab. Cách gen, chép, kéo thả, lưu ảnh không đổi. File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`. Hình không đổi.
   Sau khi lấy về: `chrome://extensions` bấm Reload ở extension "Hàng chờ gen ảnh".
+- **Extension hàng chờ gen 0.13.0: đổi tên tab, gọn đầu bảng** (Daniel 08/12: "thêm tính năng sửa tên của tab… đoạn hướng dẫn bỏ đi… nút thêm thư mục gen thì đổi thành thêm folder, và 2 nút đó cho cùng hàng với chữ hàng chờ gen ảnh"). Bấm đúp vào tab hoặc nút "Đổi tên" trong tab để đổi nhãn (không đổi thư mục trên máy, không trùng tên tab khác). Bỏ hai đoạn hướng dẫn ở đầu bảng; nút "Thêm folder" và "Đọc lại" chung hàng với tiêu đề. File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`, `CHO-PHIEN.md`. Hình không đổi.
 
 ## 2026-12-07
 

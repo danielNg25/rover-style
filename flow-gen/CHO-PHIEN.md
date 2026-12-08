@@ -13,7 +13,7 @@ Thư mục `<gen>/cho-gen/<tên>/`:
 
 ## Xếp việc
 - **cutout3d:** trong `chung/`, chạy `python3 tools/xep_gen.py <tên>.png gen/prompts/<tên>.txt <ảnh mẫu…>` hoặc `GEN_QUA=flow ./gen.sh …`. Lệnh soát lời tả trước khi xếp; luật nằm ở skill 2, mục "Nhờ Daniel gen trên web".
-- **Dự án khác:** `python3 <cutout3d>/flow-gen/xep_viec.py --gen <thư mục gen của dự án> <tên> <file lời tả> [ảnh mẫu…] [--loai mon|canh]`. Lệnh này không soát lời tả, nên phiên tự soát trước. Thư mục gen chưa có trong extension thì nhắc Daniel một lần: bấm "Thêm thư mục gen" và chọn thư mục đó. Nếu Daniel dùng nút mở Finder, chạy thêm `bash flow-gen/cai-may.sh <mã extension> <thư mục gen>`.
+- **Dự án khác:** `python3 <cutout3d>/flow-gen/xep_viec.py --gen <thư mục gen của dự án> <tên> <file lời tả> [ảnh mẫu…] [--loai mon|canh]`. Lệnh này không soát lời tả, nên phiên tự soát trước. Thư mục gen chưa có trong extension thì nhắc Daniel một lần: bấm "Thêm folder" và chọn thư mục đó. Nếu Daniel dùng nút mở Finder, chạy thêm `bash flow-gen/cai-may.sh <mã extension> <thư mục gen>`.
 
 ## Sau khi xếp
 1. Trong câu trả lời kế tiếp, báo Daniel TÊN các việc đang chờ (và thư mục gen nếu không phải cutout3d), gom vào MỘT tin. Không dán lời tả, không gửi ảnh mẫu vào chat, vì chúng đã nằm trong hàng chờ.

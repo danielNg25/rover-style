@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Hàng chờ gen ảnh (nhiều thư mục gen)",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Đọc hàng chờ cho-gen của một hay nhiều thư mục gen (mỗi dự án một thư mục): chép lời tả và ảnh mẫu để dán tay vào trang gen, kéo thả ảnh đã tải về vào đúng việc để lưu. Không đọc, không sửa trang web nào.",
   "permissions": [
     "sidePanel",

@@ -49,16 +49,26 @@ $('tabs').addEventListener('keydown', (e) => {   // mũi tên trái phải chuy�
   if (!buoc || i < 0) return; e.preventDefault(); const t = ds[(i + buoc + ds.length) % ds.length]; chonTab(t.dataset.ten); t.focus();
 });
 
+// Đổi tên tab: chỉ đổi nhãn trong extension (thư mục trên máy giữ nguyên). Tên không trùng tab khác.
+async function doiTen(g) {
+  const moi = (prompt('Tên mới cho tab "' + g.ten + '":', g.ten) || '').trim();
+  if (!moi || moi === g.ten) return;
+  if (cacGoc.some((x) => x !== g && x.ten === moi)) { bao(`Đã có tab tên "${moi}": chọn tên khác.`, 'loi'); return; }
+  const dangMo = tabDang === g.ten; g.ten = moi; if (dangMo) chonTab(moi);
+  await docHangCho();
+  try { await nho(); bao(`Đã đổi tên tab thành "${moi}".`, 'xong'); } catch (e) { bao('Đã đổi tên nhưng chưa lưu được (' + (e.message || e) + '): mở lại bảng sẽ về tên cũ.', 'loi'); }
+}
+
 async function docHangCho() {
   $('ds').textContent = ''; $('tabs').textContent = '';
-  if (!cacGoc.length) { bao('Chưa có thư mục gen nào: bấm "Thêm thư mục gen".'); return; }
+  if (!cacGoc.length) { bao('Chưa có thư mục gen nào: bấm "Thêm folder".'); return; }
   if (!cacGoc.some((g) => g.ten === tabDang)) tabDang = cacGoc[0].ten;
   // Dựng đủ hàng tab trước, rồi mới đọc từng thư mục (số việc chờ điền vào tab khi đọc xong).
   const cacNgan = cacGoc.map((g) => {
     const tab = document.createElement('button'); tab.className = 'tab'; tab.dataset.ten = g.ten; tab.setAttribute('role', 'tab'); tab.title = 'Thư mục gen ' + g.ten;
     const ten = document.createElement('span'); ten.textContent = g.ten;
     const so = document.createElement('span'); so.className = 'so';
-    tab.append(ten, so); tab.onclick = () => chonTab(g.ten); $('tabs').append(tab);
+    tab.append(ten, so); tab.onclick = () => chonTab(g.ten); tab.ondblclick = () => doiTen(g); tab.title += ' (bấm đúp để đổi tên)'; $('tabs').append(tab);
     const ngan = document.createElement('div'); ngan.dataset.ten = g.ten; ngan.setAttribute('role', 'tabpanel'); $('ds').append(ngan);
     return {g, so, ngan};
   });
@@ -67,15 +77,16 @@ async function docHangCho() {
   for (const {g, so, ngan} of cacNgan) {
     const dau = document.createElement('div'); dau.className = 'goc'; ngan.append(dau);
     const dem = document.createElement('span'); dem.className = 'mo'; dau.append(dem);
+    const sua = document.createElement('button'); sua.textContent = 'Đổi tên'; sua.title = 'Đổi tên tab (chỉ đổi nhãn trong extension, không đổi tên thư mục trên máy)'; sua.onclick = () => doiTen(g);
     const go = document.createElement('button'); go.textContent = 'Bỏ thư mục'; go.title = 'Chỉ bỏ khỏi danh sách của extension, không xoá gì trên máy';
     go.onclick = async () => { if (!confirm(`Bỏ thư mục "${g.ten}" khỏi danh sách? (Không xoá file nào.)`)) return; cacGoc = cacGoc.filter((x) => x !== g); await nho(); await docHangCho(); };
     if (!(await coQuyenSan(g))) {
       dem.textContent = 'Chưa có quyền đọc thư mục này.'; so.textContent = '!'; so.title = 'Chưa có quyền';
       const xin = document.createElement('button'); xin.className = 'chinh'; xin.textContent = 'Cho phép';
       xin.onclick = async () => { if (await xinQuyen(g)) await docHangCho(); else bao(`Chưa được quyền với "${g.ten}": bấm "Cho phép" khi Chrome hỏi.`, 'loi'); };
-      dau.append(xin, go); continue;
+      dau.append(xin, sua, go); continue;
     }
-    dau.append(go);
+    dau.append(sua, go);
     const viec = await docMotGoc(g);
     const con = viec.filter((x) => !x.bo), daBo = viec.filter((x) => x.bo);
     const cho = con.filter((x) => !x.xong).length, co = con.length - cho;
@@ -177,5 +188,5 @@ $('tai').onclick = async () => { for (const g of cacGoc) await xinQuyen(g); awai
   cacGoc = (await docKho('cac_goc')) || [];
   if (!cacGoc.length) { const cu = await docKho('goc'); if (cu) { cacGoc = [{h: cu, ten: 'cutout3d'}]; await nho(); } }   // bản cũ chỉ nhớ một thư mục
   if (cacGoc.length) bao(`Đã nhớ ${cacGoc.length} thư mục gen (${cacGoc.map((g) => g.ten).join(', ')}). Bấm "Đọc lại" để mở hàng chờ.`);
-  else bao('Chưa có thư mục gen nào: bấm "Thêm thư mục gen".');
+  else bao('Chưa có thư mục gen nào: bấm "Thêm folder".');
 })();

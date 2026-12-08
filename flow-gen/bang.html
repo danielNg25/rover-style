@@ -4,7 +4,8 @@
   :root { --nen: #fbfaf7; --chu: #22201c; --mo: #6d675d; --vien: #dcd6ca; --nhan: #1f5fa8; --xong: #2f7d4f; --loi: #b3402a; }
   @media (prefers-color-scheme: dark) { :root { --nen: #1d1c1a; --chu: #ece8df; --mo: #a39c8f; --vien: #3a3732; --nhan: #7fb2ee; --xong: #7cc79a; --loi: #ee8d78; } }
   body { margin: 0; padding: 12px; background: var(--nen); color: var(--chu); font: 14px/1.45 system-ui, sans-serif; }
-  h1 { font-size: 15px; margin: 0 0 8px; }
+  h1 { font-size: 15px; margin: 0 auto 0 0; }
+  .dau-trang { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   button { font: inherit; padding: 6px 10px; border: 1px solid var(--vien); border-radius: 6px; background: transparent; color: var(--chu); cursor: pointer; }
   button.chinh { border-color: var(--nhan); color: var(--nhan); font-weight: 600; }
   button:disabled { opacity: .45; cursor: default; }
@@ -36,10 +37,7 @@
   pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 130px; overflow: auto; border: 1px solid var(--vien); border-radius: 6px; padding: 6px; font-size: 12px; margin: 6px 0 0; }
 </style></head>
 <body>
-  <h1>Hàng chờ gen ảnh</h1>
-  <div class="hang"><button id="chon" class="chinh">Thêm thư mục gen</button><button id="tai">Đọc lại</button></div>
-  <div class="mo" id="dau" style="margin-top:6px">Chọn thẳng thư mục <b>gen</b> (nơi có <b>cho-gen</b>) của từng dự án; thêm bao nhiêu thư mục cũng được. Ảnh tải về lưu vào đúng thư mục gen của việc đó.</div>
-  <div style="margin-top:8px" class="mo">Extension không đụng vào trang gen: chép lời tả rồi dán (Cmd+V); bấm từng hình mẫu để chép rồi dán; tải ảnh về rồi <b>kéo ảnh từ danh sách tải về của Chrome thả vào ô của việc</b> (hoặc bấm "Lưu ảnh đã tải về").</div>
+  <div class="dau-trang"><h1>Hàng chờ gen ảnh</h1><button id="chon" class="chinh">Thêm folder</button><button id="tai">Đọc lại</button></div>
   <div id="bao"></div>
   <div id="tabs" role="tablist"></div>
   <div id="ds"></div>
