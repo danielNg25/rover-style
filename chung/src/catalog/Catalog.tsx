@@ -15,6 +15,7 @@ import {MonHang, KhoiDun} from '../lib3/khoiTuAnh';
 import {CAP1_PREVIEWS} from './khoCap1';   // 196 món đồ Codex tập phim-tv/cap-1, phiếu P1202-01
 import {BUFFETT_PREVIEWS} from './khoBuffett';   // 64 món đồ Codex tập lich-su/buffett, phiếu P1203-01
 import {KYHUYEN1_PREVIEWS} from './khoKyhuyen1';   // 112 món tập phim-tv/kyhuyen-1, phiếu kho kyhuyen-1
+import {MCUBD1_PREVIEWS} from './khoMcuBanDo1';   // 10 món tập phim-tv/mcu-ban-do-1, phiếu P1210-01
 import {Pic2D} from '../lib3/flat';
 import {GRADES, GradeCtx, Grade, Halo} from '../lib3/look';
 import {Portal, Arc, FlyingPapers, Explosion, SmokeDrift, Embers, RingLightning, BulbHalo, beyondTex, Steam, SparkBurst, HotSpecks, RimSparks} from '../lib3/fx';
@@ -864,6 +865,17 @@ export const PREVIEWS: Record<string, Prev> = {
   'day-thap-nhon-xanh-nhat-ba-dai-cau-day-xa-1': KYHUYEN1_PREVIEWS['day-thap-nhon-xanh-nhat-ba-dai-cau-day-xa-1'],
   'day-thap-nhon-xanh-lo-bay-tru-dau-day-cau-xa-2': KYHUYEN1_PREVIEWS['day-thap-nhon-xanh-lo-bay-tru-dau-day-cau-xa-2'],
   'day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3': KYHUYEN1_PREVIEWS['day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3'],
+  // đồ tập phim-tv/mcu-ban-do-1, phiếu P1210-01, Daniel 10/12/2026 "có đưa" (src/catalog/khoMcuBanDo1.tsx)
+  'bom-stark-giot-nuoc-xam-canh-duoi-chu-stark': MCUBD1_PREVIEWS['bom-stark-giot-nuoc-xam-canh-duoi-chu-stark'],
+  'lo-phan-ung-nho-vo-xam-loi-lo-nhat': MCUBD1_PREVIEWS['lo-phan-ung-nho-vo-xam-loi-lo-nhat'],
+  'khoi-hinh-chieu-luoi-xanh-lo-xoay-cham': MCUBD1_PREVIEWS['khoi-hinh-chieu-luoi-xanh-lo-xoay-cham'],
+  'be-thep-gang-vo-cuc-vang-sau-vien-da': MCUBD1_PREVIEWS['be-thep-gang-vo-cuc-vang-sau-vien-da'],
+  'man-hinh-lon-gan-mat-pho-khung-toi-hinh-phang-tu-sang': MCUBD1_PREVIEWS['man-hinh-lon-gan-mat-pho-khung-toi-hinh-phang-tu-sang'],
+  'day-den-do-vang-vong-xuong-giua-hai-diem': MCUBD1_PREVIEWS['day-den-do-vang-vong-xuong-giua-hai-diem'],
+  'tuyet-giay-trang-dong-tren-go-hai-lop': MCUBD1_PREVIEWS['tuyet-giay-trang-dong-tren-go-hai-lop'],
+  'cot-khoi-phang-xam-tim-ba-sac-dau-nam': MCUBD1_PREVIEWS['cot-khoi-phang-xam-tim-ba-sac-dau-nam'],
+  'vu-no-phang-do-cam-vang-dong-tam-loi-kem': MCUBD1_PREVIEWS['vu-no-phang-do-cam-vang-dong-tam-loi-kem'],
+  'ho-no-dat-nau-xam-ba-vong-vai-manh-dat-van': MCUBD1_PREVIEWS['ho-no-dat-nau-xam-ba-vong-vai-manh-dat-van'],
 };
 
 // ---------------------------------------------------------------- the three kinds of preview

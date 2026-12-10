@@ -4,6 +4,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-10
+
+- **Kho chung thêm 10 món của tập phim-tv/mcu-ban-do-1 (phiếu P1210-01).** Daniel 10/12/2026: "có đưa". Chỉ món đã lên hình trong tập, đều dựng bằng code, không ảnh gen: bom Stark, lò phản ứng nhỏ, khối hình chiếu lưới xanh lơ, bệ thép và găng vô cực, màn hình lớn gắn mặt phố, dây đèn đỏ vàng, tuyết giấy đọng gờ, cột khói phẳng ba sắc, vụ nổ phẳng đồng tâm, hố nổ trên đất. Code ở file mới `chung/src/lib3/kitMcuBanDo1.tsx`; ảnh xem trước ở file mới `chung/src/catalog/khoMcuBanDo1.tsx`, gộp vào PREVIEWS của `Catalog.tsx` (một import, mười dòng); 10 mục trong `chung/assets/catalog.json`; ảnh kho dựng bằng kho.py. `ManHinhLon` nhận bộ khuôn mặt qua tham số `matSpec` thay vì import cast của kênh. Không sửa hàm hay tên có sẵn. Dựng lại thì hình KHÔNG đổi.
+
 ## 2026-12-08
 
 - **Extension hàng chờ gen 0.12.0: mỗi thư mục gen một tab ngang** (Daniel 08/12: "thay vì hiện folder trên dưới thì các folder hiện theo tab ngang nhau để switch qua lại dễ hơn"). Hàng tab ở trên danh sách việc, bấm tab nào chỉ hiện việc của thư mục đó; số đỏ trên tab là số việc chờ gen, ✓ là đủ ảnh, ! là chưa có quyền; nhớ tab đang mở; mũi tên trái phải chuyển tab. Cách gen, chép, kéo thả, lưu ảnh không đổi. File: `flow-gen/bang.js`, `bang.html`, `manifest.json`, `HUONG-DAN.md`. Hình không đổi.

@@ -7990,5 +7990,105 @@
   "hop_voi": "Hala (ch6), LopXaAnh d 105: cao 470, rộng 2020",
   "goi": "<LopXaAnh id=\"…\" d={…} from={eye} lop={[{src: 'kyhuyen-do/day-thap-nhon-xanh-thep-nam-tru-day-cau-xa-3.png', day: …, cao: …, rong: …}]} />  (cỡ theo tập: Hala (ch6), LopXaAnh d 105: cao 470, rộng 2020)",
   "code": "src/lib3/lopXaAnh.tsx"
+ },
+ {
+  "id": "bom-stark-giot-nuoc-xam-canh-duoi-chu-stark",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Bom Stark thân giọt nước xám",
+  "mo_ta": "Quả bom thân giọt nước dài khoảng 1,2 m (khối tiện 12 mặt xám thép, mũi bọc một dải sậm), đuôi có hộp và hai cánh chéo, chữ STARK trắng đậm chạy dọc thân; nằm nghiêng, mũi chìm vào đống đổ nát. Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R24 căn hộ Sokovia (ch.4: bom Stark chưa nổ trong đống gạch). Khối tiện và hộp, không ảnh gen. Component BomStark trong tập mcu-ban-do-1 (do-vat/tt-a-r6-r24-r35/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "cảnh chiến sự, khu đổ nát, hầm trú, chuyện thời chiến",
+  "goi": "<BomStark pos={[0, 0, 0]} nghieng={-0.3} />   (trong tập: R24CanHoSokoviaBomStark.tsx: <BomStark pos={R24_BOM} nghieng={-0.3} />)",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "lo-phan-ung-nho-vo-xam-loi-lo-nhat",
+  "nhom": "do-cam-tay",
+  "kenh": "chung",
+  "ten": "Lò phản ứng nhỏ vỏ xám lõi lơ nhạt",
+  "mo_ta": "Lò phản ứng nhỏ nhìn thẳng mặt: vỏ xám thép tròn, vòng sáng lơ, lõi lơ nhạt, ba nan tối; mỗi mảng một màu tự sáng, phẳng, không quầng. Vẽ hoàn toàn bằng code (mảng phẳng, mỗi mảng một màu), không ảnh gen. Lên hình ở R35 (ghế đá bên hồ đầm tang) đặt giữa vòng hoa tang; mặt phẳng xy của nhóm cha, r là bán kính ngoài (mét). Component LoPhanUng trong tập mcu-ban-do-1 (do-vat/tt-a-r6-r24-r35/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "cảnh tang lễ, phòng thí nghiệm, đồ công nghệ nhỏ đặt đứng",
+  "goi": "<group position={[0, y, 0]}><LoPhanUng r={0.3} /></group>   (mặt phẳng xy, quay mặt về máy)",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "khoi-hinh-chieu-luoi-xanh-lo-xoay-cham",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Khối hình chiếu lưới xanh lơ",
+  "mo_ta": "Khối lập phương lưới cạnh 0,5 m xoay chậm: cạnh sáng xanh lơ, mặt trong suốt nhạt, khối lưới nhỏ xoay 45 độ bên trong, quầng nhẹ; tuỳ chọn đĩa hành tinh nâu vàng có chấm tím (hanhTinh) hoặc đĩa Trái Đất xanh lam (qua). Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R23 phòng thí nghiệm Avengers (hình chiếu của trí tuệ nhân tạo, c5 và c8). Mảng tự sáng, f = khung hiện tại. Component HinhChieuAI trong tập mcu-ban-do-1 (do-vat/tt-e-r23-r8/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "phòng thí nghiệm, trí tuệ nhân tạo, màn chiếu khoa học viễn tưởng",
+  "goi": "<HinhChieuAI pos={[0, 1, 0]} s={1} f={frame} qua />   (trong tập: <HinhChieuAI pos={M.hinhChieuC8} s={1.5} f={ff} hanhTinh />)",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "be-thep-gang-vo-cuc-vang-sau-vien-da",
+  "nhom": "do-trong-nha",
+  "kenh": "chung",
+  "ten": "Bệ thép và găng vô cực vàng",
+  "mo_ta": "Bệ thép nhỏ (đế rộng, thân vuông, gờ vàng) với găng vô cực vàng úp trên mặt bệ, mu bàn tay quay ra trước, sáu ô đá màu tự sáng (lam, vàng, đỏ, tím, cam, xanh lục). Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R23 phòng thí nghiệm Avengers (c8), cao 0,64 m. Khối B và khối tiện. Component BeGang trong tập mcu-ban-do-1 (do-vat/tt-e-r23-r8/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "phòng thí nghiệm, bảo tàng, chuyện siêu anh hùng",
+  "goi": "<BeGang pos={[x, 0, z]} cao={0.64} />",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "man-hinh-lon-gan-mat-pho-khung-toi-hinh-phang-tu-sang",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Màn hình lớn gắn mặt phố",
+  "mo_ta": "Màn hình lớn dựng trên mặt phố một toà: khung tối dày có bốn thanh, tấm hình phẳng tự sáng 16:10. Ba hình: nhiễu (dải ngang lệch), người đeo mặt nạ Spider-Man, và mặt người vẽ bằng bộ khuôn truyền qua matSpec. Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R8 Times Square (Giáng sinh, nhiều màn trên các toà). rotY ±π/2 cho mặt phố trái hay phải. Component ManHinhLon trong tập mcu-ban-do-1 (do-vat/tt-e-r23-r8/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "phố thành phố, quảng trường, quảng cáo ban đêm",
+  "goi": "<ManHinhLon pos={[x, y, z]} rotY={Math.PI / 2} w={4.6} hinh=\"mat-na\" seed={1} />   (hinh=\"peter\" thì thêm matSpec={PETER})",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "day-den-do-vang-vong-xuong-giua-hai-diem",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Dây đèn đỏ vàng võng giữa hai điểm",
+  "mo_ta": "Dây đèn căng giữa hai điểm, võng xuống ở giữa, bóng đèn nhỏ vuông tự sáng xen kẽ đỏ vàng cách nhau không đều, ba quầng nhẹ. Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R8 Times Square (Giáng sinh), căng ngang phố. Component DayDen trong tập mcu-ban-do-1 (do-vat/tt-e-r23-r8/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "phố ngày lễ, chợ đêm, sân khấu ngoài trời",
+  "goi": "<DayDen a={[-4.7, 3.95, -1]} b={[4.7, 3.75, -1]} vong={1.05} n={21} seed={7} />",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "tuyet-giay-trang-dong-tren-go-hai-lop",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Tuyết giấy đọng trên gờ",
+  "mo_ta": "Mảng tuyết giấy trắng dày 8 cm đọng trên gờ, hai lớp lệch nhau nên mép trên không phẳng tuyệt đối. Khối dựng hoàn toàn bằng code, không ảnh gen. Lên hình ở R8 Times Square (Giáng sinh): trên mép màn hình, gờ cửa. Component TuyetDong trong tập mcu-ban-do-1 (do-vat/tt-e-r23-r8/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "cảnh mùa đông, phố tuyết, mái và gờ",
+  "goi": "<TuyetDong p={[x, y, z]} w={1.3} d={0.5} rotY={0} />",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "cot-khoi-phang-xam-tim-ba-sac-dau-nam",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Cột khói xám ba sắc đầu nấm",
+  "mo_ta": "Cột khói hình PHẲNG: cổ hẹp ở chân, bung thành đầu nấm nhiều thuỳ ở đỉnh, các cụm lởm hoà thành một khối, ba sắc phẳng (tối lệch xuống phải, giữa, sáng lệch lên trái). Hai bảng màu sẵn: KHOI_XAM (xám tím) và KHOI_THAN (xám than ngả nâu). Vẽ hoàn toàn bằng code (mảng phẳng, mỗi mảng một màu), không ảnh gen. Lên hình ở R22 thành phố bay Sokovia (khói xa) và R26 đồng Wakanda sau trận đánh (khói than). Component KhoiCot trong tập mcu-ban-do-1 (do-vat/tt-d-r22-r26/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "cảnh sau vụ nổ, trận đánh, cháy xa",
+  "goi": "<KhoiCot id=\"a\" pos={[0, 0, -20]} w={7} h={15} t={KHOI_XAM} seed={4} />   (id khác nhau cho mỗi cột; t={KHOI_THAN} cho khói than)",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "vu-no-phang-do-cam-vang-dong-tam-loi-kem",
+  "nhom": "hieu-ung",
+  "kenh": "chung",
+  "ten": "Vụ nổ phẳng đỏ cam vàng đồng tâm",
+  "mo_ta": "Quả nổ giữa trời hình PHẲNG: sáu cụm lởm xếp quanh tâm, bốn lớp đồng tâm đỏ, cam, vàng, lõi kem; mảng phẳng, không quầng. Vẽ hoàn toàn bằng code (mảng phẳng, mỗi mảng một màu), không ảnh gen. Lên hình ở R22 thành phố bay Sokovia (vụ nổ xa trên trời). Component VuNoPhang trong tập mcu-ban-do-1 (do-vat/tt-d-r22-r26/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "cảnh vụ nổ giữa trời, tàu bị bắn, đạn phá",
+  "goi": "<VuNoPhang id=\"a\" pos={[10, 9.5, -90]} w={12} seed={6} />   (id khác nhau cho mỗi vụ nổ)",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
+ },
+ {
+  "id": "ho-no-dat-nau-xam-ba-vong-vai-manh-dat-van",
+  "nhom": "do-ngoai-troi",
+  "kenh": "chung",
+  "ten": "Hố nổ trên đất nâu xám",
+  "mo_ta": "Hố nổ trên đất: bầu dục nâu xám ba mảng phẳng sát đất (vành sáng, lòng sẫm, đáy sẫm nhất), hai mảnh đất văng ở vành. pos là (x, z) tâm hố, r là hai bán kính. Vẽ hoàn toàn bằng code (mảng phẳng, mỗi mảng một màu), không ảnh gen. Lên hình ở R26 đồng Wakanda sau trận đánh (ba hố trên cỏ cháy). Component HoNo trong tập mcu-ban-do-1 (do-vat/tt-d-r22-r26/kitDo1.tsx). Vào kho chung theo lời Daniel \"có đưa\" (10/12/2026).",
+  "hop_voi": "đồng, sân, bãi sau vụ nổ",
+  "goi": "<HoNo pos={[x, z]} r={[1.15, 0.5]} seed={3} rot={0} />",
+  "code": "src/lib3/kitMcuBanDo1.tsx"
  }
 ]
