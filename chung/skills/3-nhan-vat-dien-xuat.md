@@ -200,7 +200,7 @@ const VICTOR_BANG = {...VICTOR, bandage: true};   // hoặc bandage: {color: '#c
 
 - **Thêm 23/11/2026, Doom nhìn từ sau lưng:** `{...DOOM, view: 'back', backDetail: true}` vẽ mũ trùm có chóp và đường may giữa, cổ áo, tấm phủ vai, áo choàng nhiều nếp với gấu so le, hai tay giáp và găng theo `armL`, `armR`. `backDetail: {tense: 1}` cho vai gồng. Không có cờ thì vẫn là khối cũ. `rim: {side: 'R', color: '#ff8a3a', amount: 1}` thêm viền sáng cứng ở một bên hình (`side` tính trong không gian bộ khuôn, hình lật thì đảo), dùng được cho mọi nhân vật. Tay buông bị áo che một phần; muốn thấy nắm tay ở cảnh cận thì gập khuỷu đưa găng ra hai bên (`{sh: 28, el: 104, hand: 'fist'}`). **Đèn `phu` của `Forge` đặt trước tấm người sẽ tẩy áo xanh thành xanh bạc hà:** đặt nó SAU tấm người (z nhỏ hơn z của người).
 
-## Dáng đánh nhau (23/11/2026)
+## Dáng đánh nhau và hiệu ứng (23/11/2026; hiệu ứng 13/12/2026)
 
 Bật bằng `posture` và pose mới; không khai báo thì hình không đổi (30 ảnh đối chứng `d1mo`, `d1c2`–`d1c9` trùng từng byte). Tấm trình bày: composition `dang-danh-nhau`, cảnh mẫu `dang-danh-nhau-ben`, `-johnny`, `-khien`, ảnh `kenh/phim-tv/out/lo-10-14/dang-danh-nhau.jpg`. Mọi dáng hướng về bên PHẢI khung; hướng trái thì `flip`.
 
@@ -221,6 +221,9 @@ const ben = act(withDang(BEN_DA, 'benVung'), [dangKey(18, 'benDap', {fast: true,
 
 - Người bay dùng `NguoiLua` (Johnny) hoặc `Puppet3`; `rise` có sẵn trong dáng, nâng thêm bằng y của `pos`. Bay theo đường chéo xuống thì dùng `bayChui`, để thân, tay, tia và đuôi nằm trên cùng một đường.
 - Sao va chạm r 0,8–1 ở trung cảnh; to hơn là che mất cả hai người. Mảnh vỡ `s` dưới 0,12 ở trung cảnh.
+- **Hiệu ứng chiêu thức chỉ lấy từ món đã duyệt** (Daniel 13/12/2026, sau khi chê "skill làm quá xấu" ở lô c5-9 mcu-ban-do-1). Tra theo thứ tự: (1) `lib3/kitDanhNhau` (sao, vòng xung kích, tia, mảnh, khói, đuôi lửa, vệt tốc độ, khiên); (2) bộ hiệu ứng kyhuyen-1 `kenh/phim-tv/tap/kyhuyen-1/hieu-ung/` (`PhepStrange`, `Mandala`, `PhepDoom`, `CongSao`, `MatAgamotto`, `VaChamVuTru`, `TiaSet`; Daniel duyệt 05/12; cách dùng xem `MauHieuUng.tsx`); (3) ảnh gen của tập. Không có món hợp thì ghi tên cảnh và hiệu ứng cần gen vào báo cáo; không vẽ thay bằng đĩa mờ, vạch thẳng nối hai điểm, vòng đơn, quầng tròn. Đồ của bản đồ (đường bay, ghim, vòng khoanh vùng) không phải hiệu ứng, vẽ bằng code được.
+- **Hình người tạm bị cấm.** Người có trong lời đọc dùng nhân vật của cast, thu nhỏ đứng trên bản đồ như `bucNguoi`; không quân cờ, người giấy một màu, `BongNguoi` đứng thay người thật. Ảo ảnh, bóng ma (ví dụ ảo ảnh của Wanda) vẽ đúng dáng nhân vật đó. Cast thiếu người: ghi vào báo cáo, không vẽ thay.
+- **Tâm hiệu ứng ở tay đặt bằng `handWorld`,** không ước lượng: đĩa phép nằm ngay trên lòng bàn tay, khuỷu gập đưa tay ra trước ngực; tay không bắt chéo che chỗ phép phát ra, không dang thẳng ngang vai.
 - Chưa làm được: xem mục "Bộ khuôn chưa có" ở cuối file.
 
 ## Bộ khuôn chưa có (một danh sách duy nhất, cập nhật 26/11/2026)

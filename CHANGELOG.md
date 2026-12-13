@@ -4,6 +4,10 @@ Phần chung gồm engine (`chung/src`), công cụ (`chung/tools`, `chung/*.sh`
 
 **Cách ghi.** Đổi phần chung thì thêm một dòng dưới ngày hôm đó, trước khi commit: đổi gì; file chính; dựng lại thì hình có đổi không. Việc máy khác phải làm sau khi lấy về ghi ở mục "Sau khi lấy về" của ngày đó. Viết ngắn. Số đo, nguyên nhân, ảnh trước sau và lời Daniel của các thay đổi tới hết 26/11/2026 nằm ở `chung/NHAT-KY-THAY-DOI.md`.
 
+## 2026-12-13
+
+- **Luật cấm hình người tạm, hiệu ứng chiêu thức lấy từ kit (phiếu P1213-01).** Daniel 13/12/2026: "Duyệt P1213-01", sau khi chê diễn lô c5-9 mcu-ban-do-1 ("dùng hình người kiểu place holder, với skill làm quá xấu"). Thẻ luật cứng điều 7: người trong lời đọc là nhân vật thật của cast, không quân cờ, người giấy một màu, bóng đứng thay; hiệu ứng chiêu thức lấy từ kit đã duyệt hoặc ảnh gen. Skill 3: mục đổi tên "Dáng đánh nhau và hiệu ứng", thêm thứ tự tra món hiệu ứng (kitDanhNhau, bộ hiệu ứng kyhuyen-1, ảnh gen), cấm hình người tạm, tâm hiệu ứng ở tay đặt bằng handWorld. Skill 0: hiệu ứng chiêu thức chưa có thì ghi "CẦN GEN" vào bảng đạo diễn để gom gen ở bước 5. File: `chung/skills/THE-LUAT-CUNG.md`, `chung/skills/3-nhan-vat-dien-xuat.md`, `chung/skills/0-dao-dien.md`. Chỉ đổi chữ luật; dựng lại thì hình KHÔNG đổi.
+
 ## 2026-12-10
 
 - **Kho chung thêm 10 món của tập phim-tv/mcu-ban-do-1 (phiếu P1210-01).** Daniel 10/12/2026: "có đưa". Chỉ món đã lên hình trong tập, đều dựng bằng code, không ảnh gen: bom Stark, lò phản ứng nhỏ, khối hình chiếu lưới xanh lơ, bệ thép và găng vô cực, màn hình lớn gắn mặt phố, dây đèn đỏ vàng, tuyết giấy đọng gờ, cột khói phẳng ba sắc, vụ nổ phẳng đồng tâm, hố nổ trên đất. Code ở file mới `chung/src/lib3/kitMcuBanDo1.tsx`; ảnh xem trước ở file mới `chung/src/catalog/khoMcuBanDo1.tsx`, gộp vào PREVIEWS của `Catalog.tsx` (một import, mười dòng); 10 mục trong `chung/assets/catalog.json`; ảnh kho dựng bằng kho.py. `ManHinhLon` nhận bộ khuôn mặt qua tham số `matSpec` thay vì import cast của kênh. Không sửa hàm hay tên có sẵn. Dựng lại thì hình KHÔNG đổi.

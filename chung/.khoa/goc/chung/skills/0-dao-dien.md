@@ -140,7 +140,7 @@ Mỗi cảnh quay chỉ mang MỘT ý, và phải là hình của chính điều
 - **"Thấy qua vai" một vật thấp:** máy ngang tầm 1,45 tới 1,75 m thì đường nhìn tới vật thấp (mặt đe 0,9 m) đi ngang vai người đứng gần máy. Vật phải lệch hẳn sang bên so với thân người đó, và người thứ ba đứng ở phía còn lại.
 - **Thứ máy phải "đi vào" (cửa sổ, cửa) phải nằm trên tường đối diện máy,** không nằm trên tường bên.
 - **Vật che người:** đã đặt một vật to giữa máy và nhân vật (cái đe) thì đừng ghi cảnh "toàn thân" ở chỗ đó; cho nhân vật bước ra cạnh vật.
-- **Hiệu ứng chưa có trong kho thì ghi luôn cách thay,** đừng hứa suông ("hơi nóng rung không khí" chưa có; thay bằng tàn lửa và chấm sáng bay lên).
+- **Hiệu ứng chưa có trong kho thì ghi luôn cách thay,** đừng hứa suông ("hơi nóng rung không khí" chưa có; thay bằng tàn lửa và chấm sáng bay lên). Hiệu ứng CHIÊU THỨC (phép, tia, va chạm, cổng) chưa có trong kit thì cột "Đồ, chữ, hiệu ứng" ghi "CẦN GEN: <món>"; phiên chính gom các món này của cả lô vào đợt gen của bước 5, không để bước 7 tự vẽ bằng code (Daniel 13/12/2026; skill 3, mục Dáng đánh nhau và hiệu ứng).
 - **Người xem phụ ở cận cảnh** không lùi xa được hơn tường sau lưng nhân vật chính: họ sẽ to gần bằng đầu nhân vật chính và chia sự chú ý. Hoặc bỏ họ khỏi cận cảnh, hoặc chấp nhận họ ở mép khung, mờ.
 
 ## Người trong khung phải diễn nhiều hơn
